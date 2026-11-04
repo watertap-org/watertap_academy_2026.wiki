@@ -27,7 +27,7 @@ Miniforge is a tool for managing Python packages and environments. Download Mini
 > [!NOTE]  
 > Take note of where Miniforge is being installed. For most users, it will default to a folder named miniforge3
 > within the C:\Users\YourUsername directory. **If it defaults to C:\Users\YourUsername\AppData\Local,
-> move the installation inside of C:\Users\YourUsername to avoid potential issues with the file path length.
+> move the installation inside of C:\Users\YourUsername to avoid potential issues with the file path length.**
 
 ![Miniforge Download](https://github.com/user-attachments/assets/83b467f9-c2d6-499f-97ce-1cf00e31d32e)
 
