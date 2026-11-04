@@ -119,7 +119,7 @@ The name of the active environment should be shown at the bottom left before the
 <img width="657" height="82" alt="image" src="https://github.com/user-attachments/assets/87293a9a-0caf-45d3-a0db-6ecc8e760396" />
 
 > [!NOTE]
-> The environment will need to be reactivated every time you need to open another terminal window.
+> The environment will need to be reactivated every time you open the terminal window.
 
 ### 10. Install WaterTAP 
 Now we'll install the WaterTAP codebase. 
