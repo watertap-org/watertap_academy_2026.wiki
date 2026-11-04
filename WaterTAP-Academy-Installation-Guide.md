@@ -7,7 +7,6 @@ This guide will walk you through all the necessary installation to get started w
     - Installing VSCode
     - Installing VSCode extensions
     - Creating the conda environment
-    - Cloning the WaterTAP Academy repo
     - Installing WaterTAP
     - Setting up Jupyter Lab
     - Installing Reaktoro
