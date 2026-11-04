@@ -116,7 +116,7 @@ conda activate watertap-academy
 
 The name of the active environment should be shown at the bottom left before the prompt:
 
-![img_2.png](img_2.png)
+<img width="657" height="82" alt="image" src="https://github.com/user-attachments/assets/98c7ee41-1728-498f-a2dc-6a055c4a608d" />
 
 > [!NOTE]
 > The environment will need to be reactivated every time you need to open another terminal window.
