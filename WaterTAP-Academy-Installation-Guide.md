@@ -16,7 +16,7 @@ This guide will walk you through all the necessary installation to get started w
 - **Part 4: Optional Steps**
   - Creating a GitHub account
 
-Alternatively, [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/watertap-org/watertap_academy_2026/main) can be used to access WaterTAP Academy materials through a web browser without having to install anything. Binder is an online service providing a short-lived temporary sandbox environment on public cloud resources where Jupyter notebooks can be run, free of charge, without having to install any software locally.
+Alternatively, Binder [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/watertap-org/watertap_academy_2026/main) can be used to access WaterTAP Academy materials through a web browser without having to install anything. Binder is an online service providing a short-lived temporary sandbox environment on public cloud resources where Jupyter notebooks can be run, free of charge, without having to install any software locally.
 
 ## Part 1: Installing Miniforge
 
@@ -47,7 +47,7 @@ VSCode is the free Microsoft integrated development environment (IDE) we will be
 
 ### 3. Create WaterTAP Academy Directory
 
-In File Explorer, create a folder where you'd like to store all of your WaterTAP Academy content. Let's create a folder called watertap_academy and store it under Users/your_username.
+In File Explorer, create a folder where you'd like to store all of your WaterTAP Academy content. Let's create a folder called watertap_academy and store it under Users/your_username. We recommend that you iteratively update this directory as the Academy progresses by adding content folders for each week.
 ![img.png](img.png)
 
 ### 4. Open VSCode. 
