@@ -70,18 +70,21 @@ VSCode extensions are add-ons that allow users to customize their workflow by in
 <img width="574" height="85" alt="Jupyter Extension badge" src="https://github.com/user-attachments/assets/c19cbeb9-421b-4c16-9206-02e9366d83cb" />
 
 ### 6. Open the watertap-academy folder
-Under the Explorer, click "Open Folder" and navigate to the path where you stored the watertap_academy folder. This will be empty for now, but as the course progresses, we'll gradually populate it with material.
+Under the Explorer, click "Open Folder" and navigate to the path where you stored the watertap_academy folder. This will allow you to navigate and open files in that directory within VSCode.
 
-![img_3.png](img_3.png)
+<img width="362" height="447" alt="image" src="https://github.com/user-attachments/assets/724ae075-fee6-468e-bdcb-60f044a3849e" />
 
 ### 7. Open a terminal window
 
 Open a Miniforge terminal window in VSCode by clicking the dropdown arrow in the terminal and selecting "Miniforge". If the terminal is not already open, click on "Terminal" in the top banner and select "New Terminal".
-![img_1.png](img_1.png)
+
+<img width="617" height="542" alt="image" src="https://github.com/user-attachments/assets/708a1889-90fd-4183-a9d6-fee2b97741a9" />
+
 
 ### 8. Create the Conda environment
 
-At the terminal prompt, run the following command to create the Conda environment:
+At the terminal prompt, run the following command to create the Conda environment. Conda environments are
+isolated workspaces for a Python project that has its own set of installed packages and dependencies.
 
 ```sh
 conda create --yes --name watertap-academy -c conda-forge python=3.12 git
@@ -104,7 +107,8 @@ conda create --yes --name watertap-academy -c conda-forge python=3.12 git
 
 ### 9. Activate the Conda environment
 
-Run the following command to activate the newly created `watertap-academy` environment:
+Run the following command to activate the newly created `watertap-academy` environment. Activating this environment ensures that your workspace has
+all of the necessary dependencies to run the WaterTAP Academy files.
 
 ```
 conda activate watertap-academy
