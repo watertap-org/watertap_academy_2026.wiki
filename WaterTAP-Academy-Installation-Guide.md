@@ -49,7 +49,7 @@ VSCode is the free Microsoft integrated development environment (IDE) we will be
 
 In File Explorer, create a folder where you'd like to store all of your WaterTAP Academy content. Let's create a folder called watertap_academy and store it under Users/your_username. We recommend that you iteratively update this directory as the Academy progresses by adding content folders for each week. Weekly content will be shared through email and will also be accessible through the [Release](https://github.com/watertap-org/watertap_academy_2026/releases) page. 
 
-<img width="750" height="326" alt="image" src="https://github.com/user-attachments/assets/b5e30205-ab0e-437c-9da5-de567c1452ce" />
+<img width="976" height="326" alt="image" src="https://github.com/user-attachments/assets/b5e30205-ab0e-437c-9da5-de567c1452ce" />
 
 ### 4. Open VSCode. 
 
