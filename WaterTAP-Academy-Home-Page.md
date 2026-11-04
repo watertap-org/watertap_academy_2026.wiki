@@ -7,3 +7,5 @@ This page will contain links to academy resources, updates on the academy sessio
 ## General information
 
 [[WaterTAP Academy Installation Guide]]
+
+*Questions or comments?* Please send email to watertap-contact@lbl.gov.
