@@ -122,8 +122,6 @@ The name of the active environment should be shown at the bottom left before the
 > The environment will need to be reactivated every time you open the terminal window.
 
 ### 10. Install WaterTAP 
-Now we'll install the WaterTAP codebase. 
-
 In the terminal, run the following cell to install WaterTAP inside your "watertap-academy" environment:
 
 ```
