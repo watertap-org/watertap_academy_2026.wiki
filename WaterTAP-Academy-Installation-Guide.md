@@ -156,8 +156,8 @@ python -m ipykernel install --user --name watertap-academy
 
 ### 14. Download the Week 0 Tutorials
 In the [Week 0 Directory](https://github.com/watertap-org/watertap_academy_2026/tree/main/week0) of the WaterTAP Academy repository, click on each of the files ending in .ipynb, and download it. After it's done downloading, move it to your local watertap_academy folder such that it appears in your VSCdoe workspace.
-<img width="1917" height="1000" alt="image" src="https://github.com/user-attachments/assets/ccec2a24-ac0a-447a-9494-9f7e0fc50bda" />
 
+<img width="1917" height="860" alt="image" src="https://github.com/user-attachments/assets/77ff0212-9584-4b7c-b889-f27d5e66ac03" />
 
 
 
@@ -165,7 +165,6 @@ In the [Week 0 Directory](https://github.com/watertap-org/watertap_academy_2026/
 
 There are two ways to open jupyter notebooks:
 1. **VSCode**: Double-click on the filename to open the notebook directly in VSCode.
-<img width="1852" height="202" alt="image" src="https://github.com/user-attachments/assets/878528ee-f117-4f74-8e54-56367e9d4897" />
 
 
 2. **Browser:** Run the following command in the terminal to open the Jupyter server in your browser (Google, Edge, etc.), then use the directory to navigate to the tutorial you want to open.
@@ -174,14 +173,10 @@ There are two ways to open jupyter notebooks:
 jupyter lab [insert name of a notebook - they will need to add to this folder first]
 ```
 
-<img width="1917" height="690" alt="image" src="https://github.com/user-attachments/assets/a9386054-cd2e-48b5-b22f-13bb0c2ad4e8" />
-
 
 ### 16. Test the installation
 
 As a way to quickly test if the installation process above was successful, run the `[pyomo_watertap_intro_tutorial]` notebook automatically. Make sure the kernel in the top-right corner is set to "watertap-academy", and then click the "Run All" (if in VSCode) or ⏩ (if in the browser).
-
-![Restart Kernel](https://github.com/user-attachments/assets/280b4c6d-f9c2-4818-91ee-f0f618a94fc6)
 
 - The notebook should take a minutes to finish running
 - If there are no errors, all the cells of the notebooks should be populated with various outputs
