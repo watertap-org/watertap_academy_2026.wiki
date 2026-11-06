@@ -167,12 +167,14 @@ In the [Week 0 Directory](https://github.com/watertap-org/watertap_academy_2026/
 There are two ways to open jupyter notebooks:
 1. **VSCode**: Double-click on the filename to open the notebook directly in VSCode.
 
+![VSCode Tutorial](https://github.com/user-attachments/assets/2dff6ef5-e3b8-40c4-ab0b-d16226ca97f1)
 
 2. **Browser:** Run the following command in the terminal to open the Jupyter server in your browser (Google, Edge, etc.), then use the directory to navigate to the tutorial you want to open.
     
 ```
-jupyter lab [insert name of a notebook - they will need to add to this folder first]
+jupyter lab
 ```
+![Browser Tutorial](https://github.com/user-attachments/assets/ed18bb7d-ec70-4ae0-ba9a-3107f5586b50)
 
 
 ### 16. Test the installation
