@@ -116,8 +116,6 @@ conda activate watertap-academy
 
 The name of the active environment should be shown at the bottom left before the prompt:
 
-<img width="690" height="107" alt="image" src="https://github.com/user-attachments/assets/83a44cce-8360-442f-9517-214b12f52ca5" />
-
 ![Activate Environment](https://github.com/user-attachments/assets/83a44cce-8360-442f-9517-214b12f52ca5)
 
 
