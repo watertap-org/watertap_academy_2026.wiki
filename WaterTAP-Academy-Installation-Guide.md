@@ -157,8 +157,6 @@ python -m ipykernel install --user --name watertap-academy
 ### 14. Download the Week 0 Tutorials
 In the [Week 0 Directory](https://github.com/watertap-org/watertap_academy_2026/tree/main/week0) of the WaterTAP Academy repository, click on each of the files ending in .ipynb, and download it. After it's done downloading, move it to your local watertap_academy folder such that it appears in your VSCdoe workspace.
 
-<img width="1917" height="860" alt="image" src="https://github.com/user-attachments/assets/e3aa505e-06be-497f-b04e-de062393d69b" />
-
 ![Tutorial Download](https://github.com/user-attachments/assets/e3aa505e-06be-497f-b04e-de062393d69b)
 
 
