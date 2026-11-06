@@ -173,7 +173,7 @@ jupyter lab
 
 As a way to quickly test if the installation process above was successful, run the `pyomo_watertap_intro_tutorial` notebook. Make sure the kernel in the top-right corner is set to "watertap-academy", and then click the "Run All" (if in VSCode) or ⏩ (if in the browser).
 
-- The notebook should take a minutes to finish running
+- The notebook should take a minute to finish running
 - If there are no errors, all the cells of the notebooks should be populated with various outputs
 - If there are errors, error messages (typically in red color) will be shown instead
 - To "reset" the notebook to the initial empty state and run it again, select click "⟲ Restart" (if in VSCode) or ⟳ (if in the browser).
