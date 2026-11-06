@@ -49,7 +49,7 @@ VSCode is the free Microsoft integrated development environment (IDE) we will be
 
 Download the [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip) containing all of the existing Academy materials. This ZIP file (named watertap_academy) link will be updated weekly as new materials are released for the Academy. We recommend that you extract this ZIP file to a directory that is easily accessible to you. For the purposes of this walkthrough, we'll assume the watertap_academy folder is saved under Users/your_username. In addition to the [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip), weekly content will also be shared through email, so utilize either of these resources to keep your local directory up-to-date. 
 
-<img width="976" height="326" alt="image" src="https://github.com/user-attachments/assets/b5e30205-ab0e-437c-9da5-de567c1452ce" />
+![WTA Download](https://github.com/user-attachments/assets/5e0a0091-eab0-4abc-bfb7-73fe7824fc02)
 
 ### 4. Open VSCode. 
 
