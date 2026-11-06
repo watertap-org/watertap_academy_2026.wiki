@@ -154,37 +154,38 @@ python -m ipykernel install --user --name watertap-academy
 ```
 
 
-### 14. Start the Jupyter server
+### 14. Download the Week 0 Tutorials
+In the [Week 0 Directory](https://github.com/watertap-org/watertap_academy_2026/tree/main/week0) of the WaterTAP Academy repository, click on each of the files ending in .ipynb, and download it. After it's done downloading, move it to your local watertap_academy folder such that it appears in your VSCdoe workspace.
+<img width="1471" height="362" alt="image" src="https://github.com/user-attachments/assets/4f8a48fd-09ad-4d25-903d-8f7219757b63" />
 
-Run the following command to start the Jupyter server from the current directory, specifying the introductory tutorial as the starting notebook:
+
+
+### 15. Start the Jupyter server
+
+There are two ways to open jupyter notebooks:
+1. **VSCode**: Double-click on the filename to open the notebook directly in VSCode.
+<img width="1852" height="202" alt="image" src="https://github.com/user-attachments/assets/878528ee-f117-4f74-8e54-56367e9d4897" />
+
+
+2. **Browser:** Run the following command in the terminal to open the Jupyter server in your browser (Google, Edge, etc.), then use the directory to navigate to the tutorial you want to open.
     
 ```
 jupyter lab [insert name of a notebook - they will need to add to this folder first]
 ```
 
+<img width="322" height="337" alt="image" src="https://github.com/user-attachments/assets/6527f580-64fd-4d93-a4fb-925ca7b07821" />
 
-### 15. Test the installation
 
-As a way to quickly test if the installation process above was successful, you can run the `[insert name of notebook]` notebook automatically (i.e. not interactively). To do so, select `Kernel > Restart Kernel and Run All Cells` from the menu bar.
+### 16. Test the installation
+
+As a way to quickly test if the installation process above was successful, run the `[pyomo_watertap_intro_tutorial]` notebook automatically. Make sure the kernel in the top-right corner is set to "watertap-academy", and then click the "Run All" (if in VSCode) or ⏩ (if in the browser).
 
 ![Restart Kernel](https://github.com/user-attachments/assets/280b4c6d-f9c2-4818-91ee-f0f618a94fc6)
 
-- The notebook should take a few minutes to finish running
-- While running, the kernel indicator near the top-right corner will become "busy" (solid gray circle); when finished, it will switch back to the "idle" state (white with gray border)
+- The notebook should take a minutes to finish running
 - If there are no errors, all the cells of the notebooks should be populated with various outputs
 - If there are errors, error messages (typically in red color) will be shown instead
-- To "reset" the notebook to the initial empty state and run it again, select `Kernel > Restart Kernel and Run All Cells` from the menu bar
-
-
-### 16. Select the WaterTAP kernel to use to run the notebook
-
-In the "Select Kernel" pop-up menu, select the `watertap-academy` entry (which corresponds to the registration command in Step 8).
-
-![Select Kernel](https://github.com/user-attachments/assets/5c060bbf-fdef-4a9a-aff4-7b5634ebc499)
-
-> [!NOTE]
-> You might have to repeat this selection and/or ensure that the `wta26` kernel is being used when launching (opening) other notebooks. The current kernel selection can be seen in the top-right corner of the notebook page.
-
+- To "reset" the notebook to the initial empty state and run it again, select click "⟲ Restart" (if in VSCode) or ⟳ (if in the browser).
 
 ### 17. Install Reaktoro
 
