@@ -1,6 +1,6 @@
 # Welcome to the Watertap Academy 2026 wiki!
 
-Last updated: 4 Nov 2026
+Last updated: 6 Nov 2026
 
 This page will contain links to academy resources, updates on the academy sessions, and contact information for the team.
 
