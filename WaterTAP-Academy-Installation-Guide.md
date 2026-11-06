@@ -156,7 +156,7 @@ python -m ipykernel install --user --name watertap-academy
 
 ### 14. Download the Week 0 Tutorials
 In the [Week 0 Directory](https://github.com/watertap-org/watertap_academy_2026/tree/main/week0) of the WaterTAP Academy repository, click on each of the files ending in .ipynb, and download it. After it's done downloading, move it to your local watertap_academy folder such that it appears in your VSCdoe workspace.
-<img width="1917" height="672" alt="image" src="https://github.com/user-attachments/assets/ccec2a24-ac0a-447a-9494-9f7e0fc50bda" />
+<img width="1917" height="1000" alt="image" src="https://github.com/user-attachments/assets/ccec2a24-ac0a-447a-9494-9f7e0fc50bda" />
 
 
 
@@ -174,7 +174,7 @@ There are two ways to open jupyter notebooks:
 jupyter lab [insert name of a notebook - they will need to add to this folder first]
 ```
 
-<img width="322" height="337" alt="image" src="https://github.com/user-attachments/assets/6527f580-64fd-4d93-a4fb-925ca7b07821" />
+<img width="1917" height="690" alt="image" src="https://github.com/user-attachments/assets/a9386054-cd2e-48b5-b22f-13bb0c2ad4e8" />
 
 
 ### 16. Test the installation
