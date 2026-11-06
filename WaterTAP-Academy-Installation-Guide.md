@@ -47,7 +47,7 @@ VSCode is the free Microsoft integrated development environment (IDE) we will be
 
 ### 3. Create WaterTAP Academy Directory
 
-In File Explorer, create a folder where you'd like to store all of your WaterTAP Academy content. Let's create a folder called watertap_academy and store it under Users/your_username. We recommend that you iteratively update this directory as the Academy progresses by adding content folders for each week. Weekly content will be shared through email and will also be accessible through the [Release](https://github.com/watertap-org/watertap_academy_2026/releases) page. 
+Download the [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip) containing all of existing Academy materials. This ZIP file (named watertap_academy) link will be updated weekly as new materials are released for the Academy. We recommend that you extract this ZIP file to a directory that is easily accessible to you. For the purposes of this walkthrough, we'll assume the watertap_academy folder is saved under Users/your_username. In addition to the [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip, weekly content will also be shared through email, so utilize either of these resources to keep your local directory up-to-date. 
 
 <img width="976" height="326" alt="image" src="https://github.com/user-attachments/assets/b5e30205-ab0e-437c-9da5-de567c1452ce" />
 
@@ -154,7 +154,7 @@ python -m ipykernel install --user --name watertap-academy
 ```
 
 
-### 14. Download the Week 0 Tutorials
+### 14. Download the WaterTAP Academy Materials
 In the [Week 0 Directory](https://github.com/watertap-org/watertap_academy_2026/tree/main/week0) of the WaterTAP Academy repository, click on each of the files ending in .ipynb, and download it. After it's done downloading, move it to your local watertap_academy folder such that it appears in your VSCdoe workspace.
 
 ![Tutorial Download](https://github.com/user-attachments/assets/e3aa505e-06be-497f-b04e-de062393d69b)
