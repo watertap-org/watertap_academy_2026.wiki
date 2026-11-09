@@ -12,7 +12,7 @@ To access content for the WaterTAP Academy, you must have:
 Likewise, this installation guide will be broken down into the following parts:
 
 - **Part 1: Installing Miniforge**
-  - Installing Miniforge
+  - Download & Install Miniforge Install Script
 
 - **Part 2: Installing VSCode**
     - Installing VSCode
@@ -150,15 +150,7 @@ The name of the active environment should be shown at the bottom left before the
 > [!NOTE]
 > The environment will need to be reactivated every time you want to run WaterTAP materials
 
-### 6. Install the Reaktoro-PSE dependencies for detailed chemistry integration
-
-WaterTAP uses Reaktoro-PSE for detailed chemistry modeling. Install `reaktoro-pse` with the following command:
-
-```
-pip install reaktoro-pse==0.4.1
-``` 
-
-### 7. Install IDAES solvers
+### 6. Install IDAES solvers
  
 To solve WaterTAP flowsheets, a solver must be installed. WaterTAP uses the IDAES distribution of IPOPT as the default solver. 
 
