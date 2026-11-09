@@ -120,11 +120,14 @@ Open a new terminal window in VSCode by going to Terminal > New Terminal from th
 
 <img width="672" height="361" alt="open-new-terminal-vscode" src="https://github.com/user-attachments/assets/73482f91-122b-4fc5-b259-544bff7f7114" />
 
+The new terminal should open at the bottom of the VSCode screen.
 
-### 8. Create the Conda environment
+### 4. Create the Conda environment
 
-At the terminal prompt, run the following command to create the Conda environment. Conda environments are
+Conda environments are
 isolated workspaces for a Python project that has its own set of installed packages and dependencies. This will install WaterTAP and other packages necessary to use WaterTAP Academy materials.
+
+At the terminal prompt, run the following command to create the Conda environment. This will create a Conda environment called `watertap-academy` that you will use to run all WaterTAP Academy materials.
 
 ```sh
 conda create --yes --name watertap-academy -c conda-forge python=3.12 watertap=1.8 git jupyterlab ipywidgets
