@@ -62,6 +62,9 @@ Finally, you will need to exit out of Terminal and restart for these changes to 
 
 ## Part 2: Installing VSCode
 
+> [!NOTE]  
+> If you already have VSCode installed, you can go to Part 3.
+
 VSCode is the free Microsoft integrated development environment (IDE) we will be using for the WaterTAP Academy. In addition to installing the VSCode application, we need to install the Python and GitHub extensions. For an introductory tutorial on VSCode, visit their official [Getting Started](https://code.visualstudio.com/docs/getstarted/getting-started) page.
 
 ### 1. [Download the VSCode installer](https://code.visualstudio.com/download) for macOS with Apple Silicon. 
