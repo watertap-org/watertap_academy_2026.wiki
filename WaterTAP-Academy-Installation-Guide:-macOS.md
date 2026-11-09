@@ -130,7 +130,7 @@ The new terminal should open at the bottom of the VSCode screen.
 
 ### 4. Create the `watertap-academy` Conda environment
 
-Conda environments are isolated workspaces for a Python project that has its own set of installed packages and dependencies. This will install WaterTAP and other packages necessary to use WaterTAP Academy materials.
+Conda environments are isolated workspaces for a Python project that has their own set of installed packages and dependencies.
 
 At the terminal prompt, run the following command to create the Conda environment. This will create a Conda environment called `watertap-academy` that you will use to run all WaterTAP Academy materials.
 
@@ -168,7 +168,7 @@ You should see something similar to below once the extensions are installed:
 <img width="616" height="165" alt="idaes-get-extensions-output" src="https://github.com/user-attachments/assets/3baaf459-57bc-4cdc-b662-691fbec8c432" />
 
 
-### 8. Open a Jupyter Notebook
+### 7. Open a Jupyter Notebook
 
 Now, everything that is needed to run WaterTAP Academy materials is installed. In this step, we open a Jupyter notebook and test the installation.
 
@@ -177,7 +177,7 @@ In VSCode, open one of the Jupyter notebooks from the Week 0 materials
 <img width="288" height="305" alt="vscode-folder-open" src="https://github.com/user-attachments/assets/8c4b0d83-6335-48e3-93ee-36b938e210f8" />
 
 
-### 9. Run the Jupyter Notebook
+### 8. Run the Jupyter Notebook
 
 As a way to quickly test if the installation process above was successful, run the `pyomo_watertap_intro_tutorial` notebook. Make sure the kernel in the top-right corner is set to "watertap-academy", and then click the "Run All" (if in VSCode) or ⏩ (if in the browser).
 
@@ -185,15 +185,6 @@ As a way to quickly test if the installation process above was successful, run t
 - If there are no errors, all the cells of the notebooks should be populated with various outputs
 - If there are errors, error messages (typically in red color) will be shown instead
 - To "reset" the notebook to the initial empty state and run it again, select click "⟲ Restart" (if in VSCode) or ⟳ (if in the browser).
-
-### 16. Install Reaktoro
-
-Run the following commands to install Reaktoro, which is a tool that enables detailed chemistry integration. This will be necessary to run the tutorials for the Week 8 lecture. If prompted with "Proceed ([y]/n)?", type the letter y.
-
-```
-conda install -c conda-forge reaktoro=2.13.0 cyipopt=1.7.0
-pip install git+https://github.com/watertap-org/reaktoro-pse.git
-```
 
 
 ## Part 3: Installing the IDAES Flowsheet Processor (Graphical User Interface)
