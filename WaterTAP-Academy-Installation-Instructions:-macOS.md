@@ -32,14 +32,14 @@ Alternatively, Binder [![Binder](https://mybinder.org/badge_logo.svg)](https://m
 
 ### 1. Download Miniforge Install Script
 
-Miniforge is a tool for managing Python packages and environments. Download Miniforge for macOS arm64 (Apple Silicon) from this [website](https://conda-forge.org/download/). The "latest" version is recommended.
+Miniforge is a tool for managing Python packages and environments. Download the Miniforge install script for macOS arm64 (Apple Silicon) from this [website](https://conda-forge.org/download/). The "latest" version is recommended.
 
 <img width="947" height="617" alt="miniforge-install-pg" src="https://github.com/user-attachments/assets/3227398b-af7b-407a-9ff0-3b4f671d0664" />
 
 
 ### 2. Run Miniforge Install Script
 
-By default, the file downloaded in step 1 is saved to your Downloads folder. Open a terminal and run the installer with the following
+To install Miniforge, you will need to run the install script downloaded in Step 1. By default, the file is saved to your Downloads folder. Open a terminal and run the installer with the following
 
 ```sh
 bash path/to/Downloads/Miniforge3-Darwin-arm64.sh
@@ -47,13 +47,13 @@ bash path/to/Downloads/Miniforge3-Darwin-arm64.sh
 
 As part of this installation process, you will be prompted to accept the license agreement. Continue to scroll (or hit enter) until you are prompted to accept the license agreement by entering "yes".
 
-After accepting the license agreement, you will be asked if you want to authorize automatic conda shell initialization. We recommend that you enter "yes"
+After accepting the license agreement, you will be asked if you want to authorize automatic conda shell initialization. We recommend that you enter "yes":
   
-[Automatic conda shell init]<img width="721" height="219" alt="auto-init-conda" src="https://github.com/user-attachments/assets/f4939c6b-1b37-4676-adac-afe96cbf77f1" />
+<img width="721" height="219" alt="auto-init-conda" src="https://github.com/user-attachments/assets/f4939c6b-1b37-4676-adac-afe96cbf77f1" />
 
 Finally, you will need to exit out of Terminal and restart for these changes to take effect.
 
-[Finish miniforge install]<img width="728" height="350" alt="install-miniforge-end" src="https://github.com/user-attachments/assets/087b7bf3-5282-4f69-89dc-9851395127cc" />
+<img width="728" height="350" alt="install-miniforge-end" src="https://github.com/user-attachments/assets/087b7bf3-5282-4f69-89dc-9851395127cc" />
 
 
 ## Part 2: Installing VSCode, Python, and WaterTAP
