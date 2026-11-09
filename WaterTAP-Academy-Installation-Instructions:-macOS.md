@@ -31,6 +31,9 @@ Alternatively, Binder [![Binder](https://mybinder.org/badge_logo.svg)](https://m
 
 ## Part 1: Installing Miniforge
 
+> [!NOTE]  
+> If you already have an Anaconda distribution of Python installed, you can go to Part 2.
+
 ### 1. Download Miniforge Install Script
 
 Miniforge is a tool for managing Python packages and environments. Download the Miniforge install script for macOS arm64 (Apple Silicon) from this [website](https://conda-forge.org/download/). The "latest" version is recommended.
@@ -72,7 +75,8 @@ VSCode is the free Microsoft integrated development environment (IDE) we will be
 
 Download this [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip) that contains all of the existing Academy materials. This ZIP file (named watertap_academy) link will be updated weekly as new materials are released for the Academy. We recommend that you extract this ZIP file to a directory that is easily accessible to you. For the purposes of this walkthrough, we'll assume the watertap_academy folder is saved in your local Documents folder (e.g., your_username/Documents/watertap_academy). In addition to the [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip), weekly content will also be shared through email, so utilize either of these resources to keep your local directory up-to-date. 
 
-![WTA Download](https://github.com/user-attachments/assets/5e0a0091-eab0-4abc-bfb7-73fe7824fc02)
+<img width="712" height="435" alt="finder-folder-view" src="https://github.com/user-attachments/assets/c069f75e-4e58-4f28-8218-3e2f1ae54482" />
+
 
 ### 4. Open VSCode. 
 
