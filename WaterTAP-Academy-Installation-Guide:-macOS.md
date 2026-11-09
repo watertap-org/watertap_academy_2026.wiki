@@ -124,7 +124,7 @@ You can open the `watertap_academy` folder either by going to _File > Open Folde
 
 With the watertap_academy folder open, you can now create the Conda Python environment and install WaterTAP and related dependencies.
 
-Open a new terminal window in VSCode by going to Terminal > New Terminal from the top menu
+Open a new terminal window in VSCode by going to _Terminal > New Terminal_ from the top menu
 
 <img width="672" height="361" alt="open-new-terminal-vscode" src="https://github.com/user-attachments/assets/73482f91-122b-4fc5-b259-544bff7f7114" />
 
@@ -172,21 +172,38 @@ You should see something similar to below once the extensions are installed:
 
 ### 7. Open a Jupyter Notebook
 
-Now, everything that is needed to run WaterTAP Academy materials is installed. In this step, we open a Jupyter notebook and test the installation.
+At this point, everything that is needed to run WaterTAP Academy materials is installed. In this step, we open a Jupyter notebook and test the installation.
 
-In VSCode, open one of the Jupyter notebooks from the Week 0 materials
+In VSCode, open the notebook named `pyomo_watertap_intro_tutorial.ipynb` located in the Week 0 materials folder:
 
-<img width="288" height="305" alt="vscode-folder-open" src="https://github.com/user-attachments/assets/8c4b0d83-6335-48e3-93ee-36b938e210f8" />
+<img width="349" height="360" alt="open-notebook-vscode" src="https://github.com/user-attachments/assets/f2976c7e-cc0b-410f-8696-adf2ec926529" />
 
+### 8. Select Kernel for Notebook
+
+Before running the notebook, we need to tell Python what environment to use to run the notebook. This is the Conda environment called `watertap-academy` we created earlier.
+
+With the notebook open in VSCode, there is a button that labeled "Select Kernel" in the upper right:
+
+<img width="1092" height="443" alt="jupyter-notebook-vscode-select-kernel-highlight" src="https://github.com/user-attachments/assets/f12434d8-1620-4c84-9695-3d655478137d" />
+
+Click this button, select "Python Environments", and then select the `watertap-academy` environment for the notebook kernel.
+
+<img width="1091" height="439" alt="select-kernel-vscode-highlight" src="https://github.com/user-attachments/assets/49b6503f-6ccf-4931-940f-3a0edb216322" />
+
+> [!NOTE]  
+> You will need to select the kernel for every Jupyter notebook you open.
 
 ### 8. Run the Jupyter Notebook
 
-As a way to quickly test if the installation process above was successful, run the `pyomo_watertap_intro_tutorial` notebook. Make sure the kernel in the top-right corner is set to "watertap-academy", and then click the "Run All" (if in VSCode) or ⏩ (if in the browser).
+As a way to quickly test if the installation process above was successful, run the `pyomo_watertap_intro_tutorial` notebook. Click the "Run All" button at the top of the notebook:
+
+<img width="1092" height="443" alt="jupyter-notebook-vscode-run-all" src="https://github.com/user-attachments/assets/6b32fcc6-fe65-46dd-b012-1ff06301bd66" />
+
 
 - The notebook should take a minute to finish running
 - If there are no errors, all the cells of the notebooks should be populated with various outputs
 - If there are errors, error messages (typically in red color) will be shown instead
-- To "reset" the notebook to the initial empty state and run it again, select click "⟲ Restart" (if in VSCode) or ⟳ (if in the browser).
+- To "reset" the notebook to the initial empty state and run it again, select click "⟲ Restart".
 
 
 ## Part 3: Installing the IDAES Flowsheet Processor (Graphical User Interface)
