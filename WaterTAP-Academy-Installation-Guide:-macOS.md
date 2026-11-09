@@ -38,7 +38,7 @@ Alternatively, Binder [![Binder](https://mybinder.org/badge_logo.svg)](https://m
 
 Miniforge is a tool for managing Python packages and environments. Download the Miniforge install script for macOS arm64 (Apple Silicon) from this [website](https://conda-forge.org/download/). The "latest" version is recommended.
 
-<img width="947" height="617" alt="miniforge-install-pg" src="https://github.com/user-attachments/assets/3227398b-af7b-407a-9ff0-3b4f671d0664" />
+<img width="947" height="617" alt="miniforge-install-pg-highlight" src="https://github.com/user-attachments/assets/f4154acb-ffa2-4b52-84d1-b5f594379936" />
 
 
 ### 2. Run Miniforge Install Script
