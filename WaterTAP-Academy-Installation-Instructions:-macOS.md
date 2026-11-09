@@ -40,13 +40,13 @@ Miniforge is a tool for managing Python packages and environments. Download the 
 
 ### 2. Run Miniforge Install Script
 
-To install Miniforge, you will need to run the install script downloaded in Step 1. By default, the file is saved to your Downloads folder. Open a terminal and run the installer with the following
+To install Miniforge, you will need to run the install script downloaded in Step 1. By default, the file is saved to your Downloads folder. Open a Terminal and run the installer with the following
 
 ```sh
 bash path/to/Downloads/Miniforge3-Darwin-arm64.sh
 ```
 
-As part of this installation process, you will be prompted to accept the license agreement. Continue to scroll (or hit enter) until you are prompted to accept the license agreement by entering "yes".
+After running this command, Miniforge will start to install. As part of this installation process, you will need accept the license agreement. Continue to scroll (or hit enter) until you are prompted to accept the license agreement by entering "yes".
 
 After accepting the license agreement, you will be asked if you want to authorize automatic conda shell initialization. We recommend that you enter "yes":
   
@@ -64,6 +64,8 @@ VSCode is the free Microsoft integrated development environment (IDE) we will be
 ### 1. [Download the VSCode installer](https://code.visualstudio.com/download) for macOS with Apple Silicon. 
 
 ### 2. Click and drag VSCode to Applications.
+
+<img width="481" height="352" alt="click-and-drag-vscode" src="https://github.com/user-attachments/assets/ef3372a0-9bd1-4c6b-b175-3dd5fe989192" />
 
 
 ### 3. Create WaterTAP Academy Directory
