@@ -87,7 +87,7 @@ At the terminal prompt, run the following command to create the Conda environmen
 isolated workspaces for a Python project that has its own set of installed packages and dependencies.
 
 ```sh
-conda create --yes --name watertap-academy -c conda-forge python=3.12 git
+conda create -n watertap-academy -c conda-forge python=3.12 watertap=1.8 git jupyterlab ipywidgets
 ```
 
 > [!NOTE]  
@@ -122,11 +122,11 @@ The name of the active environment should be shown at the bottom left before the
 > [!NOTE]
 > The environment will need to be reactivated every time you open the terminal window.
 
-### 10. Install WaterTAP 
+### 10. Install Reaktoro-PSE
 In the terminal, run the following cell to install WaterTAP inside your "watertap-academy" environment:
 
 ```
-pip install watertap
+pip install reaktoro-pse==0.4.1
 ```
 
 ### 11. Install the IDAES solvers
@@ -146,7 +146,7 @@ Run the following command to install the dependencies needed to run notebooks:
 pip install "watertap[notebooks]"
 ```
 
-### 13. Register the WaterTAP Academy conda environment with Jupyter
+### 13. Register the WaterTAP Academy environment with Jupyter
 
 Run the following command to configure Jupyter to recognize the current WaterTAP environment:
 
