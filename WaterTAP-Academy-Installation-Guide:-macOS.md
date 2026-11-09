@@ -132,7 +132,7 @@ Conda environments are isolated workspaces for a Python project that has its own
 At the terminal prompt, run the following command to create the Conda environment. This will create a Conda environment called `watertap-academy` that you will use to run all WaterTAP Academy materials.
 
 ```sh
-conda create --yes --name watertap-academy -c conda-forge python=3.12 watertap=1.8 git jupyterlab ipywidgets
+conda create -n -y watertap-academy -c conda-forge python=3.12 reaktoro-pse=0.4.1 watertap=1.8 jupyterlab ipywidgets
 ```
 
 ### 5. Activate the Conda environment
