@@ -138,15 +138,7 @@ idaes get-extensions --verbose
 ```
 
 
-### 12. Install the Jupyter dependencies
-
-Run the following command to install the dependencies needed to run notebooks:
-
-```
-pip install "watertap[notebooks]"
-```
-
-### 13. Register the WaterTAP Academy environment with Jupyter
+### 12. Register the WaterTAP Academy environment with Jupyter
 
 Run the following command to configure Jupyter to recognize the current WaterTAP environment:
 
@@ -154,7 +146,7 @@ Run the following command to configure Jupyter to recognize the current WaterTAP
 python -m ipykernel install --user --name watertap-academy
 ```
 
-### 14. Start the Jupyter server
+### 13. Start the Jupyter server
 
 There are two ways to open jupyter notebooks:
 1. **VSCode**: Double-click on the filename to open the notebook directly in VSCode.
@@ -169,7 +161,7 @@ jupyter lab
 ![Browser Tutorial](https://github.com/user-attachments/assets/ed18bb7d-ec70-4ae0-ba9a-3107f5586b50)
 
 
-### 15. Test the installation
+### 14. Test the installation
 
 As a way to quickly test if the installation process above was successful, run the `pyomo_watertap_intro_tutorial` notebook. Make sure the kernel in the top-right corner is set to "watertap-academy", and then click the "Run All" (if in VSCode) or ⏩ (if in the browser).
 
@@ -178,15 +170,11 @@ As a way to quickly test if the installation process above was successful, run t
 - If there are errors, error messages (typically in red color) will be shown instead
 - To "reset" the notebook to the initial empty state and run it again, select click "⟲ Restart" (if in VSCode) or ⟳ (if in the browser).
 
-### 16. Install Reaktoro
-
-Run the following commands to install Reaktoro, which is a tool that enables detailed chemistry integration. This will be necessary to run the tutorials for the Week 8 lecture. If prompted with "Proceed ([y]/n)?", type the letter y.
-
+### 15. Test Reaktoro and the solvers
 ```
-conda install -c conda-forge reaktoro=2.13.0 cyipopt=1.7.0
-pip install git+https://github.com/watertap-org/reaktoro-pse.git
+python -m reaktoro_pse.examples.simple_desalination
 ```
-
+The output should include `EXIT: Optimal Solution Found` and no `Traceback`.
 
 ## Part 3: Installing the IDAES Flowsheet Processor (Graphical User Interface)
 
