@@ -14,17 +14,17 @@ Likewise, this installation guide will be broken down into the following parts:
 - **Part 1: Installing Miniforge**
   - Installing Miniforge
 
-- **Part 2: Installing VSCode, Python, and WaterTAP**
+- **Part 2: Installing VSCode**
     - Installing VSCode
     - Installing VSCode extensions
-    - Creating the conda environment
+
+- **Part 3: Installing WaterTAP**
+    - Creating the Conda environment
     - Installing WaterTAP
-    - Setting up Jupyter Lab
-    - Installing Reaktoro
 
-- **Part 3: Installing the IDAES Flowsheet Processor (Graphical User Interface)**
+- **Part 4: Installing the IDAES Flowsheet Processor (Graphical User Interface)**
 
-- **Part 4: Optional Steps**
+- **Part 5: Optional Steps**
   - Creating a GitHub account
 
 Alternatively, Binder [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/watertap-org/watertap_academy_2026/main) can be used to access WaterTAP Academy materials through a web browser without having to install anything. Binder is an online service providing a short-lived temporary sandbox environment on public cloud resources where Jupyter notebooks can be run, free of charge, without having to install any software locally.
