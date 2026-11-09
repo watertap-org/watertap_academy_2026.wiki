@@ -86,6 +86,7 @@ VSCode extensions are add-ons that allow users to customize their workflow by in
 
 <img width="574" height="85" alt="Jupyter Extension badge" src="https://github.com/user-attachments/assets/c19cbeb9-421b-4c16-9206-02e9366d83cb" />
 
+
 > [!NOTE]  
 > You may be prompted to install command line developer tools. This is optional but is not necessary for using VSCode with WaterTAP Academy materials.
 >
@@ -99,6 +100,8 @@ VSCode extensions are add-ons that allow users to customize their workflow by in
 Download this [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip) that contains all of the existing Academy materials. This ZIP file (named `watertap_academy`) link will be updated as new materials are released for the Academy. 
 
 We recommend that you extract this ZIP file to a directory that is easily accessible to you. For the purposes of this walkthrough, we'll assume the watertap_academy folder is saved in your local Documents folder (e.g., `your_username/Documents/watertap_academy`). In addition to the [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip), weekly content will also be shared through email, so utilize either of these resources to keep your local directory up-to-date. 
+
+Right now, this directory will only contain the Week 0 materials: 
 
 <img width="712" height="435" alt="finder-folder-view" src="https://github.com/user-attachments/assets/c069f75e-4e58-4f28-8218-3e2f1ae54482" />
 
@@ -122,10 +125,9 @@ Open a new terminal window in VSCode by going to Terminal > New Terminal from th
 
 The new terminal should open at the bottom of the VSCode screen.
 
-### 4. Create the Conda environment
+### 4. Create the `watertap-academy` Conda environment
 
-Conda environments are
-isolated workspaces for a Python project that has its own set of installed packages and dependencies. This will install WaterTAP and other packages necessary to use WaterTAP Academy materials.
+Conda environments are isolated workspaces for a Python project that has its own set of installed packages and dependencies. This will install WaterTAP and other packages necessary to use WaterTAP Academy materials.
 
 At the terminal prompt, run the following command to create the Conda environment. This will create a Conda environment called `watertap-academy` that you will use to run all WaterTAP Academy materials.
 
@@ -133,24 +135,22 @@ At the terminal prompt, run the following command to create the Conda environmen
 conda create --yes --name watertap-academy -c conda-forge python=3.12 watertap=1.8 git jupyterlab ipywidgets
 ```
 
-### 9. Activate the Conda environment
+### 5. Activate the Conda environment
 
-Run the following command to activate the newly created `watertap-academy` environment. Activating this environment ensures that your workspace has
-all of the necessary dependencies to run the WaterTAP Academy files.
+Run the following command to activate the newly created `watertap-academy` environment.
 
 ```
 conda activate watertap-academy
 ```
 
-
 The name of the active environment should be shown at the bottom left before the prompt:
 
-<img width="778" height="34" alt="conda-activate-watertap-academy" src="https://github.com/user-attachments/assets/81fd3235-3b56-42f4-a746-642f19e3664c" />
+<img width="629" height="32" alt="conda-activate-watertap-academy" src="https://github.com/user-attachments/assets/e13bad89-d86c-488d-ba93-f94a6a7f6653" />
 
 > [!NOTE]
-> The environment will need to be reactivated every time you open the terminal window.
+> The environment will need to be reactivated every time you want to run WaterTAP materials
 
-### 10. Install the Reaktoro-PSE dependencies for detailed chemistry integration
+### 6. Install the Reaktoro-PSE dependencies for detailed chemistry integration
 
 WaterTAP uses Reaktoro-PSE for detailed chemistry modeling. Install `reaktoro-pse` with the following command:
 
@@ -158,31 +158,30 @@ WaterTAP uses Reaktoro-PSE for detailed chemistry modeling. Install `reaktoro-ps
 pip install reaktoro-pse==0.4.1
 ``` 
 
-### 10. Install IDAES solvers
+### 7. Install IDAES solvers
  
+To solve WaterTAP flowsheets, a solver must be installed. WaterTAP uses the IDAES distribution of IPOPT as the default solver. 
+
 Run the following command to install the IDAES solvers:
 
 ```
 idaes get-extensions --verbose
 ```
 
+You should see something similar to below once the extensions are installed:
+
 <img width="620" height="168" alt="idaes-get-extensions-output" src="https://github.com/user-attachments/assets/dafc6aaf-6bfc-42e0-a718-e05e80e6e374" />
 
-### 12. Open a Jupyter Notebook
+### 8. Open a Jupyter Notebook
+
+Now, everything that is needed to run WaterTAP Academy materials is installed. In this step, we open a Jupyter notebook and test the installation.
 
 In VSCode, open one of the Jupyter notebooks from the Week 0 materials
 
-![VSCode Tutorial](https://github.com/user-attachments/assets/2dff6ef5-e3b8-40c4-ab0b-d16226ca97f1)
-
-2. **Browser:** Run the following command in the terminal to open the Jupyter server in your browser (Google, Edge, etc.), then use the directory to navigate to the tutorial you want to open.
-    
-```
-jupyter lab
-```
-![Browser Tutorial](https://github.com/user-attachments/assets/ed18bb7d-ec70-4ae0-ba9a-3107f5586b50)
+<img width="288" height="305" alt="vscode-folder-open" src="https://github.com/user-attachments/assets/8c4b0d83-6335-48e3-93ee-36b938e210f8" />
 
 
-### 15. Test the installation
+### 9. Run the Jupyter Notebook
 
 As a way to quickly test if the installation process above was successful, run the `pyomo_watertap_intro_tutorial` notebook. Make sure the kernel in the top-right corner is set to "watertap-academy", and then click the "Run All" (if in VSCode) or ⏩ (if in the browser).
 
