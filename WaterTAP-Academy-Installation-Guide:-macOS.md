@@ -186,7 +186,7 @@ Before running the notebook, we need to tell Python what environment to use to r
 
 With the notebook open in VSCode, navigate to the button labeled "Select Kernel" in the upper right:
 
-<img width="1092" height="443" alt="jupyter-notebook-vscode-select-kernel-highlight" src="https://github.com/user-attachments/assets/f12434d8-1620-4c84-9695-3d655478137d" />
+<img width="999" height="561" alt="jupyter-notebook-vscode-select-kernel-highlight" src="https://github.com/user-attachments/assets/27b2ccbc-c1b2-440b-b46f-57d2a6caa4b2" />
 
 Click this button, select "Python Environments", and then select the `watertap-academy` environment for the notebook kernel.
 
@@ -199,7 +199,8 @@ Click this button, select "Python Environments", and then select the `watertap-a
 
 As a way to quickly test if the installation process above was successful, run the `pyomo_watertap_intro_tutorial` notebook. Click the "Run All" button at the top of the notebook:
 
-<img width="1092" height="443" alt="jupyter-notebook-vscode-run-all" src="https://github.com/user-attachments/assets/6b32fcc6-fe65-46dd-b012-1ff06301bd66" />
+<img width="1001" height="509" alt="jupyter-notebook-vscode-kernel-run-all-highlight" src="https://github.com/user-attachments/assets/87242ea3-3b28-449e-aa14-815815bfea52" />
+
 
 - The notebook should take a minute to finish running
 - If there are no errors, all the cells of the notebooks should be populated with various outputs
