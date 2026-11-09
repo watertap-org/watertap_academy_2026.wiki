@@ -43,7 +43,7 @@ Miniforge is a tool for managing Python packages and environments. Download the 
 
 ### 2. Run Miniforge Install Script
 
-To install Miniforge, you will need to run the install script downloaded in Step 1. By default, the file is saved to your Downloads folder. Open a Terminal and run the installer with the following
+To install Miniforge, you will need to run the install script downloaded in Step 1. By default, the file is saved to your Downloads folder. Open a Terminal and run the installer with `bash` followed by the path to the file downloaded in Step 1, e.g.:
 
 ```sh
 bash path/to/Downloads/Miniforge3-Darwin-arm64.sh
@@ -102,7 +102,7 @@ VSCode extensions are add-ons that allow users to customize their workflow by in
 
 ### 1. Download & Create WaterTAP Academy Directory
 
-Download this [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip) that contains all of the existing Academy materials. This ZIP file (named `watertap_academy`) link will be updated as new materials are released for the Academy. 
+Download this [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip) (named `watertap_academy`) that contains all of the existing Academy materials. This link will be updated as new materials are released for the Academy. 
 
 We recommend that you extract this ZIP file to a directory that is easily accessible to you. For the purposes of this walkthrough, we'll assume the watertap_academy folder is saved in your local Documents folder (e.g., `your_username/Documents/watertap_academy`). In addition to the [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip), weekly content will also be shared through email, so utilize either of these resources to keep your local directory up-to-date. 
 
@@ -122,7 +122,7 @@ You can open the `watertap_academy` folder either by going to _File > Open Folde
 
 ### 3. Open a terminal in VSCode
 
-With the watertap_academy folder open, you can now create the Conda Python environment and install WaterTAP and related dependencies.
+You can now create the Conda Python environment and install WaterTAP and related dependencies.
 
 Open a new terminal window in VSCode by going to _Terminal > New Terminal_ from the top menu
 
@@ -134,11 +134,13 @@ The new terminal should open at the bottom of the VSCode screen.
 
 Conda environments are isolated workspaces for a Python project that has their own set of installed packages and dependencies.
 
-At the terminal prompt, run the following command to create the Conda environment. This will create a Conda environment called `watertap-academy` that you will use to run all WaterTAP Academy materials.
+At the terminal prompt, run the following command to create the Conda environment. 
 
 ```sh
 conda create -n -y watertap-academy -c conda-forge python=3.12 reaktoro-pse=0.4.1 watertap=1.8 jupyterlab ipywidgets
 ```
+
+This will create a Conda environment called `watertap-academy` that you will use to run all WaterTAP Academy materials.
 
 ### 5. Activate the Conda environment
 
@@ -153,7 +155,7 @@ The name of the active environment should be shown at the bottom left before the
 <img width="629" height="32" alt="conda-activate-watertap-academy" src="https://github.com/user-attachments/assets/e13bad89-d86c-488d-ba93-f94a6a7f6653" />
 
 > [!NOTE]
-> The environment will need to be reactivated every time you want to run WaterTAP materials
+> The environment will need to be activated every time you want to run WaterTAP materials
 
 ### 6. Install IDAES solvers
  
@@ -165,7 +167,7 @@ Run the following command to install the IDAES solvers:
 idaes get-extensions
 ```
 
-You should see something similar to below once the extensions are installed:
+You should see something similar to this once the extensions are installed:
 
 <img width="616" height="165" alt="idaes-get-extensions-output" src="https://github.com/user-attachments/assets/3baaf459-57bc-4cdc-b662-691fbec8c432" />
 
@@ -174,15 +176,15 @@ You should see something similar to below once the extensions are installed:
 
 At this point, everything that is needed to run WaterTAP Academy materials is installed. In this step, we open a Jupyter notebook and test the installation.
 
-In VSCode, open the notebook named `pyomo_watertap_intro_tutorial.ipynb` located in the Week 0 materials folder:
+On the left side of VSCode, open the notebook named `pyomo_watertap_intro_tutorial.ipynb` located in the Week 0 materials folder:
 
 <img width="349" height="360" alt="open-notebook-vscode" src="https://github.com/user-attachments/assets/f2976c7e-cc0b-410f-8696-adf2ec926529" />
 
 ### 8. Select Kernel for notebook
 
-Before running the notebook, we need to tell Python what environment to use to run the notebook. This is the Conda environment called `watertap-academy` we created earlier.
+Before running the notebook, we need to tell Python what environment to use to run the notebook so it can locate the correct packages. This is the Conda environment called `watertap-academy` we created earlier.
 
-With the notebook open in VSCode, there is a button that labeled "Select Kernel" in the upper right:
+With the notebook open in VSCode, navigate to the button labeled "Select Kernel" in the upper right:
 
 <img width="1092" height="443" alt="jupyter-notebook-vscode-select-kernel-highlight" src="https://github.com/user-attachments/assets/f12434d8-1620-4c84-9695-3d655478137d" />
 
