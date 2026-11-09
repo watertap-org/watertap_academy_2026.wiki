@@ -4,6 +4,12 @@ Last updated: 9 Nov 2026
 
 This page will contain links to academy resources, updates on the academy sessions, and contact information for the team.
 
+## WaterTAP Academy Installation
+Follow the installation guide for your operating system to get started with the WaterTAP Academy.
+* [Windows](https://github.com/watertap-org/watertap_academy_2026/wiki/WaterTAP-Academy-Installation-Guide)
+* [MacOS]()
+* [Linux]()
+
 ## WaterTAP Academy Materials
 
 Click [here](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip) to download all of the WaterTAP Academy content. This ZIP file will be updated on a weekly basis as new material is added to the repository.
