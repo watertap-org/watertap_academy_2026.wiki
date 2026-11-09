@@ -18,6 +18,4 @@ If you only want to download a specific week's content, click the respective dow
 
 * [Week 0](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/Week.0.-.Onboarding)
 
-[[WaterTAP Academy Installation Guide]]
-
 *Questions or comments?* Please send an email to watertap-contact@lbl.gov.
