@@ -16,10 +16,10 @@ Likewise, this installation guide will be broken down into the following parts:
 
 - **Part 2: Installing VSCode**
     - Installing VSCode
-    - Installing VSCode extensions
+    - Installing VSCode Extensions 
 
 - **Part 3: Installing WaterTAP**
-    - Creating the Conda environment
+    - Creating the Conda Environment
     - Installing WaterTAP
 
 - **Part 4: Installing the IDAES Flowsheet Processor (Graphical User Interface)**
@@ -83,9 +83,9 @@ On the left side of the application is the Activity Bar:
 
 Click the icon with four squares <img width="55" height="50" alt="Screenshot 2025-10-17 at 2 43 34 PM" src="https://github.com/user-attachments/assets/6c69ba9a-9bf5-4ff3-a16e-f3a112f1bc72" /> to open the Extension browser:
 
-<img width="315" height="337" alt="Screenshot 2025-10-17 at 2 45 19 PM" src="https://github.com/user-attachments/assets/854b5203-eb28-4888-87ea-f0b3b8225b72" />
+<img width="354" height="346" alt="extensions-vscode" src="https://github.com/user-attachments/assets/1f0d1ea8-3cfa-4856-974a-d9b5cffffb16" />
 
-VSCode extensions are add-ons that allow users to customize their workflow by integrating additional capabilities. Follow the instructions [here](https://code.visualstudio.com/docs/getstarted/extensions) to find and install the Python and Jupyter extensions. To be sure you install the right extensions, paste the following Extension IDs into the search bar: ms-python.python and ms-toolsai.jupyter.
+VSCode extensions are add-ons that allow users to customize their workflow by integrating additional capabilities. Follow the instructions [here](https://code.visualstudio.com/docs/getstarted/extensions) to find and install the Python and Jupyter extensions. To be sure you install the right extensions, paste the following Extension IDs into the search bar: `ms-python.python` and `ms-toolsai.jupyter`.
 
 <img width="581" height="83" alt="Python Extension badge" src="https://github.com/user-attachments/assets/193979fc-90d8-44d8-8120-903d66d07313" />
 
