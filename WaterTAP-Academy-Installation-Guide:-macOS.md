@@ -55,7 +55,7 @@ After accepting the license agreement, you will be asked if you want to authoriz
   
 <img width="721" height="219" alt="auto-init-conda" src="https://github.com/user-attachments/assets/f4939c6b-1b37-4676-adac-afe96cbf77f1" />
 
-Finally, you will need to exit out of Terminal and restart for these changes to take effect.
+Finally, you will need to restart Terminal for these changes to take effect:
 
 <img width="728" height="350" alt="install-miniforge-end" src="https://github.com/user-attachments/assets/087b7bf3-5282-4f69-89dc-9851395127cc" />
 
@@ -93,7 +93,7 @@ VSCode extensions are add-ons that allow users to customize their workflow by in
 
 
 > [!NOTE]  
-> You may be prompted to install command line developer tools. This is optional but is not necessary for using VSCode with WaterTAP Academy materials.
+> You may be prompted to install command line developer tools for the Python extension. This is optional but is not necessary for using VSCode with WaterTAP Academy materials.
 >
 > <img width="458" height="199" alt="instal-cl-dev-tools" src="https://github.com/user-attachments/assets/25df02c2-067d-4ccf-be8b-47011ecda0e0" />
 > 
@@ -115,7 +115,7 @@ Right now, this directory will only contain the Week 0 materials:
 Open VSCode if it isn't already open.
 
 You can open the `watertap_academy` folder either by going to File > Open Folder from the top toolbar or by navigating to the Activity Bar on the right and clicking 
-<img width="76" height="69" alt="Screenshot 2026-11-09 at 1 43 21 PM" src="https://github.com/user-attachments/assets/026675c6-5b7f-4697-a820-837240dcad4d" />
+<img width="55" height="50" alt="Screenshot 2026-11-09 at 1 43 21 PM" src="https://github.com/user-attachments/assets/026675c6-5b7f-4697-a820-837240dcad4d" />
 
 <img width="349" height="310" alt="open-new-folder-vscode" src="https://github.com/user-attachments/assets/a040529a-ee70-4377-b165-f91a5eabfe0d" />
 
