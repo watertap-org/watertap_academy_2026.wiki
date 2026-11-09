@@ -65,7 +65,7 @@ Finally, you will need to exit out of Terminal and restart for these changes to 
 > [!NOTE]  
 > If you already have VSCode installed, you can go to Part 3.
 
-VSCode is the free Microsoft integrated development environment (IDE) we will be using for the WaterTAP Academy. In addition to installing the VSCode application, we need to install the Python and GitHub extensions. For an introductory tutorial on VSCode, visit their official [Getting Started](https://code.visualstudio.com/docs/getstarted/getting-started) page.
+VSCode is the free Microsoft integrated development environment (IDE) we will be using for the WaterTAP Academy. For an introductory tutorial on VSCode, visit their official [Getting Started](https://code.visualstudio.com/docs/getstarted/getting-started) page.
 
 ### 1. [Download the VSCode installer](https://code.visualstudio.com/download) for macOS with Apple Silicon. 
 
@@ -73,7 +73,9 @@ VSCode is the free Microsoft integrated development environment (IDE) we will be
 
 <img width="481" height="352" alt="click-and-drag-vscode" src="https://github.com/user-attachments/assets/ef3372a0-9bd1-4c6b-b175-3dd5fe989192" />
 
-### 3. Open VSCode and Install Extensions 
+### 3. Open VSCode and Install Extensions
+
+In addition to installing the VSCode application, we need to install the Python and Jupyter extensions.
 
 On the left side of the application is the Activity Bar:
 
