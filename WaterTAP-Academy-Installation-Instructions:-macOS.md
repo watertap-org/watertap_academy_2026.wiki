@@ -3,10 +3,10 @@ This guide will walk you through all the necessary installation steps to get sta
 > [!NOTE]  
 > Intel-based Mac computers are not supported by WaterTAP or these installation instructions.
 
-To access content for the WaterTAP Academy we strongly recommend that you have
-(1) an Integrated Development Environment (IDE) to write and run Python code - we will be using Microsoft's [VSCode](https://code.visualstudio.com/) but other IDEs are available, 
-(2) Python and WaterTAP installed on your local machine, and 
-(3) the graphical user interface (GUI) to run and visualize flowsheets outside of Python. 
+To access content for the WaterTAP Academy we strongly recommend that you have:
+#. an Integrated Development Environment (IDE) to write and run Python code - we will be using Microsoft's [VSCode](https://code.visualstudio.com/) but other IDEs are available, 
+#. Python and WaterTAP installed on your local machine, and 
+#. the graphical user interface (GUI) to run and visualize flowsheets outside of Python. 
 
 Likewise, this installation guide will be broken down into the following parts:
 
