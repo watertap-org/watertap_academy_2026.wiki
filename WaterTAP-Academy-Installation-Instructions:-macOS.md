@@ -170,7 +170,8 @@ idaes get-extensions --verbose
 
 You should see something similar to below once the extensions are installed:
 
-<img width="620" height="168" alt="idaes-get-extensions-output" src="https://github.com/user-attachments/assets/dafc6aaf-6bfc-42e0-a718-e05e80e6e374" />
+<img width="616" height="165" alt="idaes-get-extensions-output" src="https://github.com/user-attachments/assets/3baaf459-57bc-4cdc-b662-691fbec8c432" />
+
 
 ### 8. Open a Jupyter Notebook
 
