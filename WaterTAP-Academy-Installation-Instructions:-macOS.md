@@ -60,7 +60,7 @@ Finally, you will need to exit out of Terminal and restart for these changes to 
 <img width="728" height="350" alt="install-miniforge-end" src="https://github.com/user-attachments/assets/087b7bf3-5282-4f69-89dc-9851395127cc" />
 
 
-## Part 2: Installing VSCode, Python, and WaterTAP
+## Part 2: Installing VSCode
 
 VSCode is the free Microsoft integrated development environment (IDE) we will be using for the WaterTAP Academy. In addition to installing the VSCode application, we need to install the Python and GitHub extensions. For an introductory tutorial on VSCode, visit their official [Getting Started](https://code.visualstudio.com/docs/getstarted/getting-started) page.
 
@@ -70,15 +70,7 @@ VSCode is the free Microsoft integrated development environment (IDE) we will be
 
 <img width="481" height="352" alt="click-and-drag-vscode" src="https://github.com/user-attachments/assets/ef3372a0-9bd1-4c6b-b175-3dd5fe989192" />
 
-
-### 3. Create WaterTAP Academy Directory
-
-Download this [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip) that contains all of the existing Academy materials. This ZIP file (named watertap_academy) link will be updated weekly as new materials are released for the Academy. We recommend that you extract this ZIP file to a directory that is easily accessible to you. For the purposes of this walkthrough, we'll assume the watertap_academy folder is saved in your local Documents folder (e.g., your_username/Documents/watertap_academy). In addition to the [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip), weekly content will also be shared through email, so utilize either of these resources to keep your local directory up-to-date. 
-
-<img width="712" height="435" alt="finder-folder-view" src="https://github.com/user-attachments/assets/c069f75e-4e58-4f28-8218-3e2f1ae54482" />
-
-
-### 4. Open VSCode. 
+### 3. Open VSCode and Install Extensions 
 
 On the left side of the application is the Activity Bar:
 
@@ -88,11 +80,6 @@ Click the icon with four squares <img width="55" height="50" alt="Screenshot 202
 
 <img width="315" height="337" alt="Screenshot 2025-10-17 at 2 45 19 PM" src="https://github.com/user-attachments/assets/854b5203-eb28-4888-87ea-f0b3b8225b72" />
 
-
-<img width="712" height="435" alt="finder-folder-view" src="https://github.com/user-attachments/assets/548428fb-659a-43d1-ada5-3c1404961f5d" />
-
-### 5. Install extensions
-
 VSCode extensions are add-ons that allow users to customize their workflow by integrating additional capabilities. Follow the instructions [here](https://code.visualstudio.com/docs/getstarted/extensions) to find and install the Python and Jupyter extensions. To be sure you install the right extensions, paste the following Extension IDs into the search bar: ms-python.python and ms-toolsai.jupyter.
 
 <img width="581" height="83" alt="Python Extension badge" src="https://github.com/user-attachments/assets/193979fc-90d8-44d8-8120-903d66d07313" />
@@ -100,8 +87,17 @@ VSCode extensions are add-ons that allow users to customize their workflow by in
 <img width="574" height="85" alt="Jupyter Extension badge" src="https://github.com/user-attachments/assets/c19cbeb9-421b-4c16-9206-02e9366d83cb" />
 
 > [!NOTE]  
+> You may be prompted to install command line developer tools. This is optional but is not necessary for using VSCode with WaterTAP Academy materials.
 > <img width="458" height="199" alt="instal-cl-dev-tools" src="https://github.com/user-attachments/assets/25df02c2-067d-4ccf-be8b-47011ecda0e0" />
-> You may be prompted to install command line developer tools. This is optional but is not necessary for using VSCode with WaterTAP Academy materials
+> 
+
+## Part 3: Installing WaterTAP
+
+### 1. Download & Create WaterTAP Academy Directory
+
+Download this [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip) that contains all of the existing Academy materials. This ZIP file (named watertap_academy) link will be updated weekly as new materials are released for the Academy. We recommend that you extract this ZIP file to a directory that is easily accessible to you. For the purposes of this walkthrough, we'll assume the watertap_academy folder is saved in your local Documents folder (e.g., your_username/Documents/watertap_academy). In addition to the [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip), weekly content will also be shared through email, so utilize either of these resources to keep your local directory up-to-date. 
+
+<img width="712" height="435" alt="finder-folder-view" src="https://github.com/user-attachments/assets/c069f75e-4e58-4f28-8218-3e2f1ae54482" />
 
 ### 6. Open the watertap-academy folder
 Under the Explorer, click "Open Folder" and navigate to the path where you stored the watertap_academy folder. This will allow you to navigate and open files in that directory within VSCode.
