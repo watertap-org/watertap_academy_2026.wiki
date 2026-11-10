@@ -88,12 +88,15 @@ VSCode extensions are add-ons that allow users to customize their workflow by in
 <img width="574" height="85" alt="Jupyter Extension badge" src="https://github.com/user-attachments/assets/c19cbeb9-421b-4c16-9206-02e9366d83cb" />
 
 <br>
+
 > [!NOTE]  
 > You may be prompted to install command line developer tools for the Python extension. This is optional but is not necessary for using VSCode with WaterTAP Academy materials.
 >
 > <img alt="instal-cl-dev-tools" src="https://github.com/user-attachments/assets/25df02c2-067d-4ccf-be8b-47011ecda0e0" />
 > 
+
 <br>
+
 ## Part 3: Installing WaterTAP
 
 ### 1. Download & Create WaterTAP Academy Directory
