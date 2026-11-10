@@ -199,7 +199,7 @@ As a way to quickly test if the installation process above was successful, run t
 
 <img alt="jupyter-notebook-vscode-kernel-run-all-highlight" src="https://github.com/user-attachments/assets/87242ea3-3b28-449e-aa14-815815bfea52" />
 
-The notebook should take a minute to finish running. If there are errors, error messages (typically in red color) will be shown. If there are no errors, the last cell will have this output:
+The notebook should take a minute to finish running. If there are errors, error messages (typically in red color) will be shown. If there are no errors, outputs will populate below each cell. Scroll to the bottom of the notebook, and the last cell should have this output:
 
 <img alt="jupyter-notebook-vscode-end-restart-highlight" src="https://github.com/user-attachments/assets/2195f5d7-3fa3-4e6a-9415-1d8f03074171" />
 
