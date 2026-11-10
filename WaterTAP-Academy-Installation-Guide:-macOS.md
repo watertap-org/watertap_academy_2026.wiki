@@ -29,7 +29,7 @@ Likewise, this installation guide will be broken down into the following parts:
 
 Alternatively, Binder [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/watertap-org/watertap_academy_2026/main) can be used to access WaterTAP Academy materials through a web browser without having to install anything. Binder is an online service providing a short-lived temporary sandbox environment on public cloud resources where Jupyter notebooks can be run, free of charge, without having to install any software locally.
 
-## Part 1: Installing Miniforge
+## <span style="color: blue;">Part 1: Installing Miniforge</span>
 
 > [!NOTE]  
 > If you already have an Anaconda distribution of Python installed, you can go to Part 2.
