@@ -84,29 +84,33 @@ Right now, this directory will only contain the Week 0 materials:
 
 ![WTA Download](https://github.com/user-attachments/assets/5e0a0091-eab0-4abc-bfb7-73fe7824fc02)
 
-### 2. Open the watertap-academy folder in VSCode
+### 2. Open the `watertap-academy` folder in VSCode
 
 Open VSCode if it isn't already open.
 
-Under the Explorer, click "Open Folder" and navigate to the path where you stored the watertap_academy folder. This will allow you to navigate and open files in that directory within VSCode.
+Open the `watertap_academy` folder in VSCode either by going to _File > Open Folder_ from the top toolbar or by navigating to the Activity Bar on the right and clicking this icon
 
 <img width="362" height="447" alt="image" src="https://github.com/user-attachments/assets/724ae075-fee6-468e-bdcb-60f044a3849e" />
 
-### 7. Open a terminal window
+### 3. Open a terminal in VSCode
 
 Open a Miniforge terminal window in VSCode by clicking the dropdown arrow in the terminal and selecting "Miniforge". If the terminal is not already open, click on "Terminal" in the top banner and select "New Terminal".
 
 <img width="617" height="542" alt="image" src="https://github.com/user-attachments/assets/708a1889-90fd-4183-a9d6-fee2b97741a9" />
 
+The new terminal should open at the bottom of the VSCode screen.
 
-### 8. Create the Conda environment
+### 4. Create the `watertap-academy` Conda environment
 
-At the terminal prompt, run the following command to create the Conda environment. Conda environments are
-isolated workspaces for a Python project that has its own set of installed packages and dependencies.
+You can now create the Conda Python environment to install WaterTAP and related dependencies. Conda environments are isolated workspaces for Python projects that have their own set of installed packages and dependencies.
+
+At the terminal prompt, run the following command to create the Conda environment. 
 
 ```sh
-conda create -n watertap-academy -c conda-forge python=3.12 watertap=1.8 git jupyterlab ipywidgets
+conda create -n -y watertap-academy -c conda-forge python=3.12 reaktoro-pse=0.4.1 watertap=1.8 jupyterlab ipywidgets
 ```
+
+This will create a Conda environment called `watertap-academy` that you will use to run all WaterTAP Academy materials.
 
 > [!NOTE]  
 > If you encounter a "the term conda is not recognized" error, try running `conda init --all` in the Miniforge terminal. If this does not resolve the issue, open VSCode, press **Ctrl + Shift + P**, type **"Preferences: Open Settings (JSON)"** or **"Preferences: Open User Settings (JSON)"** into the command palette at the top of the screen, and then insert the following into the dictionary. The following code assumes Miniforge is installed under your %USERPROFILE% (C:\Users\YourUsername). The safest choice is to open a "Command Prompt" terminal in VSCode; "Powershell" terminals can be problematic.
@@ -123,36 +127,41 @@ conda create -n watertap-academy -c conda-forge python=3.12 watertap=1.8 git jup
 > }
 > ```
 
-### 9. Activate the Conda environment
+### 5. Activate the Conda environment
 
-Run the following command to activate the newly created `watertap-academy` environment. Activating this environment ensures that your workspace has
-all of the necessary dependencies to run the WaterTAP Academy files.
+Run the following command to activate the newly created `watertap-academy` environment.
 
 ```
 conda activate watertap-academy
 ```
 
-The name of the active environment should be shown at the bottom left before the prompt:
+After executing this command, the name of the active environment should be shown at the bottom left before the prompt `(watertap-academy)`:
 
 ![Activate Environment](https://github.com/user-attachments/assets/83a44cce-8360-442f-9517-214b12f52ca5)
 
 
 > [!NOTE]
-> The environment will need to be reactivated every time you open the terminal window.
+> The environment will need to be activated every time you want to run WaterTAP materials
+
+### 6. Install the IDAES solvers
+
+To solve WaterTAP flowsheets, a solver must be installed. WaterTAP uses the IDAES distribution of IPOPT as the default solver. 
+
+Run the following command to install the IDAES solvers:
+
+```
+idaes get-extensions --verbose
+```
+
+You should see something similar to this output once the extensions are installed:
+
+<img alt="idaes-get-extensions-output" src="https://github.com/user-attachments/assets/9f3a921e-3807-476c-b9e8-660e49660842" />
 
 ### 10. Install Reaktoro-PSE
 In the terminal, run the following cell to install WaterTAP inside your "watertap-academy" environment:
 
 ```
 pip install reaktoro-pse==0.4.1
-```
-
-### 11. Install the IDAES solvers
-
-Run the following command to install the IDAES solvers:
-
-```
-idaes get-extensions --verbose
 ```
 
 
