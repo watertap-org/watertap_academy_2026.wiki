@@ -153,7 +153,6 @@ After executing this command, the name of the active environment should be shown
 
 <br>
 <br>
-<br>
 
 > [!NOTE]
 > The environment will need to be activated every time you want to run WaterTAP materials
@@ -174,24 +173,11 @@ idaes get-extensions --verbose
 
 At this point, everything that is needed to run WaterTAP Academy materials is installed. In this step, we open a Jupyter notebook and test the installation.
 
-Jupyter notebooks can be opened two ways: (A) directly in VSCode or (B) in a browser.
-
-#### A. Opening in VSCode
+Jupyter notebooks can be opened two ways: (A) directly in VSCode or (B) in a browser with Jupyter Lab. This section assumes you will be opening the notebooks in VSCode. If you prefer the Jupyter Lab approach, see [here](#jupyter-lab-as-alternative).
 
 On the left side of VSCode, open the notebook named `pyomo_watertap_intro_tutorial.ipynb` located in the Week 0 materials folder:
 
 <img alt="open-notebook-vscode" src="https://github.com/user-attachments/assets/f2976c7e-cc0b-410f-8696-adf2ec926529" />
-
-#### B. Opening in browser
-
-A notebook can also be opened in a browser. To open a Jupyter notebook in a browser, execute this command in a terminal:
-
-```sh
-jupyter lab
-```
-
-<img width="958" height="467" alt="jupyter-lab1" src="https://github.com/user-attachments/assets/75eb3662-c0b7-43d4-8652-3914d8dde4ca" />
-
 
 ### 8. Select Kernel for notebook
 
@@ -252,3 +238,29 @@ The WaterTAP GUI is built using the IDAES Flowsheet Processor. Download the .dmg
 ### 1. Create a GitHub account
 
 You can create a GitHub account if you want to interact with issues, pull requests, and discussion boards. Visit the [GitHub Getting Started](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github#signing-up-for-a-new-personal-account) page for instructions on how to create an account.
+
+## Jupyter Lab as Alternative
+
+This section presents an alternative to opening notebooks using VSCode: Jupyter Lab. Jupyter Lab is a browser-based IDE that contains a basic set of features for viewing, editing, and running Python code and Jupyter notebooks.
+
+### 1. Open a new Terminal
+
+Open a new terminal, either with the macOS Terminal app or in VSCode.
+
+### 2. Activate `watertap-academy` Conda environment
+
+In the terminal prompt, activate the Conda environment with
+
+```sh
+conda activate watertap-academy
+```
+
+### 3. Launch Jupyter Lab
+
+With the environment activated, launch Jupyter Lab with
+
+```sh
+jupyter lab
+```
+
+<img width="958" height="467" alt="jupyter-lab1" src="https://github.com/user-attachments/assets/75eb3662-c0b7-43d4-8652-3914d8dde4ca" />
