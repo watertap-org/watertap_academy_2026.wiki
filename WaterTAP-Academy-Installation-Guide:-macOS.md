@@ -29,11 +29,7 @@ Likewise, this installation guide will be broken down into the following parts:
 
 Alternatively, Binder [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/watertap-org/watertap_academy_2026/main) can be used to access WaterTAP Academy materials through a web browser without having to install anything. Binder is an online service providing a short-lived temporary sandbox environment on public cloud resources where Jupyter notebooks can be run, free of charge, without having to install any software locally.
 
-## $\color{blue}{\text{Part 1: Installing Miniforge}}$
-## <mark>Part 1: Installing Miniforge</mark>
-## Section Title
-> [!NOTE]
-> $\color{#0969da}{\text{\LARGE This\ Subheader\ is\ Blue}}$
+## Part 1: Installing Miniforge
 
 > [!NOTE]  
 > If you already have an Anaconda distribution of Python installed, you can go to Part 2.
@@ -46,7 +42,6 @@ Miniforge is a tool for managing Python packages and environments. Download the 
 
 
 ### 2. Run Miniforge Install Script
-
 
 To install Miniforge, you will need to run the install script downloaded in Step 1. By default, the file is saved to your Downloads folder. Open a Terminal and run the installer with `bash` followed by the path to the file downloaded in Step 1, e.g.:
 
@@ -65,7 +60,7 @@ Finally, you will need to restart Terminal for these changes to take effect:
 <img width="728" height="350" alt="install-miniforge-end" src="https://github.com/user-attachments/assets/087b7bf3-5282-4f69-89dc-9851395127cc" />
 
 
-## $\color{blue}{\text{Part 2: Installing VSCode}}$
+## Part 2: Installing VSCode
 
 > [!NOTE]  
 > If you already have VSCode installed, you can go to Part 3.
@@ -103,7 +98,7 @@ VSCode extensions are add-ons that allow users to customize their workflow by in
 > <img alt="instal-cl-dev-tools" src="https://github.com/user-attachments/assets/25df02c2-067d-4ccf-be8b-47011ecda0e0" />
 > 
 
-## $\color{blue}{\text{Part 3: Installing WaterTAP}}$
+## Part 3: Installing WaterTAP
 
 ### 1. Download & Create WaterTAP Academy Directory
 
@@ -212,7 +207,7 @@ The notebook should take a minute to finish running. If there are errors, error 
 
 To "reset" the notebook to the initial empty state and run it again, click "⟲ Restart" at the top of the notebook.
 
-## $\color{blue}{\text{Part 4: Installing the WaterTAP GUI}}$
+## Part 4: Installing the WaterTAP GUI
 
 Users can interact with WaterTAP through two interfaces. The primary method is through our code-based interface, which is built on top of Pyomo and IDAES and utilizes the full capabilities of WaterTAP, but there can be a steep learning curve. 
 
@@ -229,11 +224,12 @@ The WaterTAP GUI is built using the IDAES Flowsheet Processor. Download the .dmg
 
 <img alt="gui-download-page-highlight" src="https://github.com/user-attachments/assets/9f827c23-5d97-44ab-aeaa-110e242ec885" />
 
-### 1. Click and Drag the WaterTAP GUI to Applications
+### 2. Click and Drag the WaterTAP GUI to Applications
 
 <img width="537" height="378" alt="click-and-drag-gui" src="https://github.com/user-attachments/assets/9a8e3200-1894-4f9d-aa68-c625ad2ed2df" />
 
-## $\color{blue}{\text{Part 5: Optional Steps}}$
+
+## Part 5: Optional Steps
 
 ### 1. Create a GitHub account
 
