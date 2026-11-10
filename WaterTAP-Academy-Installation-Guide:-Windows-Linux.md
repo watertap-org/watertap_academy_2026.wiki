@@ -180,13 +180,11 @@ jupyter lab
 
 Before running the notebook, we need to tell Python what environment to use to run the notebook so it can locate the correct packages. This is the Conda environment called `watertap-academy` we created earlier.
 
-With the notebook open in VSCode, navigate to the button labeled "Select Kernel" in the upper right:
+Regardelss of whether your notebook is open in VSCode or your browser, navigate to the kernel button in the upper right corner of the notebook and select the `watertap-academy` environment for the notebook kernel.
 
-<img alt="jupyter-notebook-vscode-select-kernel-highlight" src="https://github.com/user-attachments/assets/27b2ccbc-c1b2-440b-b46f-57d2a6caa4b2" />
+![VSCode Kernel](https://github.com/user-attachments/assets/b55f2283-e8d4-43c4-8d31-5bdc8e25fe38)
 
-Click this button, select "Python Environments", and then select the `watertap-academy` environment for the notebook kernel.
-
-<img alt="select-kernel-vscode-highlight" src="https://github.com/user-attachments/assets/49b6503f-6ccf-4931-940f-3a0edb216322" />
+![Browser Kernel](https://github.com/user-attachments/assets/4107d56d-a3da-42a8-b077-103f39e9824b)
 
 > [!NOTE]  
 > You should only have to select the kernel for a notebook the _first_ time you open the notebook.
