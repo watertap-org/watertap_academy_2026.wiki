@@ -196,6 +196,7 @@ Click this button, select "Python Environments", and then select the `watertap-a
 <img alt="select-kernel-vscode-highlight" src="https://github.com/user-attachments/assets/49b6503f-6ccf-4931-940f-3a0edb216322" />
 
 <br>
+<br>
 
 > [!NOTE]  
 > You should only have to select the kernel for a notebook the _first_ time you open the notebook. 
