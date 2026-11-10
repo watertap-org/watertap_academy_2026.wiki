@@ -1,6 +1,6 @@
 This guide will walk you through all the necessary installation steps to get started with the WaterTAP Academy for macOS with Apple Silicon.
 
-> [!NOTE]  
+> [!IMPORTANT]  
 > Intel-based Mac computers are not supported by WaterTAP or these installation instructions.
 
 To access content for the WaterTAP Academy, you must have:
