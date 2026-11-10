@@ -172,10 +172,9 @@ There are two ways to open jupyter notebooks:
 ```
 jupyter lab
 ```
-<img width="447" height="505" alt="image" src="https://github.com/user-attachments/assets/2affbdde-585f-446c-b456-381965cf5170" />
 
 
-![Jupyter Browser](https://github.com/user-attachments/assets/2affbdde-585f-446c-b456-381965cf5170)
+![Jupyter VSCode](https://github.com/user-attachments/assets/2affbdde-585f-446c-b456-381965cf5170)
 
 
 ### 8. Select Kernel for notebook
