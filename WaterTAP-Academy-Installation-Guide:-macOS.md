@@ -174,9 +174,21 @@ idaes get-extensions --verbose
 
 At this point, everything that is needed to run WaterTAP Academy materials is installed. In this step, we open a Jupyter notebook and test the installation.
 
+Jupyter notebooks can be opened two ways: (A) directly in VSCode or (B) in a browser.
+
+#### A. Opening in VSCode
+
 On the left side of VSCode, open the notebook named `pyomo_watertap_intro_tutorial.ipynb` located in the Week 0 materials folder:
 
 <img alt="open-notebook-vscode" src="https://github.com/user-attachments/assets/f2976c7e-cc0b-410f-8696-adf2ec926529" />
+
+#### B. Opening in browser
+
+A notebook can also be opened in a browser. To open a Jupyter notebook in a browser, execute this command in a terminal:
+
+```sh
+jupyter lab
+```
 
 ### 8. Select Kernel for notebook
 
