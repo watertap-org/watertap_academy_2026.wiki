@@ -31,7 +31,9 @@ Alternatively, Binder [![Binder](https://mybinder.org/badge_logo.svg)](https://m
 
 ## $\color{blue}{\text{Part 1: Installing Miniforge}}$
 ## <mark>Part 1: Installing Miniforge</mark>
-
+## Section Title
+> [!NOTE]
+> $\color{#0969da}{\text{\LARGE This\ Subheader\ is\ Blue}}$
 
 > [!NOTE]  
 > If you already have an Anaconda distribution of Python installed, you can go to Part 2.
