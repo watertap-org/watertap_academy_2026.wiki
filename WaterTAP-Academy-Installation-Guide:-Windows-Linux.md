@@ -1,26 +1,31 @@
-This guide will walk you through all the necessary installation steps to get started with the WaterTAP Academy. To access content for the WaterTAP Academy we strongly recommend that you have (1) an Integrated Development Environment (IDE) to write and run Python code - we will be using Microsoft's [VSCode](https://code.visualstudio.com/) but other IDEs are available, (2) Python and WaterTAP installed on your local machine, and (3) the graphical user interface (GUI) to run and visualize flowsheets outside of Python. Likewise, this installation guide will be broken down into the following parts:
+This guide will walk you through all the necessary installation steps to get started with the WaterTAP Academy on Windows and Linux operating systems.
 
-- **Part 1: Installing Miniforge**
-  - Installing Miniforge
+To access content for the WaterTAP Academy, you must have:
 
-- **Part 2: Installing VSCode, Python, and WaterTAP**
-    - Installing VSCode
-    - Installing VSCode extensions
-    - Creating the conda environment
-    - Installing WaterTAP
-    - Setting up Jupyter Lab
-    - Installing Reaktoro
+- an Integrated Development Environment (IDE) to write and run Python code - we will be using Microsoft's [VSCode](https://code.visualstudio.com/) but other IDEs are available, 
+- Python and WaterTAP installed on your local machine, and 
+- the graphical user interface (GUI) to run and visualize flowsheets outside of Python. 
 
-- **Part 3: Installing the IDAES Flowsheet Processor (Graphical User Interface)**
+Likewise, this installation guide will be broken down into the following parts:
 
-- **Part 4: Optional Steps**
-  - Creating a GitHub account
+- **[Part 1: Installing Miniforge](#part-1-installing-miniforge)**
+
+- **[Part 2: Installing VSCode](#part-2-installing-vscode)** 
+
+- **[Part 3: Installing WaterTAP](#part-3-installing-watertap)**
+
+- **[Part 4: Installing the WaterTAP GUI](#part-4-installing-the-watertap-gui)**
+
+- **[Part 5: Optional Steps](#part-5-optional-steps)**
 
 Alternatively, Binder [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/watertap-org/watertap_academy_2026/main) can be used to access WaterTAP Academy materials through a web browser without having to install anything. Binder is an online service providing a short-lived temporary sandbox environment on public cloud resources where Jupyter notebooks can be run, free of charge, without having to install any software locally.
 
 ## Part 1: Installing Miniforge
 
-### 1. Install Miniforge
+> [!NOTE]  
+> If you already have an Anaconda distribution of Python installed, you can go to [Part 2](#part-2-installing-vscode).
+
+### 1. Download Miniforge
 
 Miniforge is a tool for managing Python packages and environments. Download Miniforge for your system from this [website](https://conda-forge.org/download/). The "latest" version is recommended.
 
@@ -38,20 +43,20 @@ Run the downloaded installer to start the guided installation process. When prom
   
 ![Miniforge Install](https://github.com/user-attachments/assets/f021af65-4cc0-429f-a8a7-b05987dbaca6)
 
-## Part 2: Installing VSCode, Python, and WaterTAP
+## Part 2: Installing VSCode
 
-VSCode is the free Microsoft integrated development environment (IDE) we will be using for the WaterTAP Academy. In addition to installing the VSCode application, we need to install the Python and GitHub extensions. For an introductory tutorial on VSCode, visit their official [Getting Started](https://code.visualstudio.com/docs/getstarted/getting-started) page.
+> [!NOTE]  
+> If you already have VSCode installed, you can go to [Part 3](#part-3-installing-watertap).
 
-### 2. [Download the VSCode installer](https://code.visualstudio.com/download) for your operating system and install VSCode.
+VSCode is the free Microsoft integrated development environment (IDE) we will be using for the WaterTAP Academy. For an introductory tutorial on VSCode, visit their official [Getting Started](https://code.visualstudio.com/docs/getstarted/getting-started) page.
 
+### 1. [Download the VSCode installer](https://code.visualstudio.com/download) for your operating system and install VSCode.
 
-### 3. Create WaterTAP Academy Directory
+Download the installer from the [VSCode download page](https://code.visualstudio.com/download)
 
-Download the [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip) containing all of the existing Academy materials. This ZIP file (named watertap_academy) link will be updated weekly as new materials are released for the Academy. We recommend that you extract this ZIP file to a directory that is easily accessible to you. For the purposes of this walkthrough, we'll assume the watertap_academy folder is saved under Users/your_username. In addition to the [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip), weekly content will also be shared through email, so utilize either of these resources to keep your local directory up-to-date. 
+### 3. Open VSCode and Install Extensions. 
 
-![WTA Download](https://github.com/user-attachments/assets/5e0a0091-eab0-4abc-bfb7-73fe7824fc02)
-
-### 4. Open VSCode. 
+In addition to installing the VSCode application, we need to install the Python and Jupyter extensions.
 
 On the left side of the application is the Activity Bar:
 
@@ -61,15 +66,28 @@ Click the icon with four squares <img width="55" height="50" alt="Screenshot 202
 
 <img width="315" height="337" alt="Screenshot 2025-10-17 at 2 45 19 PM" src="https://github.com/user-attachments/assets/854b5203-eb28-4888-87ea-f0b3b8225b72" />
 
-### 5. Install extensions
-
 VSCode extensions are add-ons that allow users to customize their workflow by integrating additional capabilities. Follow the instructions [here](https://code.visualstudio.com/docs/getstarted/extensions) to find and install the Python and Jupyter extensions. To be sure you install the right extensions, paste the following Extension IDs into the search bar: ms-python.python and ms-toolsai.jupyter.
 
 <img width="581" height="83" alt="Python Extension badge" src="https://github.com/user-attachments/assets/193979fc-90d8-44d8-8120-903d66d07313" />
 
 <img width="574" height="85" alt="Jupyter Extension badge" src="https://github.com/user-attachments/assets/c19cbeb9-421b-4c16-9206-02e9366d83cb" />
 
-### 6. Open the watertap-academy folder
+## Part 3: Installing WaterTAP
+
+### 1. Download & Create WaterTAP Academy Directory
+
+Download this [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip) (named `watertap_academy`) that contains all of the existing Academy materials. This link will be updated as new materials are released for the Academy. 
+
+We recommend that you extract this ZIP file to a directory that is easily accessible to you. For the purposes of this walkthrough, we'll assume the watertap_academy folder is saved in your local Users folder (e.g., `Users/your_username/watertap_academy`). In addition to the [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip), weekly content will also be shared through email, so utilize either of these resources to keep your local directory up-to-date. 
+
+Right now, this directory will only contain the Week 0 materials:
+
+![WTA Download](https://github.com/user-attachments/assets/5e0a0091-eab0-4abc-bfb7-73fe7824fc02)
+
+### 2. Open the watertap-academy folder in VSCode
+
+Open VSCode if it isn't already open.
+
 Under the Explorer, click "Open Folder" and navigate to the path where you stored the watertap_academy folder. This will allow you to navigate and open files in that directory within VSCode.
 
 <img width="362" height="447" alt="image" src="https://github.com/user-attachments/assets/724ae075-fee6-468e-bdcb-60f044a3849e" />
