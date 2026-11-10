@@ -36,7 +36,9 @@ Miniforge is a tool for managing Python packages and environments. Download Mini
 
 ![Miniforge Download](https://github.com/user-attachments/assets/83b467f9-c2d6-499f-97ce-1cf00e31d32e)
 
-Run the downloaded installer to start the guided installation process. When prompted to choose options, it is OK to use the default (i.e. already selected) value(s).
+**For Windows Users:** Run the downloaded installer to start the guided installation process. When prompted to choose options, it is OK to use the default (i.e. already selected) value(s).
+
+**For Linux Users:** Run the install steps outlined in the [Miniforge Readme](https://github.com/conda-forge/miniforge)
 
 > [!NOTE]  
 > Be sure to install for "Just Me (recommended)" as opposed to "All Users (requires admin privileges)".
@@ -54,7 +56,7 @@ VSCode is the free Microsoft integrated development environment (IDE) we will be
 
 Download the installer from the [VSCode download page](https://code.visualstudio.com/download)
 
-### 3. Open VSCode and Install Extensions. 
+### 2. Open VSCode and Install Extensions. 
 
 In addition to installing the VSCode application, we need to install the Python and Jupyter extensions.
 
@@ -91,6 +93,10 @@ Open VSCode if it isn't already open.
 Open the `watertap_academy` folder in VSCode either by going to _File > Open Folder_ from the top toolbar or by navigating to the Activity Bar on the right and clicking this icon
 
 <img width="362" height="447" alt="image" src="https://github.com/user-attachments/assets/724ae075-fee6-468e-bdcb-60f044a3849e" />
+
+<img width="44" height="40" alt="Screenshot 2026-11-09 at 1 43 21 PM" src="https://github.com/user-attachments/assets/026675c6-5b7f-4697-a820-837240dcad4d" />
+
+<img width="349" height="310" alt="open-new-folder-vscode" src="https://github.com/user-attachments/assets/a040529a-ee70-4377-b165-f91a5eabfe0d" />
 
 ### 3. Open a terminal in VSCode
 
@@ -157,67 +163,68 @@ You should see something similar to this output once the extensions are installe
 
 <img alt="idaes-get-extensions-output" src="https://github.com/user-attachments/assets/9f3a921e-3807-476c-b9e8-660e49660842" />
 
-### 10. Install Reaktoro-PSE
-In the terminal, run the following cell to install WaterTAP inside your "watertap-academy" environment:
+### 7. Open a Jupyter notebook
 
-```
-pip install reaktoro-pse==0.4.1
-```
-
-
-### 12. Register the WaterTAP Academy environment with Jupyter
-
-Run the following command to configure Jupyter to recognize the current WaterTAP environment:
-
-```
-python -m ipykernel install --user --name watertap-academy
-```
-
-### 13. Start the Jupyter server
+At this point, everything that is needed to run WaterTAP Academy materials is installed. In this step, we open a Jupyter notebook and test the installation.
 
 There are two ways to open jupyter notebooks:
-1. **VSCode**: Double-click on the filename to open the notebook directly in VSCode.
 
-![VSCode Tutorial](https://github.com/user-attachments/assets/2dff6ef5-e3b8-40c4-ab0b-d16226ca97f1)
+1. **VSCode**: On the left side of VSCode, open the notebook named `pyomo_watertap_intro_tutorial.ipynb` located in the Week 0 materials folder:
+
+<img alt="open-notebook-vscode" src="https://github.com/user-attachments/assets/f2976c7e-cc0b-410f-8696-adf2ec926529" />
 
 2. **Browser:** Run the following command in the terminal to open the Jupyter server in your browser (Google, Edge, etc.), then use the directory to navigate to the tutorial you want to open.
-    
+
 ```
 jupyter lab
 ```
 ![Browser Tutorial](https://github.com/user-attachments/assets/ed18bb7d-ec70-4ae0-ba9a-3107f5586b50)
 
 
-### 14. Test the installation
+### 8. Select Kernel for notebook
 
-As a way to quickly test if the installation process above was successful, run the `pyomo_watertap_intro_tutorial` notebook. Make sure the kernel in the top-right corner is set to "watertap-academy", and then click the "Run All" (if in VSCode) or ⏩ (if in the browser).
+Before running the notebook, we need to tell Python what environment to use to run the notebook so it can locate the correct packages. This is the Conda environment called `watertap-academy` we created earlier.
 
-- The notebook should take a minute to finish running
-- If there are no errors, all the cells of the notebooks should be populated with various outputs
-- If there are errors, error messages (typically in red color) will be shown instead
-- To "reset" the notebook to the initial empty state and run it again, select click "⟲ Restart" (if in VSCode) or ⟳ (if in the browser).
+With the notebook open in VSCode, navigate to the button labeled "Select Kernel" in the upper right:
 
-### 15. Test Reaktoro and the solvers
-```
-python -m reaktoro_pse.examples.simple_desalination
-```
-The output should include `EXIT: Optimal Solution Found` and no `Traceback`.
+<img alt="jupyter-notebook-vscode-select-kernel-highlight" src="https://github.com/user-attachments/assets/27b2ccbc-c1b2-440b-b46f-57d2a6caa4b2" />
 
-## Part 3: Installing the IDAES Flowsheet Processor (Graphical User Interface)
+Click this button, select "Python Environments", and then select the `watertap-academy` environment for the notebook kernel.
 
-Users can interact with WaterTAP through two interfaces. The primary method is through our code-based interface, which is built on top of Pyomo and IDAES and utilizes the full capabilities of WaterTAP, but there can be a steep learning curve. Alternatively, users can access our graphical user interface (GUI), which requires pre-built WaterTAP flowsheets and has less flexibility, but is much easier to use. This GUI is still in the early stages of its development and currently has the following capabilities:
+<img alt="select-kernel-vscode-highlight" src="https://github.com/user-attachments/assets/49b6503f-6ccf-4931-940f-3a0edb216322" />
+
+> [!NOTE]  
+> You should only have to select the kernel for a notebook the _first_ time you open the notebook.
+
+### 9. Run the Jupyter notebook
+
+As a way to quickly test if the installation process above was successful, run the `pyomo_watertap_intro_tutorial` notebook. Click the "Run All" (if in VSCode) or ⏩ (if in the browser).
+
+The notebook should take a minute to finish running. If there are errors, error messages (typically in red color) will be shown. If there are no errors, outputs will populate below each cell. Scroll to the bottom of the notebook, and the last cell should have this output:
+
+<img alt="jupyter-notebook-vscode-end-restart-highlight" src="https://github.com/user-attachments/assets/2195f5d7-3fa3-4e6a-9415-1d8f03074171" />
+
+To "reset" the notebook to the initial empty state and run it again, select click "⟲ Restart" (if in VSCode) or ⟳ (if in the browser).
+
+## Part 4: Installing the WaterTAP GUI
+
+Users can interact with WaterTAP through two interfaces. The primary method is through our code-based interface, which is built on top of [Pyomo](https://github.com/pyomo/pyomo) and [IDAES](https://github.com/IDAES/idaes-pse) and utilizes the full capabilities of WaterTAP, but there can be a steep learning curve.
+
+Alternatively, users can access our graphical user interface (GUI), which requires pre-built WaterTAP flowsheets and has less flexibility, but is much easier to use. This GUI is still in the early stages of its development and currently has the following capabilities:
 
 1.  Simulation and/or optimization of flowsheets built in WaterTAP
 2.  Sensitivity analysis for user-defined and ranges
 3.  Scenario analysis to compare results across various operating conditions
 4.  Basic visualization of simulation outputs.
 
+### 1. Download the GUI Installer
+
 To access the IDAES Flowsheet Processor, visit the [documentation page](https://prommis.github.io/idaes-flowsheet-processor-ui/docs/Download/watertap) for a one-click native install. Note that there are separate applications for WaterTAP, IDAES, and PrOMMiS flowsheets.
 
 ![GUI Install](https://github.com/user-attachments/assets/f9a83036-a767-4a56-a440-1bd1869ab55d)
 
-## Part 4: Optional Steps
+## Part 5: Optional Steps
 
-### 17. Create a GitHub account
+### 1. Create a GitHub account
 
 You can create a GitHub account if you want to interact with issues, pull requests, and discussion boards. Visit the [GitHub Getting Started](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github#signing-up-for-a-new-personal-account) page for instructions on how to create an account.
