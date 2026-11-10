@@ -130,7 +130,7 @@ The new terminal should open at the bottom of the VSCode screen.
 
 ### 4. Create the `watertap-academy` Conda environment
 
-You can now create the Conda Python environment and install WaterTAP and related dependencies in a Conda environment. Conda environments are isolated workspaces for Python projects that have their own set of installed packages and dependencies.
+You can now create the Conda Python environment to install WaterTAP and related dependencies. Conda environments are isolated workspaces for Python projects that have their own set of installed packages and dependencies.
 
 At the terminal prompt, run the following command to create the Conda environment. 
 
