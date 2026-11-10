@@ -188,7 +188,7 @@ With the notebook open in VSCode, navigate to the button labeled "Select Kernel"
 
 Click this button, select "Python Environments", and then select the `watertap-academy` environment for the notebook kernel.
 
-<img width="1091" height="439" alt="select-kernel-vscode-highlight" src="https://github.com/user-attachments/assets/49b6503f-6ccf-4931-940f-3a0edb216322" />
+<img alt="select-kernel-vscode-highlight" src="https://github.com/user-attachments/assets/49b6503f-6ccf-4931-940f-3a0edb216322" />
 
 > [!NOTE]  
 > You will need to select the kernel for every Jupyter notebook you open.
