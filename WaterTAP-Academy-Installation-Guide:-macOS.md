@@ -195,8 +195,12 @@ Click this button, select "Python Environments", and then select the `watertap-a
 
 <img alt="select-kernel-vscode-highlight" src="https://github.com/user-attachments/assets/49b6503f-6ccf-4931-940f-3a0edb216322" />
 
+<br>
+
 > [!NOTE]  
-> You will need to select the kernel for every Jupyter notebook you open.
+> You should only have to select the kernel for a notebook the _first_ time you open the notebook. 
+
+<br>
 
 ### 9. Run the Jupyter notebook
 
