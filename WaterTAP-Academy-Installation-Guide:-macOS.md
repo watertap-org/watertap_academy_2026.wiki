@@ -190,6 +190,9 @@ A notebook can also be opened in a browser. To open a Jupyter notebook in a brow
 jupyter lab
 ```
 
+<img width="958" height="467" alt="jupyter-lab1" src="https://github.com/user-attachments/assets/75eb3662-c0b7-43d4-8652-3914d8dde4ca" />
+
+
 ### 8. Select Kernel for notebook
 
 Before running the notebook, we need to tell Python what environment to use to run the notebook so it can locate the correct packages. This is the Conda environment called `watertap-academy` we created earlier.
