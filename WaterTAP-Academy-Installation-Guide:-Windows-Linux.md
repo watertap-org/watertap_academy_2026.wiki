@@ -156,10 +156,6 @@ Run the following command to install the IDAES solvers:
 idaes get-extensions --verbose
 ```
 
-You should see something similar to this output once the extensions are installed:
-
-<img alt="idaes-get-extensions-output" src="https://github.com/user-attachments/assets/9f3a921e-3807-476c-b9e8-660e49660842" />
-
 ### 7. Open a Jupyter notebook
 
 At this point, everything that is needed to run WaterTAP Academy materials is installed. In this step, we open a Jupyter notebook and test the installation.
