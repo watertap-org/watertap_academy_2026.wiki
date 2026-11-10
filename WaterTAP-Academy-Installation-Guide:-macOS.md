@@ -151,7 +151,9 @@ After executing this command, the name of the active environment should be shown
 
 <img width="629" height="32" alt="conda-activate-watertap-academy-highlight" src="https://github.com/user-attachments/assets/efc829a8-f218-49e8-94ce-177d334c7bba" />
 
-<br> 
+<br>
+<br>
+<br>
 
 > [!NOTE]
 > The environment will need to be activated every time you want to run WaterTAP materials
