@@ -103,18 +103,6 @@ Open a Miniforge terminal window in VSCode by clicking the dropdown arrow in the
 
 The new terminal should open at the bottom of the VSCode screen.
 
-### 4. Create the `watertap-academy` Conda environment
-
-You can now create the Conda Python environment to install WaterTAP and related dependencies. Conda environments are isolated workspaces for Python projects that have their own set of installed packages and dependencies.
-
-At the terminal prompt, run the following command to create the Conda environment. 
-
-```sh
-conda create -n -y watertap-academy -c conda-forge python=3.12 reaktoro-pse=0.4.1 watertap=1.8 jupyterlab ipywidgets
-```
-
-This will create a Conda environment called `watertap-academy` that you will use to run all WaterTAP Academy materials.
-
 > [!NOTE]  
 > If you encounter a "the term conda is not recognized" error, try running `conda init --all` in the Miniforge terminal. If this does not resolve the issue, open VSCode, press **Ctrl + Shift + P**, type **"Preferences: Open Settings (JSON)"** or **"Preferences: Open User Settings (JSON)"** into the command palette at the top of the screen, and then insert the following into the dictionary. The following code assumes Miniforge is installed under your %USERPROFILE% (C:\Users\YourUsername). The safest choice is to open a "Command Prompt" terminal in VSCode; "Powershell" terminals can be problematic.
 > 
@@ -129,6 +117,19 @@ This will create a Conda environment called `watertap-academy` that you will use
 >     "terminal.integrated.defaultProfile.windows": "Miniforge"
 > }
 > ```
+
+### 4. Create the `watertap-academy` Conda environment
+
+You can now create the Conda Python environment to install WaterTAP and related dependencies. Conda environments are isolated workspaces for Python projects that have their own set of installed packages and dependencies.
+
+At the terminal prompt, run the following command to create the Conda environment. 
+
+```sh
+conda create -n -y watertap-academy -c conda-forge python=3.12 reaktoro-pse=0.4.1 watertap=1.8 jupyterlab ipywidgets
+```
+
+This will create a Conda environment called `watertap-academy` that you will use to run all WaterTAP Academy materials.
+
 
 ### 5. Activate the Conda environment
 
