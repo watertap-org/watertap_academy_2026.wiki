@@ -184,7 +184,7 @@ Regardelss of whether your notebook is open in VSCode or your browser, navigate 
 
 ![VSCode Kernel](https://github.com/user-attachments/assets/b55f2283-e8d4-43c4-8d31-5bdc8e25fe38)
 
-![Browser Kernel](https://github.com/user-attachments/assets/4107d56d-a3da-42a8-b077-103f39e9824b)
+![Browser Kernel](https://github.com/user-attachments/assets/d3780659-02c9-44e4-b3d8-38c3d24e72b8)
 
 > [!NOTE]  
 > You should only have to select the kernel for a notebook the _first_ time you open the notebook.
