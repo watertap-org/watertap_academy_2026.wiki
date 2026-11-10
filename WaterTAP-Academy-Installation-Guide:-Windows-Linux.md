@@ -90,13 +90,10 @@ Right now, this directory will only contain the Week 0 materials:
 
 Open VSCode if it isn't already open.
 
-Open the `watertap_academy` folder in VSCode either by going to _File > Open Folder_ from the top toolbar or by navigating to the Activity Bar on the right and clicking this icon
+Open the `watertap_academy` folder in VSCode either by going to _File > Open Folder_ from the top toolbar or by navigating to the Activity Bar on the right and clicking this icon <img width="44" height="40" alt="Screenshot 2026-11-09 at 1 43 21 PM" src="https://github.com/user-attachments/assets/026675c6-5b7f-4697-a820-837240dcad4d" />
 
 <img width="362" height="447" alt="image" src="https://github.com/user-attachments/assets/724ae075-fee6-468e-bdcb-60f044a3849e" />
 
-<img width="44" height="40" alt="Screenshot 2026-11-09 at 1 43 21 PM" src="https://github.com/user-attachments/assets/026675c6-5b7f-4697-a820-837240dcad4d" />
-
-<img width="349" height="310" alt="open-new-folder-vscode" src="https://github.com/user-attachments/assets/a040529a-ee70-4377-b165-f91a5eabfe0d" />
 
 ### 3. Open a terminal in VSCode
 
