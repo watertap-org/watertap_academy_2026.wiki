@@ -12,27 +12,21 @@ To access content for the WaterTAP Academy, you must have:
 Likewise, this installation guide will be broken down into the following parts:
 
 - **[Part 1: Installing Miniforge](#part-1-installing-miniforge)**
-  - Download & Install Miniforge Install Script
 
-- **[Part 2: Installing VSCode](#part-2-installing-vscode)**
-    - Installing VSCode
-    - Installing VSCode Extensions 
+- **[Part 2: Installing VSCode](#part-2-installing-vscode)** 
 
-- **[art 3: Installing WaterTAP](#part-3-installing-watertap)**
-    - Creating the Conda Environment
-    - Installing WaterTAP
+- **[Part 3: Installing WaterTAP](#part-3-installing-watertap)**
 
 - **[Part 4: Installing the WaterTAP GUI](#part-4-installing-the-watertap-gui)**
 
 - **[Part 5: Optional Steps](#part-5-optional-steps)**
-  - Creating a GitHub account
 
 Alternatively, Binder [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/watertap-org/watertap_academy_2026/main) can be used to access WaterTAP Academy materials through a web browser without having to install anything. Binder is an online service providing a short-lived temporary sandbox environment on public cloud resources where Jupyter notebooks can be run, free of charge, without having to install any software locally.
 
 ## Part 1: Installing Miniforge
 
 > [!NOTE]  
-> If you already have an Anaconda distribution of Python installed, you can go to Part 2.
+> If you already have an Anaconda distribution of Python installed, you can go to [Part 2](#part-2-installing-vscode).
 
 ### 1. Download Miniforge Install Script
 
@@ -63,7 +57,7 @@ Finally, you will need to restart Terminal for these changes to take effect:
 ## Part 2: Installing VSCode
 
 > [!NOTE]  
-> If you already have VSCode installed, you can go to Part 3.
+> If you already have VSCode installed, you can go to [Part 3](#part-3-installing-watertap).
 
 VSCode is the free Microsoft integrated development environment (IDE) we will be using for the WaterTAP Academy. For an introductory tutorial on VSCode, visit their official [Getting Started](https://code.visualstudio.com/docs/getstarted/getting-started) page.
 
