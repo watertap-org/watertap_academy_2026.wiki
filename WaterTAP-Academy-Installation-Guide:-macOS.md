@@ -22,7 +22,7 @@ Likewise, this installation guide will be broken down into the following parts:
     - Creating the Conda Environment
     - Installing WaterTAP
 
-- **Part 4: Installing the IDAES Flowsheet Processor (Graphical User Interface)**
+- **Part 4: Installing the WaterTAP GUI**
 
 - **Part 5: Optional Steps**
   - Creating a GitHub account
@@ -79,11 +79,11 @@ In addition to installing the VSCode application, we need to install the Python 
 
 On the left side of the application is the Activity Bar:
 
-<img width="285" height="315" alt="vscode-sidebar-mac" src="https://github.com/user-attachments/assets/cf8be132-a9e8-431a-b9fa-6e2147b5ce70" />
+<img alt="vscode-sidebar-mac" src="https://github.com/user-attachments/assets/cf8be132-a9e8-431a-b9fa-6e2147b5ce70" />
 
 Click the icon with four squares <img width="55" height="50" alt="Screenshot 2025-10-17 at 2 43 34 PM" src="https://github.com/user-attachments/assets/6c69ba9a-9bf5-4ff3-a16e-f3a112f1bc72" /> to open the Extension browser:
 
-<img width="354" height="346" alt="extensions-vscode" src="https://github.com/user-attachments/assets/1f0d1ea8-3cfa-4856-974a-d9b5cffffb16" />
+<img alt="extensions-vscode" src="https://github.com/user-attachments/assets/1f0d1ea8-3cfa-4856-974a-d9b5cffffb16" />
 
 VSCode extensions are add-ons that allow users to customize their workflow by integrating additional capabilities. Follow the instructions [here](https://code.visualstudio.com/docs/getstarted/extensions) to find and install the Python and Jupyter extensions. To be sure you install the right extensions, paste the following Extension IDs into the search bar: `ms-python.python` and `ms-toolsai.jupyter`.
 
@@ -95,7 +95,7 @@ VSCode extensions are add-ons that allow users to customize their workflow by in
 > [!NOTE]  
 > You may be prompted to install command line developer tools for the Python extension. This is optional but is not necessary for using VSCode with WaterTAP Academy materials.
 >
-> <img width="458" height="199" alt="instal-cl-dev-tools" src="https://github.com/user-attachments/assets/25df02c2-067d-4ccf-be8b-47011ecda0e0" />
+> <img alt="instal-cl-dev-tools" src="https://github.com/user-attachments/assets/25df02c2-067d-4ccf-be8b-47011ecda0e0" />
 > 
 
 ## Part 3: Installing WaterTAP
