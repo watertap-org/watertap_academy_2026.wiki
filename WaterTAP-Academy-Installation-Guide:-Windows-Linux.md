@@ -52,9 +52,9 @@ Miniforge is a tool for managing Python packages and environments. Download Mini
 
 VSCode is the free Microsoft integrated development environment (IDE) we will be using for the WaterTAP Academy. For an introductory tutorial on VSCode, visit their official [Getting Started](https://code.visualstudio.com/docs/getstarted/getting-started) page.
 
-### 1. [Download the VSCode installer](https://code.visualstudio.com/download) for your operating system and install VSCode.
+### 1. Download the VSCode installer
 
-Download the installer from the [VSCode download page](https://code.visualstudio.com/download)
+Download the installer for your operating system from the [VSCode download page](https://code.visualstudio.com/download)
 
 ### 2. Open VSCode and Install Extensions. 
 
