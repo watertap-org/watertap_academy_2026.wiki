@@ -61,7 +61,9 @@ Finally, you will need to restart Terminal for these changes to take effect:
 
 VSCode is the free Microsoft integrated development environment (IDE) we will be using for the WaterTAP Academy. For an introductory tutorial on VSCode, visit their official [Getting Started](https://code.visualstudio.com/docs/getstarted/getting-started) page.
 
-### 1. [Download the VSCode installer](https://code.visualstudio.com/download) for macOS with Apple Silicon
+### 1. Download the VSCode installer
+
+Download the installer for macOS with Apple Silicon from the [VSCode download page](https://code.visualstudio.com/download).
 
 ### 2. Click and Drag VSCode to Applications
 
@@ -85,13 +87,13 @@ VSCode extensions are add-ons that allow users to customize their workflow by in
 
 <img width="574" height="85" alt="Jupyter Extension badge" src="https://github.com/user-attachments/assets/c19cbeb9-421b-4c16-9206-02e9366d83cb" />
 
-
+<br>
 > [!NOTE]  
 > You may be prompted to install command line developer tools for the Python extension. This is optional but is not necessary for using VSCode with WaterTAP Academy materials.
 >
 > <img alt="instal-cl-dev-tools" src="https://github.com/user-attachments/assets/25df02c2-067d-4ccf-be8b-47011ecda0e0" />
 > 
-
+<br>
 ## Part 3: Installing WaterTAP
 
 ### 1. Download & Create WaterTAP Academy Directory
