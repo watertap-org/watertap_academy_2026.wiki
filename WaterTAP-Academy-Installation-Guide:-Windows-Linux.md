@@ -199,11 +199,11 @@ The notebook should take a minute to finish running. If there are errors, error 
 
 ![Browser Run](https://github.com/user-attachments/assets/60d94942-f63a-47be-a6e4-cff2038aa89d)
 
-To "reset" the notebook to the initial empty state and run it again, select click "⟲ Restart" (if in VSCode) or ⟳ (if in the browser).
+To "reset" the notebook to the initial empty state, select click "⟲ Restart" (if in VSCode) or ⟳ (if in the browser).
 
 ![VSCode Restart](https://github.com/user-attachments/assets/3bc505ef-93d6-4459-97af-a6435e4c355c)
 
-![Browser Restart](https://github.com/user-attachments/assets/3bc505ef-93d6-4459-97af-a6435e4c355c)
+![Browser Restart](https://github.com/user-attachments/assets/a7a2617b-04e6-43f9-a30f-a58fd44883df)
 
 ## Part 4: Installing the WaterTAP GUI
 
