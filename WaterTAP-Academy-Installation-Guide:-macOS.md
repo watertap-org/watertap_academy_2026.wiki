@@ -232,7 +232,6 @@ The WaterTAP GUI is built using the IDAES Flowsheet Processor. Download the .dmg
 
 ## $\color{blue}{\text{Part 5: Optional Steps}}$
 
-
-### 17. Create a GitHub account
+### 1. Create a GitHub account
 
 You can create a GitHub account if you want to interact with issues, pull requests, and discussion boards. Visit the [GitHub Getting Started](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github#signing-up-for-a-new-personal-account) page for instructions on how to create an account.
