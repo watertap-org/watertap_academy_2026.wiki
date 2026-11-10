@@ -167,7 +167,7 @@ To solve WaterTAP flowsheets, a solver must be installed. WaterTAP uses the IDAE
 Run the following command to install the IDAES solvers:
 
 ```
-idaes get-extensions
+idaes get-extensions --verbose
 ```
 
 You should see something similar to this output once the extensions are installed:
@@ -217,7 +217,7 @@ To "reset" the notebook to the initial empty state and run it again, click "⟲ 
 
 ## Part 4: Installing the WaterTAP GUI
 
-Users can interact with WaterTAP through two interfaces. The primary method is through our code-based interface, which is built on top of Pyomo and IDAES and utilizes the full capabilities of WaterTAP, but there can be a steep learning curve. 
+Users can interact with WaterTAP through two interfaces. The primary method is through our code-based interface, which is built on top of [Pyomo](https://github.com/pyomo/pyomo) and [IDAES](https://github.com/IDAES/idaes-pse) and utilizes the full capabilities of WaterTAP, but there can be a steep learning curve. 
 
 Alternatively, users can access our graphical user interface (GUI), which requires pre-built WaterTAP flowsheets and has less flexibility, but is much easier to use. This GUI is still in the early stages of its development and currently has the following capabilities:
 
@@ -233,6 +233,8 @@ The WaterTAP GUI is built using the IDAES Flowsheet Processor. Download the .dmg
 <img alt="gui-download-page-highlight" src="https://github.com/user-attachments/assets/9f827c23-5d97-44ab-aeaa-110e242ec885" />
 
 ### 2. Click and Drag the WaterTAP GUI to Applications
+
+Note that there are separate applications for WaterTAP, IDAES, and PrOMMiS flowsheets.
 
 <img width="537" height="378" alt="click-and-drag-gui" src="https://github.com/user-attachments/assets/9a8e3200-1894-4f9d-aa68-c625ad2ed2df" />
 
