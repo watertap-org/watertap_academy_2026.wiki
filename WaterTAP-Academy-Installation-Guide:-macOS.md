@@ -44,6 +44,7 @@ Miniforge is a tool for managing Python packages and environments. Download the 
 
 ### 2. Run Miniforge Install Script
 
+
 To install Miniforge, you will need to run the install script downloaded in Step 1. By default, the file is saved to your Downloads folder. Open a Terminal and run the installer with `bash` followed by the path to the file downloaded in Step 1, e.g.:
 
 ```sh
@@ -61,7 +62,7 @@ Finally, you will need to restart Terminal for these changes to take effect:
 <img width="728" height="350" alt="install-miniforge-end" src="https://github.com/user-attachments/assets/087b7bf3-5282-4f69-89dc-9851395127cc" />
 
 
-## Part 2: Installing VSCode
+## $\color{blue}{\text{Part 2: Installing VSCode}}$
 
 > [!NOTE]  
 > If you already have VSCode installed, you can go to Part 3.
@@ -99,7 +100,7 @@ VSCode extensions are add-ons that allow users to customize their workflow by in
 > <img alt="instal-cl-dev-tools" src="https://github.com/user-attachments/assets/25df02c2-067d-4ccf-be8b-47011ecda0e0" />
 > 
 
-## Part 3: Installing WaterTAP
+## $\color{blue}{\text{Part 3: Installing WaterTAP}}$
 
 ### 1. Download & Create WaterTAP Academy Directory
 
@@ -196,7 +197,7 @@ Click this button, select "Python Environments", and then select the `watertap-a
 > [!NOTE]  
 > You will need to select the kernel for every Jupyter notebook you open.
 
-### 8. Run the Jupyter notebook
+### 9. Run the Jupyter notebook
 
 As a way to quickly test if the installation process above was successful, run the `pyomo_watertap_intro_tutorial` notebook. Click the "Run All" button at the top of the notebook:
 
@@ -208,7 +209,7 @@ The notebook should take a minute to finish running. If there are errors, error 
 
 To "reset" the notebook to the initial empty state and run it again, click "⟲ Restart" at the top of the notebook.
 
-## Part 4: Installing the WaterTAP GUI
+## $\color{blue}{\text{Part 4: Installing the WaterTAP GUI}}$
 
 Users can interact with WaterTAP through two interfaces. The primary method is through our code-based interface, which is built on top of Pyomo and IDAES and utilizes the full capabilities of WaterTAP, but there can be a steep learning curve. 
 
@@ -229,7 +230,7 @@ The WaterTAP GUI is built using the IDAES Flowsheet Processor. Download the .dmg
 
 <img width="537" height="378" alt="click-and-drag-gui" src="https://github.com/user-attachments/assets/9a8e3200-1894-4f9d-aa68-c625ad2ed2df" />
 
-## Part 4: Optional Steps
+## $\color{blue}{\text{Part 5: Optional Steps}}$
 
 
 ### 17. Create a GitHub account
