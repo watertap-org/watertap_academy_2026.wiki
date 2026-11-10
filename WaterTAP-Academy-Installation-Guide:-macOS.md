@@ -203,7 +203,7 @@ As a way to quickly test if the installation process above was successful, run t
 
 The notebook should take a minute to finish running. If there are errors, error messages (typically in red color) will be shown. If there are no errors, the last cell will have this output:
 
-<img width="1062" height="561" alt="jupyter-notebook-vscode-end-restart-highlight" src="https://github.com/user-attachments/assets/2195f5d7-3fa3-4e6a-9415-1d8f03074171" />
+<img alt="jupyter-notebook-vscode-end-restart-highlight" src="https://github.com/user-attachments/assets/2195f5d7-3fa3-4e6a-9415-1d8f03074171" />
 
 To "reset" the notebook to the initial empty state and run it again, click "⟲ Restart" at the top of the notebook.
 
