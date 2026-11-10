@@ -229,8 +229,6 @@ The WaterTAP GUI is built using the IDAES Flowsheet Processor. Download the .dmg
 
 ### 2. Click and Drag the WaterTAP GUI to Applications
 
-Note that there are separate applications for WaterTAP, IDAES, and PrOMMiS flowsheets.
-
 <img width="537" height="378" alt="click-and-drag-gui" src="https://github.com/user-attachments/assets/9a8e3200-1894-4f9d-aa68-c625ad2ed2df" />
 
 
