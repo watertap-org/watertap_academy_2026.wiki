@@ -164,9 +164,6 @@ There are two ways to open jupyter notebooks:
 
 1. **VSCode**: On the left side of VSCode, open the notebook named `pyomo_watertap_intro_tutorial.ipynb` located in the Week 0 materials folder:
 
-![Browser Tutorial](https://github.com/user-attachments/assets/ce4330fa-c1ca-4c48-8e8b-15b056906c9)
-
-
 ![Jupyter VSCode](https://github.com/user-attachments/assets/2affbdde-585f-446c-b456-381965cf5170)
 
 
