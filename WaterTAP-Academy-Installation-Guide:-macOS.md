@@ -166,9 +166,9 @@ Run the following command to install the IDAES solvers:
 idaes get-extensions
 ```
 
-You should see something similar to this once the extensions are installed:
+You should see something similar to this output once the extensions are installed:
 
-<img alt="idaes-get-extensions-output" src="https://github.com/user-attachments/assets/3baaf459-57bc-4cdc-b662-691fbec8c432" />
+<img alt="idaes-get-extensions-output" src="https://github.com/user-attachments/assets/9f3a921e-3807-476c-b9e8-660e49660842" />
 
 
 ### 7. Open a Jupyter notebook
