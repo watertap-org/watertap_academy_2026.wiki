@@ -167,14 +167,19 @@ There are two ways to open jupyter notebooks:
 ![Browser Tutorial](https://github.com/user-attachments/assets/ce4330fa-c1ca-4c48-8e8b-15b056906c9)
 
 
+![Jupyter VSCode](https://github.com/user-attachments/assets/2affbdde-585f-446c-b456-381965cf5170)
+
+
 2. **Browser:** Run the following command in the terminal to open the Jupyter server in your browser (Google, Edge, etc.), then use the directory to navigate to the tutorial you want to open.
+
+<img width="775" height="316" alt="image" src="https://github.com/user-attachments/assets/0226ed66-b8fd-4a08-b697-029985703c3a" />
+
 
 ```
 jupyter lab
 ```
 
-
-![Jupyter VSCode](https://github.com/user-attachments/assets/2affbdde-585f-446c-b456-381965cf5170)
+![Browser Tutorial](https://github.com/user-attachments/assets/0226ed66-b8fd-4a08-b697-029985703c3a)
 
 
 ### 8. Select Kernel for notebook
