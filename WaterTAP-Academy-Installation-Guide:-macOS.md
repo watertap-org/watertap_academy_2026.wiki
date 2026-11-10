@@ -28,7 +28,7 @@ Alternatively, Binder [![Binder](https://mybinder.org/badge_logo.svg)](https://m
 > [!NOTE]  
 > If you already have an Anaconda distribution of Python installed, you can go to [Part 2](#part-2-installing-vscode).
 
-### 1. Download Miniforge Install Script
+### 1. Download Miniforge
 
 Miniforge is a tool for managing Python packages and environments. Download the Miniforge install script for macOS arm64 (Apple Silicon) from this [website](https://conda-forge.org/download/). The "latest" version is recommended.
 
