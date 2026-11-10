@@ -11,7 +11,7 @@ To access content for the WaterTAP Academy, you must have:
 
 Likewise, this installation guide will be broken down into the following parts:
 
-- **Part 1: Installing Miniforge**
+- **[Part 1: Installing Miniforge](#part-1-installing-miniforge)**
   - Download & Install Miniforge Install Script
 
 - **Part 2: Installing VSCode**
