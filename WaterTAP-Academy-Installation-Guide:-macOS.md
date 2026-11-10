@@ -148,9 +148,10 @@ Run the following command to activate the newly created `watertap-academy` envir
 conda activate watertap-academy
 ```
 
-The name of the active environment should be shown at the bottom left before the prompt:
+After executing this command, the name of the active environment should be shown at the bottom left before the prompt `(watertap-academy)`:
 
-<img width="629" height="32" alt="conda-activate-watertap-academy" src="https://github.com/user-attachments/assets/e13bad89-d86c-488d-ba93-f94a6a7f6653" />
+<img width="629" height="32" alt="conda-activate-watertap-academy-highlight" src="https://github.com/user-attachments/assets/efc829a8-f218-49e8-94ce-177d334c7bba" />
+
 
 > [!NOTE]
 > The environment will need to be activated every time you want to run WaterTAP materials
