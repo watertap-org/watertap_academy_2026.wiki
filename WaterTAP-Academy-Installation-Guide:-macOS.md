@@ -255,7 +255,7 @@ This section presents an alternative to opening notebooks using VSCode: [Jupyter
 
 ### 1. Open a new terminal
 
-Open a new terminal, either with the macOS Terminal app or in [VSCode](#open-a-terminal-in-vscode).
+Open a new terminal, either with the macOS Terminal app or in [VSCode](#3-open-a-terminal-in-vscode).
 
 ### 2. Activate `watertap-academy` Conda environment
 
