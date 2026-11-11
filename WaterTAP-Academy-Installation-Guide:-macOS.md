@@ -173,7 +173,7 @@ idaes get-extensions --verbose
 
 At this point, everything that is needed to run WaterTAP Academy materials is installed. In this step, we open a Jupyter notebook and test the installation.
 
-Jupyter notebooks can be opened two ways: (A) directly in VSCode or (B) in a browser with Jupyter Lab. This section assumes you will be opening the notebooks in VSCode. If you prefer the Jupyter Lab approach, see [here](#jupyter-lab-as-alternative).
+Jupyter notebooks can be opened two ways: (A) directly in VSCode or (B) in a browser with JupyterLab. This section assumes you will be opening the notebooks in VSCode. If you prefer the JupyterLab approach, see [here](#jupyterlab-as-alternative).
 
 On the left side of VSCode, open the notebook named `pyomo_watertap_intro_tutorial.ipynb` located in the Week 0 materials folder:
 
@@ -210,6 +210,13 @@ The notebook should take a minute to finish running. If there are errors, error 
 To "reset" the notebook to the initial empty state, click "⟲ Restart" at the top of the notebook.
 
 <img alt="jupyter-notebook-vscode-end-restart-highlight" src="https://github.com/user-attachments/assets/2195f5d7-3fa3-4e6a-9415-1d8f03074171" />
+
+<br>
+<br>
+
+Did this not work for you? Try with [JupyterLab][here](#jupyterlab-as-alternative) instead.
+
+<br>
 
 ## Part 4: Installing the WaterTAP GUI
 
