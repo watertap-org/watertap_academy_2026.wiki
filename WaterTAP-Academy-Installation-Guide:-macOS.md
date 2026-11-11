@@ -249,7 +249,7 @@ Open a new terminal, either with the macOS Terminal app or in VSCode.
 
 ### 2. Navigate to `watertap_academy` folder
 
-Jupyter Lab will launch and display files from the current working directory. To be able to access all the WaterTAP Academy material from Jupyter Lab, navigate to the [directory on your computer](#1-download-create-watertap-academy-directory) where the material is 
+Jupyter Lab will launch and display files from the current working directory. To be able to access all the WaterTAP Academy material from Jupyter Lab, navigate to the [directory on your computer](#1-download--create-watertap-academy-directory) where the material is 
 
 ### 2. Activate `watertap-academy` Conda environment
 
