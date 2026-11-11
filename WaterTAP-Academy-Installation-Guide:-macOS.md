@@ -212,12 +212,12 @@ The notebook should take a minute to finish running. If there are errors, error 
 
 <img alt="jupyter-notebook-vscode-end-restart-highlight" src="https://github.com/user-attachments/assets/2195f5d7-3fa3-4e6a-9415-1d8f03074171" />
 
-To "reset" the notebook to the initial empty state, click "⟲ Restart" at the top of the notebook.
+To reset the notebook to the initial empty state, click "Restart" at the top of the notebook.
 
 <br>
 <br>
 
-Did this not work for you? [Try with JupyterLab](#jupyterlab-as-alternative) instead.
+_(Did this not work for you? [Try with JupyterLab](#jupyterlab-as-alternative) instead.)_
 
 <br>
 
