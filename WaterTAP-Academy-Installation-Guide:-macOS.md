@@ -300,6 +300,7 @@ This will open a new tab in your browser that is JupyterLab
 
 <img alt="jupyter-lab-full" src="https://github.com/user-attachments/assets/e39fd073-be50-425c-9736-b11c335848ee" />
 
+[Were you prompted for a password?](#jupyterlab-password)
 
 ### 5. Open and run notebook
 
@@ -310,7 +311,27 @@ You can run individual cells by using `⌘+Enter`. Or, run _all_ cells in a note
 Additional guidance for navigating the JupyterLab interface can be found [here](https://jupyterlab.readthedocs.io/en/4.6.x/user/interface.html#menu-bar). 
 
 
+### JupyterLab Password
 
-### Jupyter Lab Password
+You may have been prompted for a password when running `jupyter lab` 
 
+<img width="825" height="395" alt="jupyter-lab-pw" src="https://github.com/user-attachments/assets/544e6221-5c96-47cb-bca5-3870e7cc505e" />
 
+If this is the case (and you don't know the password), you can easily reset the password.
+
+First, return to the terminal where you launched `jupyter lab` and stop the current server by doing `Control+C` twice (the second use is just to confirm you want to kill the server).
+
+Then, use this command
+
+```sh
+jupyter server password
+```
+
+This will prompt you to enter a password and then confirm the password. The output will look something like this:
+
+```sh
+(watertap-academy) username$ jupyter server password
+Enter password: 
+Verify password: 
+
+_You do not have to enter a password._ If you hit enter twice (i.e., enter nothing and then confirm that you entered nothing), you will not be prompted for a password again. Otherwise, enter the password of your choice (there are no requirements). 
