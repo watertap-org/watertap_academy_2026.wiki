@@ -298,7 +298,7 @@ This command will produce output in the terminal that looks something like this:
 
 This will open a new tab in your browser that is Jupyter Lab
 
-<img width="1322" height="1049" alt="jupyter-lab-full" src="https://github.com/user-attachments/assets/e39fd073-be50-425c-9736-b11c335848ee" />
+<img alt="jupyter-lab-full" src="https://github.com/user-attachments/assets/e39fd073-be50-425c-9736-b11c335848ee" />
 
 ### Jupyter Lab Password
 
