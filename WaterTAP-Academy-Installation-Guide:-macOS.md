@@ -134,7 +134,7 @@ You can now create the Conda Python environment to install WaterTAP and related 
 At the terminal prompt, run the following command to create the Conda environment. 
 
 ```sh
-conda create -n -y watertap-academy -c conda-forge python=3.12 reaktoro-pse=0.4.1 watertap=1.8 jupyterlab ipywidgets
+conda create -y -n watertap-academy -c conda-forge python=3.12 reaktoro-pse=0.4.1 watertap=1.8 jupyterlab ipywidgets
 ```
 
 This will create a Conda environment called `watertap-academy` that you will use to run all WaterTAP Academy materials.
