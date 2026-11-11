@@ -333,5 +333,6 @@ This will prompt you to enter a password and then confirm the password. The outp
 (watertap-academy) username$ jupyter server password
 Enter password: 
 Verify password: 
+```
 
-_You do not have to enter a password._ If you hit enter twice (i.e., enter nothing and then confirm that you entered nothing), you will not be prompted for a password again. Otherwise, enter the password of your choice (there are no requirements). 
+_You do not have to enter a password._ If you hit enter twice (i.e., enter nothing and then confirm that you entered nothing), you will not be prompted for a password again. Otherwise, enter the password of your choice (there are no requirements) keeping in mind you will have to enter this password every time you launch JupyterLab.
