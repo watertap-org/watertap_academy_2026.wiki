@@ -300,6 +300,16 @@ This will open a new tab in your browser that is Jupyter Lab
 
 <img alt="jupyter-lab-full" src="https://github.com/user-attachments/assets/e39fd073-be50-425c-9736-b11c335848ee" />
 
+
+### 5. Open and run notebook
+
+On the left part of the Jupyter Lab display, navigate to a Jupyter notebook and open the notebook.
+
+You can run individual cells by using `⌘+Enter`
+Guidance for navigating the JupyterLab interface can be found [here](https://jupyterlab.readthedocs.io/en/4.6.x/user/interface.html#menu-bar). 
+
+
+
 ### Jupyter Lab Password
 
 
