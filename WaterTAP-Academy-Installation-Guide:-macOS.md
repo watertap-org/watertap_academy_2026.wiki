@@ -292,11 +292,9 @@ With the environment activated, launch JupyterLab with
 jupyter lab
 ```
 
-This command will produce output in the terminal that looks something like this:
+This will launch a local server and open a new tab in your browser that is JupyterLab:
 
-<img alt="launch-jupyter-lab" src="https://github.com/user-attachments/assets/c11ddbc8-1f0a-4ccd-ac7c-4b04b184ec78" />
 
-This will open a new tab in your browser that is JupyterLab
 
 <img alt="jupyter-lab-full" src="https://github.com/user-attachments/assets/e39fd073-be50-425c-9736-b11c335848ee" />
 
