@@ -239,13 +239,13 @@ The WaterTAP GUI is built using the IDAES Flowsheet Processor. Download the .dmg
 
 You can create a GitHub account if you want to interact with issues, pull requests, and discussion boards. Visit the [GitHub Getting Started](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github#signing-up-for-a-new-personal-account) page for instructions on how to create an account.
 
-## Jupyter Lab as Alternative
+## JupyterLab as Alternative
 
-This section presents an alternative to opening notebooks using VSCode: Jupyter Lab. Jupyter Lab is a browser-based IDE that contains a basic set of features for viewing, editing, and running Python code and Jupyter notebooks.
+This section presents an alternative to opening notebooks using VSCode: [JupyterLab](https://jupyterlab.readthedocs.io/en/4.6.x/index.html). JupyterLab is a browser-based IDE that contains a basic set of features for viewing, editing, and running Python code and Jupyter notebooks.
 
-### 1. Open a new Terminal
+### 1. Open a new terminal
 
-Open a new terminal, either with the macOS Terminal app or in VSCode.
+Open a new terminal, either with the macOS Terminal app or in [VSCode](#open-a-terminal-in-vscode).
 
 ### 2. Activate `watertap-academy` Conda environment
 
@@ -257,7 +257,7 @@ conda activate watertap-academy
 
 ### 3. Register `watertap-academy` environment with Jupyter
 
-We need to be sure that Jupyter Lab can find the Conda environment we want to use
+We need to be sure that JupyterLab can find the Conda environment we want to use
 
 ```sh
 python -m ipykernel install --user --name watertap-academy
@@ -286,7 +286,7 @@ cd /path/to/watertap_academy
 ```
 ### 4. Launch Jupyter Lab
 
-With the environment activated, launch Jupyter Lab with
+With the environment activated, launch JupyterLab with
 
 ```sh
 jupyter lab
@@ -296,17 +296,18 @@ This command will produce output in the terminal that looks something like this:
 
 <img alt="launch-jupyter-lab" src="https://github.com/user-attachments/assets/c11ddbc8-1f0a-4ccd-ac7c-4b04b184ec78" />
 
-This will open a new tab in your browser that is Jupyter Lab
+This will open a new tab in your browser that is JupyterLab
 
 <img alt="jupyter-lab-full" src="https://github.com/user-attachments/assets/e39fd073-be50-425c-9736-b11c335848ee" />
 
 
 ### 5. Open and run notebook
 
-On the left part of the Jupyter Lab display, navigate to a Jupyter notebook and open the notebook.
+On the left part of the JupyterLab display, navigate to a Jupyter notebook and open the notebook.
 
-You can run individual cells by using `⌘+Enter`
-Guidance for navigating the JupyterLab interface can be found [here](https://jupyterlab.readthedocs.io/en/4.6.x/user/interface.html#menu-bar). 
+You can run individual cells by using `⌘+Enter`. Or, run _all_ cells in a notebook by going to _Run > Run All Cells_ from the top menu of the JupyterLab interface. 
+
+Additional guidance for navigating the JupyterLab interface can be found [here](https://jupyterlab.readthedocs.io/en/4.6.x/user/interface.html#menu-bar). 
 
 
 
