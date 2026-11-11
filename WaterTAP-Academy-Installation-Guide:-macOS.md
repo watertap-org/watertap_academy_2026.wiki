@@ -255,6 +255,28 @@ This section assumes you have [created](#4-create-the-watertap-academy-conda-env
 conda activate watertap-academy
 ```
 
+### 3. Register `watertap-academy` environment with Jupyter
+
+We need to be sure that Jupyter Lab can find the Conda environment we want to use
+
+```sh
+python -m ipykernel install --user --name watertap-academy
+```
+
+You can verify that this was done correctly with:
+
+```sh
+jupyter kernelspec list
+```
+
+Which should show the default `python3` kernel and the `watertap-academy` kernel
+
+```sh
+Available kernels:
+  python3             /path/to/anaconda3/envs/watertap-academy/share/jupyter/kernels/python3
+  watertap-academy    /path/to/Library/Jupyter/kernels/watertap-academy
+```
+
 ### 3. Navigate to `watertap_academy` folder
 
 Jupyter Lab will launch and display files from the current working directory. To be able to access all the WaterTAP Academy material from Jupyter Lab, navigate to the [directory on your computer](#1-download--create-watertap-academy-directory) where the material is saved.
