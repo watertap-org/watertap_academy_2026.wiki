@@ -247,24 +247,33 @@ This section presents an alternative to opening notebooks using VSCode: Jupyter 
 
 Open a new terminal, either with the macOS Terminal app or in VSCode.
 
-### 2. Navigate to `watertap_academy` folder
-
-Jupyter Lab will launch and display files from the current working directory. To be able to access all the WaterTAP Academy material from Jupyter Lab, navigate to the [directory on your computer](#1-download--create-watertap-academy-directory) where the material is 
-
 ### 2. Activate `watertap-academy` Conda environment
 
-In the terminal prompt, activate the Conda environment with
+This section assumes you have [created](#4-create-the-watertap-academy-conda-environment) the `watertap-academy` Conda environment. In the terminal prompt, activate the Conda environment with
 
 ```sh
 conda activate watertap-academy
 ```
 
-### 3. Launch Jupyter Lab
+### 3. Navigate to `watertap_academy` folder
+
+Jupyter Lab will launch and display files from the current working directory. To be able to access all the WaterTAP Academy material from Jupyter Lab, navigate to the [directory on your computer](#1-download--create-watertap-academy-directory) where the material is saved.
+
+```sh
+cd /path/to/watertap_academy
+```
+### 4. Launch Jupyter Lab
 
 With the environment activated, launch Jupyter Lab with
 
 ```sh
 jupyter lab
 ```
+
+This command will produce output in the terminal that looks something like this:
+
+<img width="1551" height="541" alt="launch-jupyter-lab" src="https://github.com/user-attachments/assets/c11ddbc8-1f0a-4ccd-ac7c-4b04b184ec78" />
+
+And open a new tab in your browser that is Jupyter Lab
 
 <img width="958" height="467" alt="jupyter-lab1" src="https://github.com/user-attachments/assets/75eb3662-c0b7-43d4-8652-3914d8dde4ca" />
