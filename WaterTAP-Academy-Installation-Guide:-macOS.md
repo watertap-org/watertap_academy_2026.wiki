@@ -289,14 +289,14 @@ Available kernels:
 
 ### 3. Navigate to `watertap_academy` folder
 
-Jupyter Lab will launch and display files from the current working directory. To be able to access all the WaterTAP Academy material from Jupyter Lab, navigate to the [directory on your computer](#1-download--create-watertap-academy-directory) where the material is saved.
+JupyterLab will launch and display files from the current working directory. To be able to access all the WaterTAP Academy material from JupyterLab, navigate to the [directory on your computer](#1-download--create-watertap-academy-directory) where the material is saved.
 
 ```sh
 cd /path/to/watertap_academy
 ```
-### 4. Launch Jupyter Lab
+### 4. Launch JupyterLab
 
-With the environment activated, launch JupyterLab with
+With the environment activated, launch JupyterLab with:
 
 ```sh
 jupyter lab
