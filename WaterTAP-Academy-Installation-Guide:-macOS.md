@@ -272,8 +272,12 @@ jupyter lab
 
 This command will produce output in the terminal that looks something like this:
 
-<img width="1551" height="541" alt="launch-jupyter-lab" src="https://github.com/user-attachments/assets/c11ddbc8-1f0a-4ccd-ac7c-4b04b184ec78" />
+<img alt="launch-jupyter-lab" src="https://github.com/user-attachments/assets/c11ddbc8-1f0a-4ccd-ac7c-4b04b184ec78" />
 
 And open a new tab in your browser that is Jupyter Lab
 
 <img width="958" height="467" alt="jupyter-lab1" src="https://github.com/user-attachments/assets/75eb3662-c0b7-43d4-8652-3914d8dde4ca" />
+
+### Jupyter Lab Password
+
+
