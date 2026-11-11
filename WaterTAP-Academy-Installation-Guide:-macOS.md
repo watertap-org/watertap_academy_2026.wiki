@@ -300,7 +300,11 @@ This will open a new tab in your browser that is JupyterLab
 
 <img alt="jupyter-lab-full" src="https://github.com/user-attachments/assets/e39fd073-be50-425c-9736-b11c335848ee" />
 
+<br>
+
 [Were you prompted for a password?](#jupyterlab-password)
+
+<br>
 
 ### 5. Open and run notebook
 
