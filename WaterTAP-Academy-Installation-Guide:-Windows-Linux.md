@@ -161,21 +161,11 @@ idaes get-extensions --verbose
 
 At this point, everything that is needed to run WaterTAP Academy materials is installed. In this step, we open a Jupyter notebook and test the installation.
 
-There are two ways to open jupyter notebooks:
+Jupyter notebooks can be opened two ways: (A) directly in VSCode or (B) in a browser with JupyterLab. This section assumes you will be opening the notebooks in VSCode. If you prefer the JupyterLab approach, see [here](#2-configure-jupyterlab-as-alternative).
 
-1. **VSCode**: On the left side of VSCode, open the notebook named `pyomo_watertap_intro_tutorial.ipynb` located in the Week 0 materials folder:
+On the left side of VSCode, open the notebook named `pyomo_watertap_intro_tutorial.ipynb` located in the Week 0 materials folder:
 
 ![Jupyter VSCode](https://github.com/user-attachments/assets/2affbdde-585f-446c-b456-381965cf5170)
-
-
-2. **Browser:** Run the following command in the terminal to open the Jupyter server in your browser (Google, Edge, etc.), then use the directory to navigate to the tutorial you want to open.
-
-```
-jupyter lab
-```
-
-![Browser Tutorial](https://github.com/user-attachments/assets/0226ed66-b8fd-4a08-b697-029985703c3a)
-
 
 ### 8. Select Kernel for notebook
 
@@ -185,26 +175,22 @@ With the notebook open in VSCode, navigate to the button labeled "Select Kernel"
 
 ![VSCode Kernel](https://github.com/user-attachments/assets/b55f2283-e8d4-43c4-8d31-5bdc8e25fe38)
 
-![Browser Kernel](https://github.com/user-attachments/assets/d3780659-02c9-44e4-b3d8-38c3d24e72b8)
-
 > [!NOTE]  
 > You should only have to select the kernel for a notebook the _first_ time you open the notebook.
 
 ### 9. Run the Jupyter notebook
 
-As a way to quickly test if the installation process above was successful, run the `pyomo_watertap_intro_tutorial` notebook. Click the "Run All" (if in VSCode) or ⏩ (if in the browser).
-
-The notebook should take a minute to finish running. If there are errors, error messages (typically in red color) will be shown. If there are no errors, outputs will populate below each cell. Scroll to the bottom of the notebook, and the last cell should have this output:
+As a way to quickly test if the installation process above was successful, run the `pyomo_watertap_intro_tutorial` notebook. Click the "Run All" button at the top of the notebook:
 
 ![VSCode Run](https://github.com/user-attachments/assets/b58608ac-7738-4a68-956a-7b41c3c0f750)
 
-![Browser Run](https://github.com/user-attachments/assets/60d94942-f63a-47be-a6e4-cff2038aa89d)
+The notebook should take a minute to finish running. If there are errors, error messages (typically in red color) will be shown. If there are no errors, outputs will populate below each cell. Scroll to the bottom of the notebook, and the last cell should have this output:
 
-To "reset" the notebook to the initial empty state, select click "⟲ Restart" (if in VSCode) or ⟳ (if in the browser).
+![VSCode Output](https://github.com/user-attachments/assets/e6c77b0f-57be-4bfb-8faa-f129f73b3462)
+
+To "reset" the notebook to the initial empty state, select click "⟲ Restart" at the top of the notebook.
 
 ![VSCode Restart](https://github.com/user-attachments/assets/3bc505ef-93d6-4459-97af-a6435e4c355c)
-
-![Browser Restart](https://github.com/user-attachments/assets/a7a2617b-04e6-43f9-a30f-a58fd44883df)
 
 _(Did this not work for you? [Try with JupyterLab](#2-configure-jupyterlab-as-alternative) instead.)_
 
