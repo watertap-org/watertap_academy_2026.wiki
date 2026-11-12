@@ -32,8 +32,7 @@ Alternatively, Binder [![Binder](https://mybinder.org/badge_logo.svg)](https://m
 
 Miniforge is a tool for managing Python packages and environments. Download the Miniforge install script for macOS arm64 (Apple Silicon) from this [website](https://conda-forge.org/download/). The "latest" version is recommended.
 
-<img width="947" height="617" alt="miniforge-install-pg-highlight" src="https://github.com/user-attachments/assets/f4154acb-ffa2-4b52-84d1-b5f594379936" />
-
+![Miniforge Download](https://github.com/user-attachments/assets/f4154acb-ffa2-4b52-84d1-b5f594379936)
 
 ### 2. Run Miniforge Install Script
 
@@ -47,11 +46,11 @@ After running this command, Miniforge will start to install. As part of this ins
 
 After accepting the license agreement, you will be asked if you want to authorize automatic conda shell initialization. We recommend that you enter "yes":
   
-<img width="721" height="219" alt="auto-init-conda" src="https://github.com/user-attachments/assets/f4939c6b-1b37-4676-adac-afe96cbf77f1" />
+![Auto Init Conda](https://github.com/user-attachments/assets/f4939c6b-1b37-4676-adac-afe96cbf77f1)
 
 Finally, you will need to restart Terminal for these changes to take effect:
 
-<img width="728" height="350" alt="install-miniforge-end" src="https://github.com/user-attachments/assets/087b7bf3-5282-4f69-89dc-9851395127cc" />
+![Install Miniforge End](https://github.com/user-attachments/assets/087b7bf3-5282-4f69-89dc-9851395127cc)
 
 
 ## Part 2: Installing VSCode
@@ -67,7 +66,7 @@ Download the installer for macOS with Apple Silicon from the [VSCode download pa
 
 ### 2. Click and Drag VSCode to Applications
 
-<img width="481" height="352" alt="click-and-drag-vscode" src="https://github.com/user-attachments/assets/ef3372a0-9bd1-4c6b-b175-3dd5fe989192" />
+![Click and Drag VSCode](https://github.com/user-attachments/assets/ef3372a0-9bd1-4c6b-b175-3dd5fe989192)
 
 ### 3. Open VSCode and Install Extensions
 
@@ -75,17 +74,16 @@ In addition to installing the VSCode application, we need to install the Python 
 
 On the left side of the application is the Activity Bar:
 
-<img alt="vscode-sidebar-mac" src="https://github.com/user-attachments/assets/cf8be132-a9e8-431a-b9fa-6e2147b5ce70" />
+![VSCode Sidebar](https://github.com/user-attachments/assets/cf8be132-a9e8-431a-b9fa-6e2147b5ce70)
 
 Click the icon with four squares <img width="55" height="50" alt="Screenshot 2025-10-17 at 2 43 34 PM" src="https://github.com/user-attachments/assets/6c69ba9a-9bf5-4ff3-a16e-f3a112f1bc72" /> to open the Extension browser:
 
-<img alt="extensions-vscode" src="https://github.com/user-attachments/assets/1f0d1ea8-3cfa-4856-974a-d9b5cffffb16" />
+![VSCode Extensions](https://github.com/user-attachments/assets/1f0d1ea8-3cfa-4856-974a-d9b5cffffb16)
 
 VSCode extensions are add-ons that allow users to customize their workflow by integrating additional capabilities. Follow the instructions [here](https://code.visualstudio.com/docs/getstarted/extensions) to find and install the Python and Jupyter extensions. To be sure you install the right extensions, paste the following Extension IDs into the search bar: `ms-python.python` and `ms-toolsai.jupyter`.
 
-<img width="581" height="83" alt="Python Extension badge" src="https://github.com/user-attachments/assets/193979fc-90d8-44d8-8120-903d66d07313" />
-
-<img width="574" height="85" alt="Jupyter Extension badge" src="https://github.com/user-attachments/assets/c19cbeb9-421b-4c16-9206-02e9366d83cb" />
+![Python Extension badge](https://github.com/user-attachments/assets/193979fc-90d8-44d8-8120-903d66d07313)
+![Jupyter Extension badge](https://github.com/user-attachments/assets/c19cbeb9-421b-4c16-9206-02e9366d83cb)
 
 <br>
 
