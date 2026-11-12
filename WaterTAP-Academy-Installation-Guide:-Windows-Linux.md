@@ -38,7 +38,7 @@ Miniforge is a tool for managing Python packages and environments. Download Mini
 
 **For Windows Users:** Run the downloaded installer to start the guided installation process. When prompted to choose options, it is OK to use the default (i.e. already selected) value(s).
 
-**For Linux Users:** Run the install steps outlined in the [Miniforge Readme](https://github.com/conda-forge/miniforge)
+**For Linux Users:** Run the install steps outlined in the [Miniforge Readme](https://github.com/conda-forge/miniforge#unix-like-platforms-macos-linux--wsl)
 
 > [!NOTE]  
 > Be sure to install for "Just Me (recommended)" as opposed to "All Users (requires admin privileges)".
