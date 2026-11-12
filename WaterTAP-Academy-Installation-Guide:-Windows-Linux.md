@@ -181,7 +181,7 @@ jupyter lab
 
 Before running the notebook, we need to tell Python what environment to use to run the notebook so it can locate the correct packages. This is the Conda environment called `watertap-academy` we created earlier.
 
-Regardelss of whether your notebook is open in VSCode or your browser, navigate to the kernel button in the upper right corner of the notebook and select the `watertap-academy` environment for the notebook kernel.
+With the notebook open in VSCode, navigate to the button labeled "Select Kernel" in the upper right and select the `watertap-academy` environment:
 
 ![VSCode Kernel](https://github.com/user-attachments/assets/b55f2283-e8d4-43c4-8d31-5bdc8e25fe38)
 
@@ -206,6 +206,8 @@ To "reset" the notebook to the initial empty state, select click "⟲ Restart" (
 
 ![Browser Restart](https://github.com/user-attachments/assets/a7a2617b-04e6-43f9-a30f-a58fd44883df)
 
+_(Did this not work for you? [Try with JupyterLab](#jupyterlab-as-alternative) instead.)_
+
 ## Part 4: Installing the WaterTAP GUI
 
 Users can interact with WaterTAP through two interfaces. The primary method is through our code-based interface, which is built on top of [Pyomo](https://github.com/pyomo/pyomo) and [IDAES](https://github.com/IDAES/idaes-pse) and utilizes the full capabilities of WaterTAP, but there can be a steep learning curve.
@@ -228,3 +230,104 @@ To access the IDAES Flowsheet Processor, visit the [documentation page](https://
 ### 1. Create a GitHub account
 
 You can create a GitHub account if you want to interact with issues, pull requests, and discussion boards. Visit the [GitHub Getting Started](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github#signing-up-for-a-new-personal-account) page for instructions on how to create an account.
+
+## JupyterLab as Alternative
+
+This section presents an alternative to opening notebooks using VSCode: [JupyterLab](https://jupyterlab.readthedocs.io/en/4.6.x/index.html). JupyterLab is a browser-based IDE that contains a basic set of features for viewing, editing, and running Python code and Jupyter notebooks.
+
+### 1. Open a new terminal
+
+Open a new terminal in [VSCode](#3-open-a-terminal-in-vscode).
+
+### 2. Activate `watertap-academy` Conda environment
+
+This section assumes you have [created](#4-create-the-watertap-academy-conda-environment) the `watertap-academy` Conda environment. In the terminal prompt, activate the Conda environment with
+
+```sh
+conda activate watertap-academy
+```
+
+### 3. Register `watertap-academy` environment with Jupyter
+
+We need to be sure that JupyterLab can find the Conda environment we want to use
+
+```sh
+python -m ipykernel install --user --name watertap-academy
+```
+
+You can verify that this was done correctly with:
+
+```sh
+jupyter kernelspec list
+```
+
+Which should show the default `python3` kernel and the `watertap-academy` kernel
+
+```sh
+Available kernels:
+  python3             /path/to/anaconda3/envs/watertap-academy/share/jupyter/kernels/python3
+  watertap-academy    /path/to/Library/Jupyter/kernels/watertap-academy
+```
+
+### 3. Navigate to `watertap_academy` folder
+
+JupyterLab will launch and display files from the current working directory. To be able to access all the WaterTAP Academy material from JupyterLab, navigate to the [directory on your computer](#1-download--create-watertap-academy-directory) where the material is saved.
+
+```sh
+cd /path/to/watertap_academy
+```
+### 4. Launch JupyterLab
+
+With the environment activated, launch JupyterLab with:
+
+```sh
+jupyter lab
+```
+
+This will launch a local server and open a new tab in your browser that is JupyterLab:
+
+
+![Browser Tutorial](https://github.com/user-attachments/assets/0226ed66-b8fd-4a08-b697-029985703c3a)
+
+<img alt="jupyter-lab-full" src="https://github.com/user-attachments/assets/e39fd073-be50-425c-9736-b11c335848ee" />
+
+<br>
+
+[Were you prompted for a password?](#jupyterlab-password)
+
+<br>
+
+### 5. Open and run notebook
+
+On the left part of the JupyterLab display, navigate to a Jupyter notebook and open the notebook.
+
+You can run individual cells by using `Shfit+Enter`. Or, run _all_ cells in a notebook by going to _Run > Run All Cells_ from the top menu of the JupyterLab interface (⏩). 
+
+Additional guidance for navigating the JupyterLab interface can be found [here](https://jupyterlab.readthedocs.io/en/4.6.x/user/interface.html#menu-bar). 
+
+
+### JupyterLab Password
+
+You may have been prompted for a password when running `jupyter lab` 
+
+<img width="825" height="395" alt="jupyter-lab-pw" src="https://github.com/user-attachments/assets/544e6221-5c96-47cb-bca5-3870e7cc505e" />
+
+If this is the case (and you don't know the password), you can easily reset the password.
+
+First, return to the terminal where you launched `jupyter lab` and stop the current server by doing `CTRL+C` twice (the second use is just to confirm you want to kill the server).
+
+Then, use this command
+
+```sh
+jupyter server password
+```
+
+This will prompt you to enter a password and then confirm the password. The output will look something like this:
+
+```sh
+(watertap-academy) username$ jupyter server password
+Enter password: 
+Verify password: 
+```
+
+_You do not have to enter a password._ If you hit enter twice (i.e., enter nothing and then confirm that you entered nothing), you will not be prompted for a password again. Otherwise, enter the password of your choice (there are no requirements) keeping in mind you will have to enter this password every time you launch JupyterLab.
