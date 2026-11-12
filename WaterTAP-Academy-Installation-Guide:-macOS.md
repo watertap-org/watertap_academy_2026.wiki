@@ -217,7 +217,7 @@ To reset the notebook to the initial empty state, click "Restart" at the top of 
 <br>
 <br>
 
-_(Did this not work for you? [Try with JupyterLab](#jupyterlab-as-alternative) instead.)_
+_(Did this not work for you? [Try with JupyterLab](#2-configure-jupyterlab-as-alternative) instead.)_
 
 <br>
 
@@ -249,7 +249,7 @@ The WaterTAP GUI is built using the IDAES Flowsheet Processor. Download the .dmg
 
 You can create a GitHub account if you want to interact with issues, pull requests, and discussion boards. Visit the [GitHub Getting Started](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github#signing-up-for-a-new-personal-account) page for instructions on how to create an account.
 
-## JupyterLab as Alternative
+### 2. Configure JupyterLab as Alternative
 
 This section presents an alternative to opening notebooks using VSCode: [JupyterLab](https://jupyterlab.readthedocs.io/en/4.6.x/index.html). JupyterLab is a browser-based IDE that contains a basic set of features for viewing, editing, and running Python code and Jupyter notebooks.
 
