@@ -173,7 +173,7 @@ idaes get-extensions --verbose
 
 At this point, everything that is needed to run WaterTAP Academy materials is installed. In this step, we open a Jupyter notebook and test the installation.
 
-Jupyter notebooks can be opened two ways: (A) directly in VSCode or (B) in a browser with JupyterLab. This section assumes you will be opening the notebooks in VSCode. If you prefer the JupyterLab approach, see [here](#jupyterlab-as-alternative).
+Jupyter notebooks can be opened two ways: (A) directly in VSCode or (B) in a browser with JupyterLab. This section assumes you will be opening the notebooks in VSCode. If you prefer the JupyterLab approach, see [here](#2-configure-jupyterlab-as-alternative).
 
 On the left side of VSCode, open the notebook named `pyomo_watertap_intro_tutorial.ipynb` located in the Week 0 materials folder:
 
@@ -202,8 +202,6 @@ Click this button, select "Python Environments", and then select the `watertap-a
 ### 9. Run the Jupyter notebook
 
 As a way to quickly test if the installation process above was successful, run the `pyomo_watertap_intro_tutorial` notebook. Click the "Run All" button at the top of the notebook:
-
-
 
 <img alt="jupyter-notebook-vscode-kernel-run-all-highlight" src="https://github.com/user-attachments/assets/87242ea3-3b28-449e-aa14-815815bfea52" />
 
@@ -253,11 +251,11 @@ You can create a GitHub account if you want to interact with issues, pull reques
 
 This section presents an alternative to opening notebooks using VSCode: [JupyterLab](https://jupyterlab.readthedocs.io/en/4.6.x/index.html). JupyterLab is a browser-based IDE that contains a basic set of features for viewing, editing, and running Python code and Jupyter notebooks.
 
-### 1. Open a new terminal
+### 2.1. Open a new terminal
 
 Open a new terminal, either with the macOS Terminal app or in [VSCode](#3-open-a-terminal-in-vscode).
 
-### 2. Activate `watertap-academy` Conda environment
+### 2.2. Activate `watertap-academy` Conda environment
 
 This section assumes you have [created](#4-create-the-watertap-academy-conda-environment) the `watertap-academy` Conda environment. In the terminal prompt, activate the Conda environment with
 
@@ -265,7 +263,7 @@ This section assumes you have [created](#4-create-the-watertap-academy-conda-env
 conda activate watertap-academy
 ```
 
-### 3. Register `watertap-academy` environment with Jupyter
+### 2.3. Register `watertap-academy` environment with Jupyter
 
 We need to be sure that JupyterLab can find the Conda environment we want to use
 
@@ -287,14 +285,14 @@ Available kernels:
   watertap-academy    /path/to/Library/Jupyter/kernels/watertap-academy
 ```
 
-### 3. Navigate to `watertap_academy` folder
+### 2.4. Navigate to `watertap_academy` folder
 
 JupyterLab will launch and display files from the current working directory. To be able to access all the WaterTAP Academy material from JupyterLab, navigate to the [directory on your computer](#1-download--create-watertap-academy-directory) where the material is saved.
 
 ```sh
 cd /path/to/watertap_academy
 ```
-### 4. Launch JupyterLab
+### 2.5. Launch JupyterLab
 
 With the environment activated, launch JupyterLab with:
 
@@ -314,7 +312,7 @@ This will launch a local server and open a new tab in your browser that is Jupyt
 
 <br>
 
-### 5. Open and run notebook
+### 2.6. Open and run notebook
 
 On the left part of the JupyterLab display, navigate to a Jupyter notebook and open the notebook.
 
@@ -323,7 +321,7 @@ You can run individual cells by using `⌘+Enter`. Or, run _all_ cells in a note
 Additional guidance for navigating the JupyterLab interface can be found [here](https://jupyterlab.readthedocs.io/en/4.6.x/user/interface.html#menu-bar). 
 
 
-### JupyterLab Password
+## 2.7 Create JupyterLab Password
 
 You may have been prompted for a password when running `jupyter lab` 
 
