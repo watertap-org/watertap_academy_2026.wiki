@@ -4,7 +4,7 @@ This page will contain links to academy resources, updates on the academy sessio
 
 ## WaterTAP Academy Installation
 Follow the installation guide for your operating system to get started with the WaterTAP Academy.
-* [Windows/Linux](https://github.com/watertap-org/watertap_academy_2026/wiki/WaterTAP-Academy-Installation-Guide:-Windows-Linux)
+* [Windows/Linux](https://github.com/watertap-org/watertap_academy_2026/wiki/WaterTAP-Academy-Installation-Guide:-Windows-or-Linux)
 * [MacOS](https://github.com/watertap-org/watertap_academy_2026/wiki/WaterTAP-Academy-Installation-Guide:-macOS)
 
 ## WaterTAP Academy Materials
