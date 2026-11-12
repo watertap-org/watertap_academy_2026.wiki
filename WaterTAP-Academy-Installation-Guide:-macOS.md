@@ -308,7 +308,7 @@ This will launch a local server and open a new tab in your browser that is Jupyt
 
 <br>
 
-[Were you prompted for a password?](#jupyterlab-password)
+[Were you prompted for a password?](#3-jupyterlab-password)
 
 <br>
 
@@ -321,7 +321,7 @@ You can run individual cells by using `⌘+Enter`. Or, run _all_ cells in a note
 Additional guidance for navigating the JupyterLab interface can be found [here](https://jupyterlab.readthedocs.io/en/4.6.x/user/interface.html#menu-bar). 
 
 
-## 2.7 Create JupyterLab Password
+## 3. Create JupyterLab Password
 
 You may have been prompted for a password when running `jupyter lab` 
 
