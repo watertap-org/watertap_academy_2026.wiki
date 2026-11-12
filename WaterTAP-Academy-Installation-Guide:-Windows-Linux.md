@@ -272,14 +272,11 @@ jupyter lab
 
 This will launch a local server and open a new tab in your browser that is JupyterLab:
 
-
-![Browser Tutorial](https://github.com/user-attachments/assets/0226ed66-b8fd-4a08-b697-029985703c3a)
-
 <img alt="jupyter-lab-full" src="https://github.com/user-attachments/assets/e39fd073-be50-425c-9736-b11c335848ee" />
 
 <br>
 
-[Were you prompted for a password?](#jupyterlab-password)
+[Were you prompted for a password?](#3-jupyterlab-password)
 
 <br>
 
@@ -287,12 +284,12 @@ This will launch a local server and open a new tab in your browser that is Jupyt
 
 On the left part of the JupyterLab display, navigate to a Jupyter notebook and open the notebook.
 
-You can run individual cells by using `Shfit+Enter`. Or, run _all_ cells in a notebook by going to _Run > Run All Cells_ from the top menu of the JupyterLab interface (⏩). 
+You can run individual cells by using `Shift+Enter`. Or, run _all_ cells in a notebook by going to _Run > Run All Cells_ from the top menu of the JupyterLab interface (⏩). 
 
 Additional guidance for navigating the JupyterLab interface can be found [here](https://jupyterlab.readthedocs.io/en/4.6.x/user/interface.html#menu-bar). 
 
 
-## 2.7. Create JupyterLab Password
+## 3. Create JupyterLab Password
 
 You may have been prompted for a password when running `jupyter lab` 
 
