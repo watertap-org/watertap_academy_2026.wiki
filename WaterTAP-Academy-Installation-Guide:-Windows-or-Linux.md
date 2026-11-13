@@ -201,7 +201,7 @@ Users can interact with WaterTAP through two interfaces. The primary method is t
 Alternatively, users can access our graphical user interface (GUI), which requires pre-built WaterTAP flowsheets and has less flexibility, but is much easier to use. This GUI is still in the early stages of its development and currently has the following capabilities:
 
 1.  Simulation and/or optimization of flowsheets built in WaterTAP
-2.  Sensitivity analysis for user-defined and ranges
+2.  Sensitivity analysis for user-defined values and ranges
 3.  Scenario analysis to compare results across various operating conditions
 4.  Basic visualization of simulation outputs.
 
