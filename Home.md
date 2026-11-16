@@ -15,4 +15,4 @@ If you only want to download a specific session's content, click the respective 
 
 * [Session 0](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/Session.0.-.Onboarding.zip)
 
-*Questions or comments?* Please send an email to watertap-contact@lbl.gov.
+*Questions or comments?* Please email general inquiries to watertap-contact@lbl.gov and technical support questions to watertap-support@lbl.gov.
