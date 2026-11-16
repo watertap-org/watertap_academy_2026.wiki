@@ -1,6 +1,6 @@
 # Welcome to the WaterTAP Academy 2026 wiki!
 
-This page will contain links to academy resources, updates on the academy sessions, and contact information for the team.
+This page will contain links to technical WaterTAP academy resources including tutorials/notebooks and Python code. Slides, recordings, and other supporting documentation can be found on our Box folder.
 
 ## WaterTAP Academy Installation
 Follow the installation guide for your operating system to get started with the WaterTAP Academy.
@@ -9,7 +9,7 @@ Follow the installation guide for your operating system to get started with the 
 
 ## WaterTAP Academy Materials
 
-Click [here](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip) to download all of the WaterTAP Academy content. This ZIP file will be updated on a weekly basis as new material is added to the repository.
+Click [here](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip) to download all of the technical WaterTAP Academy content. This ZIP file will be updated on a weekly basis as new material is added to the repository.
 
 If you only want to download a specific week's content, click the respective download link below:
 
