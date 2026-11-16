@@ -82,9 +82,9 @@ Download this [ZIP file](https://github.com/watertap-org/watertap_academy_2026/r
 
 We recommend that you extract this ZIP file to a directory that is easily accessible to you. For the purposes of this walkthrough, we'll assume the watertap_academy folder is saved in your local Users folder (e.g., `Users/your_username/watertap_academy`). In addition to the [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip), weekly content will also be shared through email, so utilize either of these resources to keep your local directory up-to-date. 
 
-Right now, this directory will only contain the Session 0 materials:
+Right now, this directory will only contain the Week 0 materials:
 
-![WTA Download](https://github.com/user-attachments/assets/75d22e8f-92bb-41d9-af18-55455772e5bb)
+![WTA Download](https://github.com/user-attachments/assets/04dfd15d-a63f-42b1-a104-d78e49163769)
 
 ### 2. Open the `watertap-academy` folder in VSCode
 
