@@ -13,6 +13,6 @@ Click [here](https://github.com/watertap-org/watertap_academy_2026/releases/down
 
 If you only want to download a specific week's content, click the respective download link below:
 
-* [Week 0](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/Week.0.-.Onboarding.zip)
+* [Session 0](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/Session.0.-.Onboarding.zip)
 
 *Questions or comments?* Please send an email to watertap-contact@lbl.gov.
