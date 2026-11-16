@@ -84,7 +84,9 @@ We recommend that you extract this ZIP file to a directory that is easily access
 
 Right now, this directory will only contain the Week 0 materials:
 
-![WTA Download](https://github.com/user-attachments/assets/5e0a0091-eab0-4abc-bfb7-73fe7824fc02)
+![WTA Download Old](https://github.com/user-attachments/assets/5e0a0091-eab0-4abc-bfb7-73fe7824fc02)
+
+![WTA Download](https://github.com/user-attachments/assets/75d22e8f-92bb-41d9-af18-55455772e5bb)
 
 ### 2. Open the `watertap-academy` folder in VSCode
 
