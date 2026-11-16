@@ -1,6 +1,6 @@
 # Welcome to the WaterTAP Academy 2026 wiki!
 
-This page will contain links to technical WaterTAP academy resources including tutorials/notebooks and Python code. Slides, recordings, and other supporting documentation can be found on our Box folder.
+This page will contain links to technical WaterTAP academy resources, including tutorials/notebooks and Python code. Slides, recordings, and other supporting documentation can be found on our Box folder.
 
 ## WaterTAP Academy Installation
 Follow the installation guide for your operating system to get started with the WaterTAP Academy.
