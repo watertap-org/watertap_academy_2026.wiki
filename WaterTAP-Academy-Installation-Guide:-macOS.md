@@ -137,7 +137,7 @@ Open the `watertap_academy` folder in VSCode either by going to _File > Open Fol
 
 Open a new terminal window in VSCode by going to _Terminal > New Terminal_ from the top menu
 
-![VSCode New Terminal Mac](https://github.com/user-attachments/assets/73482f91-122b-4fc5-b259-544bff7f7114)
+![VSCode New Terminal Mac](https://github.com/user-attachments/assets/f40fba96-b13f-44f1-ba76-5df0a7b23a9c)
 
 The new terminal should open at the bottom of the VSCode screen.
 
