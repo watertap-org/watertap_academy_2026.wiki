@@ -18,7 +18,7 @@ Likewise, this installation guide will be broken down into the following parts:
 
 - **[Part 5: Optional Steps](#part-5-optional-steps)**
 
-Alternatively, Binder [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/watertap-org/watertap_academy_2026/main) can be used to access WaterTAP Academy materials through a web browser without having to install anything. Binder is an online service providing a short-lived temporary sandbox environment on public cloud resources where Jupyter notebooks can be run, free of charge, without having to install any software locally. Although changes made to Binder files cannot be saved locally, it can be a good **temporary** solution if you are having trouble getting through these installation instructions and/or running the Jupyter notebooks yourself.
+Alternatively, Binder [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/watertap-org/watertap_academy_2026/main) can be used to access WaterTAP Academy tutorials through a web browser without having to install anything. Binder is an online service providing a short-lived temporary sandbox environment on public cloud resources where Jupyter notebooks can be run, free of charge, without having to install any software locally. Although changes made to Binder files cannot be saved locally, it can be a good **temporary** solution if you are having trouble getting through these installation instructions and/or running the Jupyter notebooks yourself.
 
 ## Part 1: Installing Miniforge
 
