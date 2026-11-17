@@ -176,9 +176,7 @@ With the notebook open in VSCode, navigate to the button labeled "Select Kernel"
 ![VSCode Kernel](https://github.com/user-attachments/assets/b55f2283-e8d4-43c4-8d31-5bdc8e25fe38)
 
 > [!NOTE]  
-> You should only have to select the kernel for a notebook the _first_ time you open the notebook. If the `watertap-academy` kernel does not show up, see [Optional Step 2.3](#register-watertap-academy-environment-with-jupyter) [Optional Step 2.3](#2.3-register-watertap-academy-environment-with-jupyter)
-
-[Optional Step 2.3](#2-3-register-watertap-academy-environment-with-jupyter)
+> You should only have to select the kernel for a notebook the _first_ time you open the notebook. If the `watertap-academy` kernel does not show up, see [Optional Step 2.3](#23-register-watertap-academy-environment-with-jupyter)
 
 ### 9. Run the Jupyter notebook
 
