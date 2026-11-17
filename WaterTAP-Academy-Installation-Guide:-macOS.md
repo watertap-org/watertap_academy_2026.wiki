@@ -121,7 +121,7 @@ Open the `watertap_academy` folder in VSCode either by going to _File > Open Fol
 
 Open a new terminal window in VSCode by going to _Terminal > New Terminal_ from the top menu
 
-<img alt="open-new-terminal-vscode" src="https://github.com/user-attachments/assets/73482f91-122b-4fc5-b259-544bff7f7114" />
+![VSCode New Terminal Mac](https://github.com/user-attachments/assets/73482f91-122b-4fc5-b259-544bff7f7114)
 
 The new terminal should open at the bottom of the VSCode screen.
 
@@ -147,7 +147,7 @@ conda activate watertap-academy
 
 After executing this command, the name of the active environment should be shown at the bottom left before the prompt `(watertap-academy)`:
 
-<img width="629" height="32" alt="conda-activate-watertap-academy-highlight" src="https://github.com/user-attachments/assets/efc829a8-f218-49e8-94ce-177d334c7bba" />
+![Active Env Mac](https://github.com/user-attachments/assets/efc829a8-f218-49e8-94ce-177d334c7bba)
 
 <br>
 <br>
@@ -175,7 +175,7 @@ Jupyter notebooks can be opened two ways: (A) directly in VSCode or (B) in a bro
 
 On the left side of VSCode, open the notebook named `pyomo_watertap_intro_tutorial.ipynb` located in the Week 0 materials folder:
 
-<img alt="open-notebook-vscode" src="https://github.com/user-attachments/assets/f2976c7e-cc0b-410f-8696-adf2ec926529" />
+![Open Notebook VSCode Mac](https://github.com/user-attachments/assets/f2976c7e-cc0b-410f-8696-adf2ec926529)
 
 ### 8. Select Kernel for notebook
 
@@ -183,11 +183,11 @@ Before running the notebook, we need to tell Python what environment to use to r
 
 With the notebook open in VSCode, navigate to the button labeled "Select Kernel" in the upper right:
 
-<img alt="jupyter-notebook-vscode-select-kernel-highlight" src="https://github.com/user-attachments/assets/27b2ccbc-c1b2-440b-b46f-57d2a6caa4b2" />
+![Select Kernel VSCode Mac](https://github.com/user-attachments/assets/27b2ccbc-c1b2-440b-b46f-57d2a6caa4b2)
 
 Click this button, select "Python Environments", and then select the `watertap-academy` environment for the notebook kernel.
 
-<img alt="select-kernel-vscode-highlight" src="https://github.com/user-attachments/assets/49b6503f-6ccf-4931-940f-3a0edb216322" />
+![Select Kernel VSCode Mac2](https://github.com/user-attachments/assets/49b6503f-6ccf-4931-940f-3a0edb216322)
 
 <br>
 <br>
@@ -201,12 +201,11 @@ Click this button, select "Python Environments", and then select the `watertap-a
 
 As a way to quickly test if the installation process above was successful, run the `pyomo_watertap_intro_tutorial` notebook. Click the "Run All" button at the top of the notebook:
 
-<img alt="jupyter-notebook-vscode-kernel-run-all-highlight" src="https://github.com/user-attachments/assets/87242ea3-3b28-449e-aa14-815815bfea52" />
+![Run All VSCode Mac](https://github.com/user-attachments/assets/87242ea3-3b28-449e-aa14-815815bfea52)
 
 The notebook should take a minute to finish running. If there are errors, error messages (typically in red color) will be shown. If there are no errors, outputs will populate below each cell. Scroll to the bottom of the notebook, and the last cell should have this output:
 
-
-<img alt="jupyter-notebook-vscode-end-restart-highlight" src="https://github.com/user-attachments/assets/2195f5d7-3fa3-4e6a-9415-1d8f03074171" />
+![End Notebook VSCode Mac](https://github.com/user-attachments/assets/2195f5d7-3fa3-4e6a-9415-1d8f03074171)
 
 To reset the notebook to the initial empty state, click "Restart" at the top of the notebook.
 
@@ -232,11 +231,11 @@ Alternatively, users can access our graphical user interface (GUI), which requir
 
 The WaterTAP GUI is built using the IDAES Flowsheet Processor. Download the .dmg installer for macOS [here](https://prommis.github.io/idaes-flowsheet-processor-ui/docs/Download/watertap).
 
-<img alt="gui-download-page-highlight" src="https://github.com/user-attachments/assets/9f827c23-5d97-44ab-aeaa-110e242ec885" />
+![Download GUI Mac](https://github.com/user-attachments/assets/9f827c23-5d97-44ab-aeaa-110e242ec885)
 
 ### 2. Click and Drag the WaterTAP GUI to Applications
 
-<img width="537" height="378" alt="click-and-drag-gui" src="https://github.com/user-attachments/assets/9a8e3200-1894-4f9d-aa68-c625ad2ed2df" />
+![Click-And-Drage GUI Mac](https://github.com/user-attachments/assets/9a8e3200-1894-4f9d-aa68-c625ad2ed2df)
 
 
 ## Part 5: Optional Steps
@@ -301,8 +300,7 @@ jupyter lab
 This will launch a local server and open a new tab in your browser that is JupyterLab:
 
 
-
-<img alt="jupyter-lab-full" src="https://github.com/user-attachments/assets/e39fd073-be50-425c-9736-b11c335848ee" />
+![JupyterLab Mac](https://github.com/user-attachments/assets/e39fd073-be50-425c-9736-b11c335848ee)
 
 <br>
 
@@ -323,7 +321,7 @@ Additional guidance for navigating the JupyterLab interface can be found [here](
 
 You may have been prompted for a password when running `jupyter lab` 
 
-<img width="825" height="395" alt="jupyter-lab-pw" src="https://github.com/user-attachments/assets/544e6221-5c96-47cb-bca5-3870e7cc505e" />
+![JupyterLab PW Mac](https://github.com/user-attachments/assets/544e6221-5c96-47cb-bca5-3870e7cc505e)
 
 If this is the case (and you don't know the password), you can easily reset the password.
 
