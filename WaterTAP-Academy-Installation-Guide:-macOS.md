@@ -80,7 +80,7 @@ Click the icon with four squares <img width="55" height="50" alt="Screenshot 202
 
 ![VSCode Extensions](https://github.com/user-attachments/assets/1f0d1ea8-3cfa-4856-974a-d9b5cffffb16)
 
-VSCode extensions are add-ons that allow users to customize their workflow by integrating additional capabilities. Follow the instructions [here](https://code.visualstudio.com/docs/getstarted/extensions) to find and install the Python and Jupyter extensions. To be sure you install the right extensions, paste the following Extension IDs into the search bar: `ms-python.python` and `ms-toolsai.jupyter`.
+VSCode extensions are add-ons that allow users to customize their workflow by integrating additional capabilities. Follow the instructions [here](https://code.visualstudio.com/docs/getstarted/extensions) to find and install the Python and Jupyter extensions. To be sure you install the right extensions, copy/paste the following Extension IDs into the search bar: `ms-python.python` and `ms-toolsai.jupyter`.
 
 ![Python Extension badge](https://github.com/user-attachments/assets/193979fc-90d8-44d8-8120-903d66d07313)
 ![Jupyter Extension badge](https://github.com/user-attachments/assets/c19cbeb9-421b-4c16-9206-02e9366d83cb)
