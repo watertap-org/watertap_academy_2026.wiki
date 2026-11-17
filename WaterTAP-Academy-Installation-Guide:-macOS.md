@@ -193,7 +193,7 @@ Click this button, select "Python Environments", and then select the `watertap-a
 <br>
 
 > [!NOTE]  
-> You should only have to select the kernel for a notebook the _first_ time you open the notebook. 
+> You should only have to select the kernel for a notebook the _first_ time you open the notebook. If the `watertap-academy` kernel does not show up, see [Optional Step 2.3](#23-register-watertap-academy-environment-with-jupyter)
 
 <br>
 
