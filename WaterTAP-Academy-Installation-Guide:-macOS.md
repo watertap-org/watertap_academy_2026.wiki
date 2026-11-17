@@ -36,7 +36,9 @@ Miniforge is a tool for managing Python packages and environments. Download the 
 
 ### 2. Run Miniforge Install Script
 
-To install Miniforge, you will need to run the install script downloaded in Step 1. By default, the file is saved to your Downloads folder. Open a Terminal and run the installer with `bash` followed by the path to the file downloaded in Step 1, e.g.:
+To install Miniforge, you will need to run the install script downloaded in Step 1. By default, the file is saved to your Downloads folder.
+
+Open a new terminal with the Terminal app and run the installer with `bash` followed by the path to the file downloaded in Step 1:
 
 ```sh
 bash path/to/Downloads/Miniforge3-Darwin-arm64.sh
