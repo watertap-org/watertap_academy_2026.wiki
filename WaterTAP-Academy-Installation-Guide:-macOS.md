@@ -191,7 +191,8 @@ Jupyter notebooks can be opened two ways: (A) directly in VSCode or (B) in a bro
 
 On the left side of VSCode, open the notebook named `pyomo_watertap_intro_tutorial.ipynb` located in the Session 0 materials folder:
 
-![Open Notebook VSCode Mac](https://github.com/user-attachments/assets/f2976c7e-cc0b-410f-8696-adf2ec926529)
+![Open Notebook VSCode Mac](https://github.com/user-attachments/assets/73912d4d-d9cf-4089-ab12-a23ffbfadda6)
+
 
 ### 8. Select Kernel for notebook
 
