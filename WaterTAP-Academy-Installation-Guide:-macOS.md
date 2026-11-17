@@ -54,6 +54,18 @@ Finally, you will need to restart Terminal for these changes to take effect:
 
 ![Install Miniforge End](https://github.com/user-attachments/assets/087b7bf3-5282-4f69-89dc-9851395127cc)
 
+To check if the installation was successful, start a new terminal. The prompt in the new terminal should start with `(base)`. Then run:
+
+```sh
+which python conda
+```
+
+The output should be something like:
+
+```sh
+/Users/username/miniforge3/bin/python
+/Users/username/miniforge3/bin/conda
+```
 
 ## Part 2: Installing VSCode
 
