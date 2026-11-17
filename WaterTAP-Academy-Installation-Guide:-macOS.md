@@ -95,6 +95,7 @@ Click the icon with four squares <img width="55" height="50" alt="Screenshot 202
 
 ![VSCode Extensions](https://github.com/user-attachments/assets/1f0d1ea8-3cfa-4856-974a-d9b5cffffb16)
 
+
 VSCode extensions are add-ons that allow users to customize their workflow by integrating additional capabilities. Follow the instructions [here](https://code.visualstudio.com/docs/getstarted/extensions) to find and install the Python and Jupyter extensions. To be sure you install the right extensions, copy/paste the following Extension IDs into the search bar: `ms-python.python` and `ms-toolsai.jupyter`.
 
 ![Python Extension badge](https://github.com/user-attachments/assets/193979fc-90d8-44d8-8120-903d66d07313)
@@ -116,11 +117,11 @@ VSCode extensions are add-ons that allow users to customize their workflow by in
 
 Download this [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip) (named `watertap_academy`) that contains all of the Academy tutorials (.ipynb) and Python (.py) files. This link will be updated weekly as new materials are released for the Academy. 
 
-We recommend that you extract this ZIP file to a directory that is easily accessible to you. For the purposes of this walkthrough, we'll assume the watertap_academy folder is saved in your local Documents folder (e.g., `your_username/Documents/watertap_academy`). In addition to the [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip), weekly content will also be shared through email, and on the [Wiki Page](https://github.com/watertap-org/watertap_academy_2026/wiki), so utilize either of these resources to keep your local directory up-to-date. 
+We recommend that you extract this ZIP file to a directory that is easily accessible to you. For the purposes of this walkthrough, we'll assume the `watertap_academy` folder is saved in your local Documents folder (e.g., `your_username/Documents/watertap_academy`). In addition to the [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip), weekly content will also be shared through email, and on the [Wiki Page](https://github.com/watertap-org/watertap_academy_2026/wiki), so utilize either of these resources to keep your local directory up-to-date. 
 
 Right now, this directory will only contain the Session 0 materials: 
 
-![Week0 Mac](https://github.com/user-attachments/assets/c069f75e-4e58-4f28-8218-3e2f1ae54482)
+![Session0 Mac](https://github.com/user-attachments/assets/8ea6d555-3f22-4f8b-8492-de79ce475884)
 
 ### 2. Open the `watertap_academy` folder in VSCode
 
