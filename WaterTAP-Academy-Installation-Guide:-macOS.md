@@ -105,7 +105,7 @@ We recommend that you extract this ZIP file to a directory that is easily access
 
 Right now, this directory will only contain the Week 0 materials: 
 
-<img width="712" height="435" alt="finder-folder-view" src="https://github.com/user-attachments/assets/c069f75e-4e58-4f28-8218-3e2f1ae54482" />
+![Week0 Mac](https://github.com/user-attachments/assets/c069f75e-4e58-4f28-8218-3e2f1ae54482)
 
 ### 2. Open the `watertap_academy` folder in VSCode
 
@@ -114,7 +114,7 @@ Open VSCode if it isn't already open.
 Open the `watertap_academy` folder in VSCode either by going to _File > Open Folder_ from the top toolbar or by navigating to the Activity Bar on the right and clicking this icon
 <img width="44" height="40" alt="Screenshot 2026-11-09 at 1 43 21 PM" src="https://github.com/user-attachments/assets/026675c6-5b7f-4697-a820-837240dcad4d" />
 
-<img width="349" height="310" alt="open-new-folder-vscode" src="https://github.com/user-attachments/assets/a040529a-ee70-4377-b165-f91a5eabfe0d" />
+![VSCode Open Folder Mac](https://github.com/user-attachments/assets/a040529a-ee70-4377-b165-f91a5eabfe0d)
 
 
 ### 3. Open a terminal in VSCode
