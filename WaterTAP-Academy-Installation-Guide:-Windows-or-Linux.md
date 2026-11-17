@@ -23,7 +23,7 @@ Alternatively, Binder [![Binder](https://mybinder.org/badge_logo.svg)](https://m
 ## Part 1: Installing Miniforge
 
 > [!WARNING]  
-> If you already have an Anaconda distribution of Python installed, SKIP to [Part 2](#part-2-installing-vscode).
+> If you already have an Anaconda distribution of Python installed (such as Miniconda or Anaconda), SKIP to [Part 2](#part-2-installing-vscode).
 
 ### 1. Download Miniforge
 
