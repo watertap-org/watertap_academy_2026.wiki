@@ -89,8 +89,8 @@ VSCode extensions are add-ons that allow users to customize their workflow by in
 
 > [!NOTE]  
 > You may be prompted to install command line developer tools for the Python extension. _This is not necessary_.
->
-> <img alt="instal-cl-dev-tools" src="https://github.com/user-attachments/assets/25df02c2-067d-4ccf-be8b-47011ecda0e0" />
+> 
+> ![dev tools prompt](https://github.com/user-attachments/assets/25df02c2-067d-4ccf-be8b-47011ecda0e0)
 > 
 
 <br>
