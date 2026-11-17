@@ -57,14 +57,15 @@ Finally, you will need to restart Terminal for these changes to take effect:
 To check if the installation was successful, start a new terminal. The prompt in the new terminal should start with `(base)`. Then run:
 
 ```sh
-which python conda
+which python
+conda --version
 ```
 
 The output should be something like:
 
 ```sh
 /Users/username/miniforge3/bin/python
-/Users/username/miniforge3/bin/conda
+conda 25.x.x
 ```
 
 ## Part 2: Installing VSCode
