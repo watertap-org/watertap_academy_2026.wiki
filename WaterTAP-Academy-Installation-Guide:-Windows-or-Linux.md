@@ -29,11 +29,6 @@ Alternatively, Binder [![Binder](https://mybinder.org/badge_logo.svg)](https://m
 
 Miniforge is a tool for managing Python packages and environments. Download Miniforge for your system from this [website](https://conda-forge.org/download/). The "latest" version is recommended.
 
-> [!NOTE]  
-> Take note of where Miniforge is being installed. For most users, it will default to a folder named miniforge3
-> within the C:\Users\YourUsername directory. **If it defaults to C:\Users\YourUsername\AppData\Local,
-> move the installation inside of C:\Users\YourUsername to avoid potential issues with the file path length.**
-
 ![Miniforge Download](https://github.com/user-attachments/assets/83b467f9-c2d6-499f-97ce-1cf00e31d32e)
 
 **For Windows Users:** Run the downloaded installer to start the guided installation process. When prompted to choose options, it is OK to use the default (i.e. already selected) value(s).
@@ -41,7 +36,9 @@ Miniforge is a tool for managing Python packages and environments. Download Mini
 **For Linux Users:** Run the install steps outlined in the [Miniforge Readme](https://github.com/conda-forge/miniforge#unix-like-platforms-macos-linux--wsl).
 
 > [!NOTE]  
-> Be sure to install for "Just Me (recommended)" as opposed to "All Users (requires admin privileges)".
+> Take note of where Miniforge is being installed. For most users, it will default to a folder named miniforge3
+> within the C:\Users\YourUsername directory. **If it defaults to C:\Users\YourUsername\AppData\Local,
+> move the installation inside of C:\Users\YourUsername to avoid potential issues with the file path length.**
   
 ![Miniforge Install](https://github.com/user-attachments/assets/f021af65-4cc0-429f-a8a7-b05987dbaca6)
 
