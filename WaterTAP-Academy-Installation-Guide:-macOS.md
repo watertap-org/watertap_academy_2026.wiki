@@ -118,7 +118,7 @@ Download this [ZIP file](https://github.com/watertap-org/watertap_academy_2026/r
 
 We recommend that you extract this ZIP file to a directory that is easily accessible to you. For the purposes of this walkthrough, we'll assume the watertap_academy folder is saved in your local Documents folder (e.g., `your_username/Documents/watertap_academy`). In addition to the [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip), weekly content will also be shared through email, and on the [Wiki Page](https://github.com/watertap-org/watertap_academy_2026/wiki), so utilize either of these resources to keep your local directory up-to-date. 
 
-Right now, this directory will only contain the Week 0 materials: 
+Right now, this directory will only contain the Session 0 materials: 
 
 ![Week0 Mac](https://github.com/user-attachments/assets/c069f75e-4e58-4f28-8218-3e2f1ae54482)
 
