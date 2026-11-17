@@ -189,7 +189,7 @@ At this point, everything that is needed to run WaterTAP Academy materials is in
 
 Jupyter notebooks can be opened two ways: (A) directly in VSCode or (B) in a browser with JupyterLab. This section assumes you will be opening the notebooks in VSCode. If you prefer the JupyterLab approach, see [here](#2-configure-jupyterlab-as-alternative).
 
-On the left side of VSCode, open the notebook named `pyomo_watertap_intro_tutorial.ipynb` located in the Week 0 materials folder:
+On the left side of VSCode, open the notebook named `pyomo_watertap_intro_tutorial.ipynb` located in the Session 0 materials folder:
 
 ![Open Notebook VSCode Mac](https://github.com/user-attachments/assets/f2976c7e-cc0b-410f-8696-adf2ec926529)
 
