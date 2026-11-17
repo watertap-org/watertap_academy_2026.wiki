@@ -101,7 +101,7 @@ VSCode extensions are add-ons that allow users to customize their workflow by in
 
 Download this [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip) (named `watertap_academy`) that contains all of the Academy tutorials (.ipynb) and Python (.py) files. This link will be updated weekly as new materials are released for the Academy. 
 
-We recommend that you extract this ZIP file to a directory that is easily accessible to you. For the purposes of this walkthrough, we'll assume the watertap_academy folder is saved in your local Documents folder (e.g., `your_username/Documents/watertap_academy`). In addition to the [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip), weekly content will also be shared through email, so utilize either of these resources to keep your local directory up-to-date. 
+We recommend that you extract this ZIP file to a directory that is easily accessible to you. For the purposes of this walkthrough, we'll assume the watertap_academy folder is saved in your local Documents folder (e.g., `your_username/Documents/watertap_academy`). In addition to the [ZIP file](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/watertap_academy.zip), weekly content will also be shared through email, and on the [Wiki Page](https://github.com/watertap-org/watertap_academy_2026/wiki), so utilize either of these resources to keep your local directory up-to-date. 
 
 Right now, this directory will only contain the Week 0 materials: 
 
