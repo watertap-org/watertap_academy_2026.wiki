@@ -42,6 +42,12 @@ Miniforge is a tool for managing Python packages and environments. Download Mini
   
 ![Miniforge Install](https://github.com/user-attachments/assets/f021af65-4cc0-429f-a8a7-b05987dbaca6)
 
+### 2. Open Miniforge Terminal Prompt
+
+To ensure VSCode can find this Miniforge installation, type in "Miniforge" to your computer's search feature, and open the terminal prompt. Then type `conda init --all` and hit Enter.
+
+![Miniforge](https://github.com/user-attachments/assets/2672f854-cb62-40a2-82f9-5a70e3b7040c)
+
 ## Part 2: Installing VSCode
 
 VSCode is the free Microsoft integrated development environment (IDE) we will be using for the WaterTAP Academy. For an introductory tutorial on VSCode, visit their official [Getting Started](https://code.visualstudio.com/docs/getstarted/overview) page.
@@ -96,11 +102,6 @@ Open a Miniforge terminal window in VSCode by clicking the dropdown arrow in the
 <img width="617" height="542" alt="image" src="https://github.com/user-attachments/assets/708a1889-90fd-4183-a9d6-fee2b97741a9" />
 
 The new terminal should open at the bottom of the VSCode screen.
-
-> [!NOTE]  
-> If you do not see Miniforge in the terminal list, go to the search bar on your machine, type in "Miniforge", and open the terminal prompt. Then type `conda init --all` and hit Enter. Afterwards, close and re-open VSCode to see if a Miniforge terminal appears.
-
-![Miniforge](https://github.com/user-attachments/assets/2672f854-cb62-40a2-82f9-5a70e3b7040c)
 
 > [!NOTE]  
 > If you are using Anaconda or Miniconda instead of Miniforge and do not see it in the terminal list, go to the search bar on your machine, type in "Anaconda" or "Miniconda", and open the terminal prompt. Then type `conda init --all` and hit Enter. Afterwards, close and re-open VSCode to see if an Anaconda or Miniconda terminal appears.
