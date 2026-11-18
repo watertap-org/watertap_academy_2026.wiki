@@ -42,9 +42,9 @@ Miniforge is a tool for managing Python packages and environments. Download Mini
   
 ![Miniforge Install](https://github.com/user-attachments/assets/f021af65-4cc0-429f-a8a7-b05987dbaca6)
 
-### 2. Open Miniforge Terminal Prompt
+### 2. Open Miniforge Prompt
 
-To ensure VSCode can find this Miniforge installation, type in "Miniforge" to your computer's search feature, and open the terminal prompt. Then type `conda init --all` and hit Enter.
+To ensure VSCode can find this Miniforge installation, type in "Miniforge Prompt" to your computer's search feature, and open the terminal. Then type `conda init --all` and hit Enter. Now you can close out of this page.
 
 ![Miniforge](https://github.com/user-attachments/assets/2672f854-cb62-40a2-82f9-5a70e3b7040c)
 
