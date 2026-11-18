@@ -23,7 +23,7 @@ Alternatively, Binder [![Binder](https://mybinder.org/badge_logo.svg)](https://m
 ## Part 1: Installing Miniforge
 
 > [!WARNING]  
-> If you already have an Anaconda distribution of Python installed (such as Miniconda or Anaconda), SKIP to [Part 2](#part-2-installing-vscode).
+> If you already have an Anaconda distribution of Python installed (such as Miniconda or Anaconda), you should not download Miniforge as this may introduce conflicts. [Part 2](#part-2-installing-vscode).
 
 ### 1. Download Miniforge
 
@@ -47,6 +47,9 @@ Miniforge is a tool for managing Python packages and environments. Download Mini
 To ensure VSCode can find this Miniforge installation, type in "Miniforge Prompt" to your computer's search feature, and open the terminal. Then type `conda init --all` and hit Enter. Now you can close out of this page.
 
 ![Miniforge](https://github.com/user-attachments/assets/2672f854-cb62-40a2-82f9-5a70e3b7040c)
+
+> [!NOTE]  
+> If you are using Anaconda or Miniconda instead of Miniforge and do not see it in the terminal list, go to the search bar on your machine, type in "Anaconda" or "Miniconda", and open the terminal prompt. Then type `conda init --all` and hit Enter. Afterwards, close and re-open VSCode to see if an Anaconda or Miniconda terminal appears.
 
 ## Part 2: Installing VSCode
 
@@ -102,9 +105,6 @@ Open a Miniforge terminal window in VSCode by clicking the dropdown arrow in the
 <img width="617" height="542" alt="image" src="https://github.com/user-attachments/assets/708a1889-90fd-4183-a9d6-fee2b97741a9" />
 
 The new terminal should open at the bottom of the VSCode screen.
-
-> [!NOTE]  
-> If you are using Anaconda or Miniconda instead of Miniforge and do not see it in the terminal list, go to the search bar on your machine, type in "Anaconda" or "Miniconda", and open the terminal prompt. Then type `conda init --all` and hit Enter. Afterwards, close and re-open VSCode to see if an Anaconda or Miniconda terminal appears.
 
 > [!NOTE]  
 > If you encounter a "the term conda is not recognized" error, go to the search bar on your machine, type in "Miniforge", and open the terminal prompt. Then type `conda init --all` and hit Enter. Afterwards, close and re-open VSCode. If this does not resolve the issue, open VSCode, press **Ctrl + Shift + P**, type **"Preferences: Open Settings (JSON)"** or **"Preferences: Open User Settings (JSON)"** into the command palette at the top of the screen, and then insert the following into the dictionary. The following code assumes Miniforge is installed under your %USERPROFILE% (C:\Users\YourUsername). If you're using Anaconda or Miniconda instead of Miniforge, simply replace all instances of Miniforge below with the respective name.
