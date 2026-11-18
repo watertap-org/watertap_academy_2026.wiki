@@ -101,7 +101,7 @@ The new terminal should open at the bottom of the VSCode screen.
 > If you do not see Miniforge in the terminal list, click "Python Environments" or "Select Another Kernel" followed by "Python Environments" and then select the option `watertap-academy (Python 3.12.16)`. 
 
 > [!NOTE]  
-> If you are using Anaconda or Miniconda instead of Miniforge, go to the search bar on your machine, type in "Anaconda" or "Miniconda", and open the terminal prompt. Then type `conda init --all` and hit Enter. Afterwards, close and re-open VSCode to see if an Anaconda or Miniconda environment appears.
+> If you are using Anaconda or Miniconda instead of Miniforge and do not see it in the terminal list, go to the search bar on your machine, type in "Anaconda" or "Miniconda", and open the terminal prompt. Then type `conda init --all` and hit Enter. Afterwards, close and re-open VSCode to see if an Anaconda or Miniconda environment appears.
 
 > [!NOTE]  
 > If you encounter a "the term conda is not recognized" error, go to the search bar on your machine, type in "Miniforge", and open the terminal prompt. Then type `conda init --all` and hit Enter. Afterwards, close and re-open VSCode to see if an Anaconda or Miniconda environment appears. If this does not resolve the issue, open VSCode, press **Ctrl + Shift + P**, type **"Preferences: Open Settings (JSON)"** or **"Preferences: Open User Settings (JSON)"** into the command palette at the top of the screen, and then insert the following into the dictionary. The following code assumes Miniforge is installed under your %USERPROFILE% (C:\Users\YourUsername).
