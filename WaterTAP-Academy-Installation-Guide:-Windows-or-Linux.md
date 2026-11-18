@@ -49,7 +49,7 @@ To ensure VSCode can find this Miniforge installation, type in "Miniforge Prompt
 ![Miniforge](https://github.com/user-attachments/assets/2672f854-cb62-40a2-82f9-5a70e3b7040c)
 
 > [!NOTE]  
-> If you are using Anaconda or Miniconda instead of Miniforge and do not see it in the terminal list, go to the search bar on your machine, type in "Anaconda" or "Miniconda", and open the terminal prompt. Then type `conda init --all` and hit Enter. Afterwards, close and re-open VSCode to see if an Anaconda or Miniconda terminal appears.
+> If you are using Anaconda or Miniconda instead of Miniforge, type in "Anaconda" or "Miniconda" instead, and open the terminal.  Then type `conda init --all`, hit Enter, and close out of this page.
 
 ## Part 2: Installing VSCode
 
