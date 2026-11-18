@@ -147,6 +147,28 @@ After executing this command, the name of the active environment should be shown
 > [!NOTE]
 > The environment will need to be activated every time you want to run WaterTAP materials
 
+### 6. Register the `watertap-academy` environment with Jupyter
+
+We need to be sure that Jupyter notebooks can find the Conda environment we want to use
+
+```sh
+python -m ipykernel install --user --name watertap-academy
+```
+
+You can verify that this was done correctly with:
+
+```sh
+jupyter kernelspec list
+```
+
+Which should show the default `python3` kernel and the `watertap-academy` kernel
+
+```sh
+Available kernels:
+  python3             /path/to/anaconda3/envs/watertap-academy/share/jupyter/kernels/python3
+  watertap-academy    /path/to/Library/Jupyter/kernels/watertap-academy
+```
+
 ### 6. Install the IDAES solvers
 
 To solve WaterTAP flowsheets, a solver must be installed. WaterTAP uses the IDAES distribution of IPOPT as the default solver. 
@@ -233,36 +255,14 @@ This section assumes you have [created](#4-create-the-watertap-academy-conda-env
 conda activate watertap-academy
 ```
 
-### 2.3. Register `watertap-academy` environment with Jupyter
-
-We need to be sure that JupyterLab can find the Conda environment we want to use
-
-```sh
-python -m ipykernel install --user --name watertap-academy
-```
-
-You can verify that this was done correctly with:
-
-```sh
-jupyter kernelspec list
-```
-
-Which should show the default `python3` kernel and the `watertap-academy` kernel
-
-```sh
-Available kernels:
-  python3             /path/to/anaconda3/envs/watertap-academy/share/jupyter/kernels/python3
-  watertap-academy    /path/to/Library/Jupyter/kernels/watertap-academy
-```
-
-### 2.4. Navigate to `watertap_academy` folder
+### 2.3. Navigate to `watertap_academy` folder
 
 JupyterLab will launch and display files from the current working directory. To be able to access all the WaterTAP Academy material from JupyterLab, navigate to the [directory on your computer](#1-download--create-watertap-academy-directory) where the material is saved.
 
 ```sh
 cd /path/to/watertap_academy
 ```
-### 2.5. Launch JupyterLab
+### 2.4. Launch JupyterLab
 
 With the environment activated, launch JupyterLab with:
 
@@ -280,7 +280,7 @@ This will launch a local server and open a new tab in your browser that is Jupyt
 
 <br>
 
-### 2.6. Open and run notebook
+### 2.5. Open and run notebook
 
 On the left part of the JupyterLab display, navigate to a Jupyter notebook and open the notebook.
 
