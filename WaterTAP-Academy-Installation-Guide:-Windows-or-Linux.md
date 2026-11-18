@@ -107,7 +107,7 @@ Open a Miniforge terminal window in VSCode by clicking the dropdown arrow in the
 The new terminal should open at the bottom of the VSCode screen.
 
 > [!NOTE]  
-> If you encounter a "the term conda is not recognized" error or Miniforge is not appearing in your terminal list,  open VSCode, press **Ctrl + Shift + P**, type **"Preferences: Open Settings (JSON)"** or **"Preferences: Open User Settings (JSON)"** into the command palette at the top of the screen, and then insert the following into the dictionary. The following code assumes Miniforge is installed under your %USERPROFILE% (C:\Users\YourUsername). If you're using Anaconda or Miniconda instead of Miniforge, simply replace all instances of Miniforge below with the respective name. Then close and re-open VSCode.
+> If you encounter a "the term conda is not recognized" error or Miniforge is not appearing in your terminal list in this step or the following step,  open VSCode, press **Ctrl + Shift + P**, type **"Preferences: Open Settings (JSON)"** or **"Preferences: Open User Settings (JSON)"** into the command palette at the top of the screen, and then insert the following into the dictionary. The following code assumes Miniforge is installed under your %USERPROFILE% (C:\Users\YourUsername). If you're using Anaconda or Miniconda instead of Miniforge, simply replace all instances of Miniforge below with the respective name. Then close and re-open VSCode.
 
 > ```json
 > {
