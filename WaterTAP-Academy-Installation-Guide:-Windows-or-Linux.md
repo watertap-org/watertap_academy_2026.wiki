@@ -169,7 +169,7 @@ Available kernels:
   watertap-academy    /path/to/Library/Jupyter/kernels/watertap-academy
 ```
 
-### 6. Install the IDAES solvers
+### 7. Install the IDAES solvers
 
 To solve WaterTAP flowsheets, a solver must be installed. WaterTAP uses the IDAES distribution of IPOPT as the default solver. 
 
@@ -179,7 +179,7 @@ Run the following command to install the IDAES solvers:
 idaes get-extensions --verbose
 ```
 
-### 7. Open a Jupyter notebook
+### 8. Open a Jupyter notebook
 
 At this point, everything that is needed to run WaterTAP Academy materials is installed. In this step, we open a Jupyter notebook and test the installation.
 
@@ -189,7 +189,7 @@ On the left side of VSCode, open the notebook named `pyomo_watertap_intro_tutori
 
 ![Jupyter VSCode](https://github.com/user-attachments/assets/2affbdde-585f-446c-b456-381965cf5170)
 
-### 8. Select Kernel for notebook
+### 9. Select Kernel for notebook
 
 Before running the notebook, we need to tell Python what environment to use to run the notebook so it can locate the correct packages. This is the Conda environment called `watertap-academy` we created earlier.
 
@@ -198,9 +198,9 @@ With the notebook open in VSCode, navigate to the button labeled "Select Kernel"
 ![VSCode Kernel](https://github.com/user-attachments/assets/b55f2283-e8d4-43c4-8d31-5bdc8e25fe38)
 
 > [!NOTE]  
-> You should only have to select the kernel for a notebook the _first_ time you open the notebook. If the `watertap-academy` kernel does not show up, see [Optional Step 2.3](#23-register-watertap-academy-environment-with-jupyter)
+> You should only have to select the kernel for a notebook the _first_ time you open the notebook.
 
-### 9. Run the Jupyter notebook
+### 10. Run the Jupyter notebook
 
 As a way to quickly test if the installation process above was successful, run the `pyomo_watertap_intro_tutorial` notebook. Click the "Run All" button at the top of the notebook:
 
