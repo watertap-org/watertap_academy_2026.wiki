@@ -98,10 +98,10 @@ Open a Miniforge terminal window in VSCode by clicking the dropdown arrow in the
 The new terminal should open at the bottom of the VSCode screen.
 
 > [!NOTE]  
-> If you do not see Miniforge in the terminal list, click "Python Environments" or "Select Another Kernel" followed by "Python Environments" and then select the option `watertap-academy (Python 3.12.16)`. 
+> If you do not see Miniforge in the terminal list, go to the search bar on your machine, type in "Miniforge", and open the terminal prompt. Then type `conda init --all` and hit Enter. Afterwards, close and re-open VSCode to see if a Miniforge terminal appears.
 
 > [!NOTE]  
-> If you are using Anaconda or Miniconda instead of Miniforge and do not see it in the terminal list, go to the search bar on your machine, type in "Anaconda" or "Miniconda", and open the terminal prompt. Then type `conda init --all` and hit Enter. Afterwards, close and re-open VSCode to see if an Anaconda or Miniconda environment appears.
+> If you are using Anaconda or Miniconda instead of Miniforge and do not see it in the terminal list, go to the search bar on your machine, type in "Anaconda" or "Miniconda", and open the terminal prompt. Then type `conda init --all` and hit Enter. Afterwards, close and re-open VSCode to see if an Anaconda or Miniconda terminal appears.
 
 > [!NOTE]  
 > If you encounter a "the term conda is not recognized" error, go to the search bar on your machine, type in "Miniforge", and open the terminal prompt. Then type `conda init --all` and hit Enter. Afterwards, close and re-open VSCode. If this does not resolve the issue, open VSCode, press **Ctrl + Shift + P**, type **"Preferences: Open Settings (JSON)"** or **"Preferences: Open User Settings (JSON)"** into the command palette at the top of the screen, and then insert the following into the dictionary. The following code assumes Miniforge is installed under your %USERPROFILE% (C:\Users\YourUsername). If you're using Anaconda or Miniconda instead of Miniforge, simply replace all instances of Miniforge below with the respective name.
@@ -199,6 +199,9 @@ With the notebook open in VSCode, navigate to the button labeled "Select Kernel"
 
 > [!NOTE]  
 > You should only have to select the kernel for a notebook the _first_ time you open the notebook.
+
+> [!NOTE]  
+> If you do not see Miniforge in the terminal list, click "Python Environments" or "Select Another Kernel" followed by "Python Environments" and then select the option `watertap-academy (Python 3.12.16)`. 
 
 ### 10. Run the Jupyter notebook
 
