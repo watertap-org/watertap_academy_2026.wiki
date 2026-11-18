@@ -100,6 +100,8 @@ The new terminal should open at the bottom of the VSCode screen.
 > [!NOTE]  
 > If you do not see Miniforge in the terminal list, go to the search bar on your machine, type in "Miniforge", and open the terminal prompt. Then type `conda init --all` and hit Enter. Afterwards, close and re-open VSCode to see if a Miniforge terminal appears.
 
+![Miniforge](https://github.com/user-attachments/assets/2672f854-cb62-40a2-82f9-5a70e3b7040c)
+
 > [!NOTE]  
 > If you are using Anaconda or Miniconda instead of Miniforge and do not see it in the terminal list, go to the search bar on your machine, type in "Anaconda" or "Miniconda", and open the terminal prompt. Then type `conda init --all` and hit Enter. Afterwards, close and re-open VSCode to see if an Anaconda or Miniconda terminal appears.
 
