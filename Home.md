@@ -13,7 +13,7 @@ Click [here](https://github.com/watertap-org/watertap_academy_2026/releases/down
 
 If you only want to download a specific session's content, click the respective download link below:
 
-* [Session 0](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/Session.0.-.Onboarding.zip)
-* [Session 1](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/Session.1.-.WaterTAP.Introduction.zip)
+* [Session 0 - Onboarding](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/Session.0.-.Onboarding.zip)
+* [Session 1 - WaterTAP Introduction](https://github.com/watertap-org/watertap_academy_2026/releases/download/1.0.0/Session.1.-.WaterTAP.Introduction.zip)
 
 *Questions or comments?* Please email general inquiries to watertap-contact@lbl.gov and technical support questions to watertap-support@lbl.gov.
